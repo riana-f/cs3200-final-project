@@ -23,3 +23,4 @@ Thumbs.db
 # Local credentials
 .env
 *.cnf
+.mypy_cache/
