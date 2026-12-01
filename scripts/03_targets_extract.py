@@ -26,16 +26,35 @@ SAMANTHA_ID_COLUMN = "chembl_id"
 # First matching rule wins, so more specific classes come first.
 # Text searched = mechanism of action + target name, lowercased.
 CLASS_RULES = [
+    ("Diagnostic / imaging", ["diagnostic", "contrast agent"]),
     ("Anti-amyloid", ["amyloid", "beta-secretase", "gamma-secretase"]),
     ("Anti-tau", ["tau"]),
     ("Cholinesterase inhibitor", ["cholinesterase"]),
+    ("Cholinergic receptor", ["acetylcholine receptor", "nicotinic", "muscarinic"]),
     ("NMDA antagonist", ["nmda", "glutamate receptor ionotropic"]),
     ("Serotonergic", ["serotonin", "5-ht"]),
-    ("Other neurotransmitter", ["dopamine", "adrenergic", "histamine",
-                                "muscarinic", "nicotinic", "gaba"]),
-    ("Anti-inflammatory / immune", ["inflammat", "cyclooxygenase", "tnf",
-                                    "interleukin", "complement", "kinase"]),
-    ("Metabolic", ["insulin", "glucagon", "ppar", "dipeptidyl"]),
+    ("Vascular", ["angiotensin", "l-type calcium", "guanylate cyclase",
+                  "plasminogen", "chloride cotransporter"]),
+    ("Other neurotransmitter / synaptic", [
+        "dopamine", "adrenergic", "noradrenaline", "norepinephrine", "monoamine",
+        "histamine", "gaba", "succinate semialdehyde", "orexin", "cannabinoid",
+        "adenosine", "melatonin", "phosphodiesterase", "synaptic vesicle",
+        "sodium channel", "n-type calcium"]),
+    ("Hormone / nuclear receptor", [
+        "estrogen", "progesterone", "glucocorticoid", "gonadotropin",
+        "vitamin d", "retinoi", "11-beta-hydroxysteroid"]),
+    ("Metabolic", [
+        "insulin", "glucagon", "ppar", "peroxisome proliferator", "dipeptidyl",
+        "hmg-coa", "cholesterol", "cholesteryl", "sodium/glucose"]),
+    ("Kinase / growth factor", [
+        "kinase", "growth factor receptor", "src inhibitor", "bcr/abl", "ephrin"]),
+    ("Anti-inflammatory / immune", [
+        "inflammat", "cyclooxygenase", "tnf", "interleukin", "complement",
+        "colony-stimulating", "colony stimulating", "interferon", "cd38",
+        "matrix metalloproteinase", "phospholipase a2", "semaphorin",
+        "fk506", "crl4"]),
+    ("Anti-infective", [
+        "bacterial", "reverse transcriptase", "lanosterol", "cytochrome p450 51"]),
 ]
 DEFAULT_CLASS = "Other"
 
