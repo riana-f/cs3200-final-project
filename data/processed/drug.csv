@@ -1,0 +1,970 @@
+drug_id,drug_name,chembl_id,match_method,is_diagnostic
+1,human umbilical cord blood derived-mesenchymal stem cells,,none,0
+2,galantamine,CHEMBL659,exact,0
+3,aadvac1,,none,0
+4,av-1451,,none,1
+5,flortaucipir,CHEMBL3546271,exact,1
+6,florbetapir,CHEMBL1908919,exact,1
+7,tryptophan,CHEMBL54976,exact,0
+8,lithium,CHEMBL1201333,exact,0
+9,lithium carbonate,CHEMBL1200826,exact,0
+10,sertraline,CHEMBL809,exact,0
+11,affitope ad02,,none,0
+12,avp-786-18,,none,0
+13,avp-786-28,,none,0
+14,avp-786-42 63,,none,0
+15,ismidenon,CHEMBL4297437,exact,0
+16,idalopirdine,CHEMBL3286580,exact,0
+17,dalzanemdor,CHEMBL5095095,exact,0
+18,canakinumab,CHEMBL1201834,exact,0
+19,tadalafil,CHEMBL779,exact,0
+20,crenezumab,CHEMBL1743004,exact,0
+21,sirolimus,CHEMBL413,exact,0
+22,cerlapirdine,CHEMBL2103880,exact,0
+23,spect scan,,none,0
+24,ono-2020,,none,0
+25,dexpramipexole,CHEMBL249420,exact,0
+26,e-2212,CHEMBL2151205,exact,0
+27,64cu-fbp8,,none,0
+28,rivastigmine 5 and 10 cm 2,,none,0
+29,donepezil dihydroxynaphthalate for,,none,0
+30,donepezil-aricept,,none,0
+31,donepezil,CHEMBL502,exact,0
+32,intepirdine,CHEMBL1083390,exact,0
+33,mefloquine,CHEMBL416956,exact,0
+34,thk-5351,CHEMBL4650352,exact,1
+35,av-1451 t807 tauvid,,none,1
+36,mk-6240 radiopharmaceutical,,none,1
+37,amyloid-β radiopharmaceutical,,none,1
+38,ub-311,,none,0
+39,gtp1,,none,1
+40,florquinitau,CHEMBL4804173,exact,1
+41,av-1980r,,none,0
+42,atuzaginstat,CHEMBL5095230,exact,0
+43,bexarotene,CHEMBL1023,exact,0
+44,experimental bapineuzumab,,none,0
+45,methylene blue cation,CHEMBL191083,exact,0
+46,montelukast,CHEMBL787,exact,0
+47,abt-126,CHEMBL3545231,exact,0
+48,dnl628,,none,0
+49,mk-1167,,none,0
+50,semagacestat,CHEMBL520733,exact,0
+51,vitamin e,CHEMBL3989727,exact,0
+52,multivitamin,,none,0
+53,risperdal reminyl,,none,0
+54,metformin,CHEMBL1431,exact,0
+55,mk-6884,,none,1
+56,escitalopram,CHEMBL1508,exact,0
+57,memantine,CHEMBL807,exact,0
+58,akatinol memantine,,none,0
+59,rivastigmine,CHEMBL636,exact,0
+60,gantenerumab,CHEMBL1743025,exact,0
+61,lanabecestat,CHEMBL3989948,exact,0
+62,osoresnontrine,CHEMBL4206492,exact,0
+63,w372,,none,1
+64,bms-984923,CHEMBL4571075,exact,0
+65,gabapentin enacarbil,CHEMBL1628502,exact,0
+66,coconut oil beverage,,none,0
+67,aducanumab,CHEMBL3039540,exact,0
+68,alfoatirin tab,,none,0
+69,aripezil tab,,none,0
+70,masitinib,CHEMBL1908391,exact,0
+71,cholinergic antagonist,,none,0
+72,human umbilical cord derived mesenchymal,,none,0
+73,albutein 5,,none,0
+74,avp-786,,none,0
+75,cholecalciferol,CHEMBL1042,exact,0
+76,ergocalciferol,CHEMBL1536,exact,0
+77,pri-002,,none,0
+78,avagacestat,CHEMBL1090771,exact,0
+79,moxifloxacin,CHEMBL32,exact,0
+80,abvac40,,none,0
+81,florbetaben,CHEMBL1908906,exact,1
+82,eligard for,,none,0
+83,lorazepam,CHEMBL580,exact,0
+84,mk-0249,CHEMBL476323,exact,0
+85,ly03017,,none,0
+86,galcanezumab,CHEMBL3707328,exact,0
+87,begacestat,CHEMBL463981,exact,0
+88,zatolmilast,CHEMBL4541964,exact,0
+89,scopolamine,CHEMBL569713,exact,0
+90,solanezumab,CHEMBL1743072,exact,0
+91,bapineuzumab,CHEMBL2108576,exact,0
+92,neflamapimod,CHEMBL119385,exact,0
+93,bms-241027,,none,0
+94,mlc901,,none,0
+95,serine,CHEMBL11298,exact,0
+96,blarcamesine,CHEMBL4297224,exact,0
+97,mid anavex2-73,,none,0
+98,123-i mni-187 and imaging procedures,,none,0
+99,apn-1607,,none,1
+100,rasagiline,CHEMBL887,exact,0
+101,vanutide cridificar,CHEMBL2108058,exact,0
+102,encenicline,CHEMBL2151572,exact,0
+103,verubecestat,CHEMBL3301601,exact,0
+104,longeveron mesenchymal stem cells,,none,0
+105,sam-315,,none,0
+106,plasma exchenge,,none,0
+107,insulin human,CHEMBL1201631,exact,0
+108,insulin aspart,CHEMBL1201496,exact,0
+109,humulin r u-100,,none,0
+110,fludeoxyglucose,CHEMBL2068864,exact,1
+111,tylex,,none,0
+112,dextromethorphan,CHEMBL52440,exact,0
+113,latrepirdine,CHEMBL589390,exact,0
+114,mw-150,CHEMBL4129018,exact,0
+115,lm11a-31-bhs,,none,0
+116,mk-1942,,none,0
+117,methylinositol,CHEMBL493737,exact,0
+118,lu af20513,,none,0
+119,lu af20513 medium,,none,0
+120,lu af20513 double,,none,0
+121,isotretinoin,CHEMBL547,exact,0
+122,trazodone,CHEMBL621,exact,0
+123,estrogen,CHEMBL592868,exact,0
+124,mifepristone,CHEMBL1276308,exact,0
+125,emtricitabine,CHEMBL885,exact,0
+126,cromolyn,CHEMBL428880,exact,0
+127,advil motrin,,none,0
+128,ibuprofen,CHEMBL521,exact,0
+129,risperidone,CHEMBL85,exact,0
+130,sls-005,,none,0
+131,ponezumab,CHEMBL1743058,exact,0
+132,iti-1284,,none,0
+133,jnj-64042056,,none,0
+134,ly-2886721,CHEMBL2396989,exact,0
+135,rem0046127,,none,0
+136,db959,CHEMBL3545176,exact,0
+137,shr-1707,,none,0
+138,trontinemab,CHEMBL5095377,exact,0
+139,ion269,,none,0
+140,lecozotan,CHEMBL372205,exact,0
+141,aftobetin-hcl,,none,0
+142,doxycycline anhydrous,CHEMBL1433,exact,0
+143,rifampin,CHEMBL374478,exact,0
+144,flutemetamol,CHEMBL579205,exact,1
+145,saracatinib,CHEMBL217092,exact,0
+146,etanercept given by perispinal administration,,none,0
+147,tertomotide,CHEMBL2108308,exact,0
+148,lipoic acid and fish oil concentrate,,none,0
+149,omega-3 fatty acids,CHEMBL4298065,exact,0
+150,fish oil,CHEMBL3833369,exact,0
+151,"lipoic acid, alpha",CHEMBL33864,exact,0
+152,paliroden,CHEMBL2107767,exact,0
+153,simvastatin,CHEMBL1064,exact,0
+154,sapropterin,CHEMBL1201774,exact,0
+155,solvay testosterone gel,,none,0
+156,1018 iss,CHEMBL4297680,compact,0
+157,blood sampling,,none,0
+158,lumbar puncture,,none,0
+159,thiethylperazine,CHEMBL1378,exact,0
+160,smart soup,,none,0
+161,masupirdine,CHEMBL4117187,exact,0
+162,pegipanermin,CHEMBL4802208,exact,0
+163,galantamine cr,,none,0
+164,tilavonemab,CHEMBL4297860,exact,0
+165,xaliproden,CHEMBL1512580,exact,0
+166,oxaloacetate,CHEMBL1794791,exact,0
+167,er176,,none,1
+168,8m2d,,none,0
+169,mibampator,CHEMBL1277001,exact,0
+170,tricaprilin,CHEMBL1406148,exact,0
+171,ac-ole-01,,none,0
+172,ac-ole-02,,none,0
+173,ac-ole-03,,none,0
+174,ac-ole-04,,none,0
+175,ac-ole-05,,none,0
+176,ac-ole-06,,none,0
+177,ac-ole-07,,none,0
+178,ac-ole-08,,none,0
+179,ac-ole-09,,none,0
+180,ac-ole-010,,none,0
+181,ac-ole-p,,none,0
+182,stem cell therapy - experimental,,none,0
+183,piromelatine,CHEMBL4297523,exact,0
+184,24 h,,none,0
+185,elenbecestat,CHEMBL4204869,exact,0
+186,acitretin,CHEMBL1131,exact,0
+187,normal saline 0 9,,none,0
+188,rosiglitazone,CHEMBL121,exact,0
+189,pu-ad,,none,0
+190,pittsburgh compound b unlabelled,CHEMBL93124,exact,1
+191,semagludtide,,none,0
+192,semorinemab,CHEMBL4298093,exact,0
+193,ad16,,none,0
+194,ivig,,none,0
+195,hydromethylthionine,CHEMBL549963,exact,0
+196,123i clinde,,none,0
+197,dimebon for administration,,none,0
+198,drinabant,CHEMBL3545166,exact,0
+199,lecanemab,CHEMBL3833321,exact,0
+200,atabecestat,CHEMBL3916243,exact,0
+201,mda7,,none,0
+202,nav4694,,none,1
+203,pioglitazone,CHEMBL595,exact,0
+204,gv-971,CHEMBL4650397,exact,0
+205,amisulpride,CHEMBL243712,exact,0
+206,olanzapine,CHEMBL715,exact,0
+207,gsk-2647544,CHEMBL3634561,exact,0
+208,drug-drug interaction,,none,0
+209,mes-impy,,none,1
+210,sk-pc-b70m,,none,0
+211,gsk239512,CHEMBL3092650,exact,0
+212,resveratrol quercetin and curcumin,,none,0
+213,curcumin,CHEMBL140,exact,0
+214,lps,CHEMBL4630622,exact,0
+215,prx-03140,CHEMBL3306918,exact,0
+216,ioflupane,CHEMBL1945778,exact,0
+217,naproxen,CHEMBL154,exact,0
+218,celecoxib,CHEMBL118,exact,0
+219,valiltramiprosate,CHEMBL4650301,exact,0
+220,cb-ac-02,,none,0
+221,albumin 20,,none,0
+222,immunoglobulin,,none,0
+223,ro6924963,,none,1
+224,ro6931643,,none,1
+225,ro6958948,,none,1
+226,astrostem,,none,0
+227,edelinontrine,CHEMBL2179105,exact,0
+228,prazosin,CHEMBL2,exact,0
+229,nicoderm,,none,0
+230,valacyclovir,CHEMBL1349,exact,0
+231,simufilam,CHEMBL4650230,exact,0
+232,vp4896,,none,0
+233,lacosamide,CHEMBL58323,exact,0
+234,levetiracetam,CHEMBL1286,exact,0
+235,telmisartan,CHEMBL1017,exact,0
+236,pitavastatin,CHEMBL1201753,exact,0
+237,cholesterol-lowering medicine other than statin,,none,0
+238,atorvastatin,CHEMBL1487,exact,0
+239,pravastatin,CHEMBL1144,exact,0
+240,donanemab,CHEMBL4297245,exact,0
+241,qs-21,CHEMBL4297817,exact,0
+242,amniotic and umbilical cord tissue,,none,0
+243,abt-384,CHEMBL4297256,exact,0
+244,dpa-714 pet,,none,1
+245,neuropsychological assessment,,none,1
+246,solifenacin,CHEMBL1734,exact,0
+247,venlafaxine,CHEMBL637,exact,0
+248,valproic acid,CHEMBL109,exact,0
+249,quetiapine,CHEMBL716,exact,0
+250,enrupatinib,CHEMBL5882296,exact,0
+251,etanercept,CHEMBL1201572,exact,0
+252,lithium orotate,,none,0
+253,udenafil,CHEMBL2103849,exact,0
+254,donepezil or,,none,0
+255,ly4006895,,none,0
+256,agn-242071,,none,0
+257,ibc-ab002,,none,0
+258,cpc-201,,none,0
+259,vy7523,,none,0
+260,cnp520,,none,0
+261,pm-pbb3,,none,1
+262,brexpiprazole opc-34712,,none,0
+263,ngp 555,,none,0
+264,alzn002,,none,0
+265,sar110894,,none,0
+266,igc-ad1-active,,none,0
+267,al002,,none,0
+268,biomarkers mri and csf,,none,0
+269,donepezil hydrochloride or carpalatine bitartrate,,none,0
+270,duvax,,none,0
+271,recombinant human serum albumin,,none,0
+272,doconexent,CHEMBL367149,exact,0
+273,dextroamphetamine,CHEMBL612,exact,0
+274,methylphenidate,CHEMBL796,exact,0
+275,tetracycline,CHEMBL1440,exact,0
+276,minocycline,CHEMBL1434,exact,0
+277,grf6019,,none,0
+278,modafinil,CHEMBL1373,exact,0
+279,warfarin,CHEMBL1464,exact,0
+280,daoib,,none,0
+281,amyloid pet,,none,0
+282,aldesleukin,CHEMBL1201438,exact,0
+283,nilotinib by mouth,,none,0
+284,j147,CHEMBL2387144,exact,0
+285,zolpidem,CHEMBL911,exact,0
+286,mni-330 as a brain spect tracer of beta-amyloid,,none,1
+287,bepranemab,CHEMBL4594612,exact,0
+288,pbr06,,none,1
+289,brexpiprazole,CHEMBL2105760,exact,0
+290,insulin glulisine,CHEMBL1201613,exact,0
+291,sodium chloride,CHEMBL1200574,exact,0
+292,human immunoglobulin g,CHEMBL1201599,exact,0
+293,human albumin 0 25,,none,0
+294,octaaminoacridine,CHEMBL263198,exact,0
+295,metabolic cofactor supplementation,,none,0
+296,sorbitol,CHEMBL1682,exact,0
+297,treatment with donepezil,,none,0
+298,inm-176,,none,0
+299,propofol,CHEMBL526,exact,0
+300,varoglutamstat,CHEMBL3659477,exact,0
+301,atomoxetine,CHEMBL641,exact,0
+302,ah110690,,none,1
+303,aav2-bdnf gene therapy,,none,0
+304,mk-2214,,none,0
+305,rb-adsc,,none,0
+306,ly2979165,CHEMBL4303379,exact,0
+307,ly2812223,,none,0
+308,"2,4-dinitrophenol",CHEMBL273386,exact,0
+309,experimental 1,,none,0
+310,azeliragon,CHEMBL3989929,exact,0
+311,active comparator,,none,0
+312,aci-24 060 at a in study part 1a,,none,0
+313,aci-24 060 at b in study part 1a,,none,0
+314,aci-24 060 at c in study part 1a,,none,0
+315,aci-24 060 with an additional adjuvant at d in study part 1b,,none,0
+316,aci-24 060 at a in study part 2,,none,0
+317,aci-24 060 at b in study part 2,,none,0
+318,aci-24 060 at c in study part 2,,none,0
+319,aci-24 060 with an additional adjuvant at e in study part 1b,,none,0
+320,mitoglitazone,CHEMBL146624,exact,0
+321,dronabinol and pea,,none,0
+322,phenazopyridine,CHEMBL1242,exact,0
+323,ad-35 group,,none,0
+324,empagliflozin,CHEMBL2107830,exact,0
+325,idazoxan,CHEMBL10316,exact,0
+326,isocarboxazid,CHEMBL1201168,exact,0
+327,all subjects,,none,0
+328,tarenflurbil,CHEMBL190083,exact,0
+329,melatonin,CHEMBL45,exact,0
+330,aricept or exelon,,none,0
+331,bifeprunox,CHEMBL218166,exact,0
+332,troriluzole,CHEMBL4297586,exact,0
+333,seltorexant,CHEMBL3597971,exact,0
+334,apo e genotyping,,none,0
+335,buntanetap,CHEMBL4297417,exact,0
+336,huperzine a,CHEMBL395280,exact,0
+337,histidine,CHEMBL17962,exact,0
+338,low dosage mscs-exos administrated for nasal drip,,none,0
+339,mild dosage mscs-exos administrated for nasal drip,,none,0
+340,high dosage mscs-exos administrated for nasal drip,,none,0
+341,insulin lispro,CHEMBL1201538,exact,0
+342,123i av 39,,none,0
+343,fosgonimeton,CHEMBL5095419,exact,0
+344,posdinemab,CHEMBL4650402,exact,0
+345,semaglutide,CHEMBL2108724,exact,0
+346,ad-35,,none,0
+347,estradiol,CHEMBL135,exact,0
+348,progesterone,CHEMBL103,exact,0
+349,medroxyprogesterone acetate,CHEMBL717,exact,0
+350,wujia yizhi granules,,none,0
+351,ozanimod,CHEMBL3707247,exact,0
+352,conventional medication,,none,0
+353,ro7568282,,none,0
+354,azd0328,CHEMBL2151437,exact,0
+355,orm-12741,CHEMBL4297312,exact,0
+356,jnj-64326067,,none,1
+357,i-123-mni-168,,none,0
+358,123-i mni-168,,none,0
+359,cfpypb,,none,1
+360,gsk4527226,,none,0
+361,ly-2811376,CHEMBL2333941,exact,0
+362,novolin u-100,,none,0
+363,nuedexta,,none,0
+364,avp-923-30,,none,0
+365,mirodenafil,CHEMBL4297518,exact,0
+366,estrogen and progesterone,,none,0
+367,jnj-63779586,,none,1
+368,ly3954068,,none,0
+369,total anesthesia with propofol,,none,0
+370,general anesthesia with isoflurane,,none,0
+371,aavrh 10hapoe2,,none,0
+372,rofecoxib,CHEMBL122,exact,0
+373,vy1706,,none,0
+374,vy1706 mid,,none,0
+375,high- group,,none,0
+376,dimebon alone,,none,0
+377,ketoconazole,CHEMBL157101,exact,0
+378,omeprazole,CHEMBL1503,exact,0
+379,insulin detemir,CHEMBL2104391,exact,0
+380,apan,,none,0
+381,etalanetug,CHEMBL6068452,exact,0
+382,aav-htert,,none,0
+383,amilomotide,CHEMBL2108328,exact,0
+384,haloperidol,CHEMBL54,exact,0
+385,remternetug,CHEMBL5095484,exact,0
+386,rifaximin ssd ir,,none,0
+387,cot,,none,0
+388,chf5074 1x,,none,0
+389,chf5074 2x,,none,0
+390,chf5074 3x,,none,0
+391,v950,,none,0
+392,iscomatrix,,none,0
+393,123i av-151,,none,0
+394,flornaptitril,,none,1
+395,spinal anesthesia group bupivacaine 10,,none,0
+396,general anesthesia group induction propofol 1 5,,none,0
+397,kg and fentanyl 1,,none,0
+398,kg maintained with isoflurane or sevoflurane,,none,0
+399,arginine,CHEMBL1485,exact,0
+400,abt-288,CHEMBL3545029,exact,0
+401,123i -ibvm,,none,0
+402,azd1446,CHEMBL2179529,exact,0
+403,aus-131,CHEMBL198877,exact,0
+404,part 1 ks101,,none,0
+405,part 2 with food,,none,0
+406,part 2 without food,,none,0
+407,part 3 ks101,,none,0
+408,nilvadipine,CHEMBL517427,exact,0
+409,abbv-916,,none,0
+410,av-45 pet amyloid binding imaging,,none,1
+411,lemborexant,CHEMBL3545367,exact,0
+412,pimavanserin,CHEMBL2111101,exact,0
+413,aripiprazole,CHEMBL1112,exact,0
+414,mni-558,,none,1
+415,cort 108297,CHEMBL271220,compact,0
+416,biib-080,CHEMBL5315012,exact,0
+417,suvorexant,CHEMBL1083659,exact,0
+418,pmn310,,none,0
+419,chf 5074,,none,0
+420,emapunil,CHEMBL513922,exact,0
+421,neural stem cell-derived exosomes,,none,0
+422,zagociguat,CHEMBL5314620,exact,0
+423,ttp4000,,none,0
+424,spg-302,CHEMBL5314966,exact,0
+425,ly03020,,none,0
+426,sulfur hexafluoride,CHEMBL1796998,exact,0
+427,gadoterate meglumine,CHEMBL2219415,exact,0
+428,npt 2042,,none,0
+429,reference formula,,none,0
+430,formulation 1,,none,0
+431,test formula,,none,0
+432,formulation 2,,none,0
+433,blood exams fluid biomarkers genetics,,none,0
+434,ct1812,,none,0
+435,neuroepo,,none,0
+436,citalopram,CHEMBL549,exact,0
+437,circulating biomarkers measure,,none,0
+438,oloctinebart,CHEMBL5314759,exact,0
+439,mc225,,none,1
+440,aph-1105,,none,0
+441,adenosine triphosphate,CHEMBL14249,exact,0
+442,emestedastat,CHEMBL6068050,exact,0
+443,gts-21,CHEMBL134713,exact,0
+444,interacting drugs - cooperstown cocktail caffeine omeprazole and dextromethorphan,,none,0
+445,midazolam warfarin,,none,0
+446,vitamin k,CHEMBL1201519,exact,0
+447,cooperstown cocktail,,none,0
+448,brl-049653,,none,0
+449,hf0220,,none,0
+450,av-1959r,,none,0
+451,lovostatin,,none,0
+452,rotigotine,CHEMBL1303,exact,0
+453,detection of cytof in peripheral pbmc,,none,0
+454,donepezil for patients with ad and dlb,,none,0
+455,adel-y01 - healty participants,,none,0
+456,adel-y01 - mci,,none,0
+457,brexanolone,CHEMBL207538,exact,0
+458,sabirnetug,CHEMBL5314772,exact,0
+459,gsm-779690t,,none,0
+460,mivelsiran,CHEMBL5314850,exact,0
+461,azd-3839,CHEMBL2177913,exact,0
+462,levodopa,CHEMBL1009,exact,0
+463,ml-007c-ma,,none,0
+464,sovatelitide,CHEMBL3188091,exact,0
+465,karxt,,none,0
+466,karx-ec,,none,0
+467,niacinamide,CHEMBL1140,exact,0
+468,nsa-789,,none,0
+469,sargramostim,CHEMBL1201670,exact,0
+470,vafidemstat,CHEMBL4802155,exact,0
+471,benzgalantamine,CHEMBL5095056,exact,0
+472,daratumumab,CHEMBL1743007,exact,0
+473,thalidomide,CHEMBL468,exact,0
+474,dexamethasone,CHEMBL384467,exact,0
+475,ly4560736,,none,0
+476,aln-5288,,none,0
+477,pmpbb3,,none,1
+478,rosi,,none,0
+479,salsalate,CHEMBL154111,exact,0
+480,vi-1121,,none,0
+481,efavirenz,CHEMBL223228,exact,0
+482,id1201,,none,0
+483,1 amyloid pet 2 t807 pet,,none,0
+484,ro5313534,,none,0
+485,chf 5974,,none,0
+486,gb301,,none,0
+487,velusetrag,CHEMBL2087337,exact,0
+488,angiotensin ii receptor blocker and calcium channel blocker,,none,0
+489,icosapent ethyl,CHEMBL2095209,exact,0
+490,2-hydroxypropyl-beta-cyclodextrin,CHEMBL577294,compact,0
+491,gc021109,,none,0
+492,avp-923,,none,0
+493,donepezil 5,,none,0
+494,radioligand azd2995,,none,1
+495,radioligand azd2184,,none,1
+496,176,,none,1
+497,bay85-8101,,none,1
+498,mevidalen,CHEMBL3421729,exact,0
+499,spironolactone,CHEMBL1393,exact,0
+500,ad04,,none,0
+501,ssr180711,CHEMBL559478,exact,0
+502,nefiracetam,CHEMBL260829,exact,0
+503,lumateperone,CHEMBL3306803,exact,0
+504,tak-071,CHEMBL4594351,exact,0
+505,donepezil tds,,none,0
+506,nh280105- sad,,none,0
+507,nh280105- mad,,none,0
+508,amdx-2011p,,none,0
+509,recognized pharmacological treatments for ad,,none,0
+510,olx-07010 active,,none,0
+511,khk6640,,none,0
+512,shr 3201,,none,0
+513,cp-609754,CHEMBL4297367,exact,0
+514,fmh3,,none,1
+515,dnl747,,none,0
+516,circulating tpa dosage,,none,0
+517,huc-msc-sev-001 nasal drops,,none,0
+518,lornoxicam,CHEMBL1569487,exact,0
+519,dcb-ad1,,none,0
+520,herbal medicine,,none,0
+521,ladostigil hemitartrate,,none,0
+522,azd5213,,none,0
+523,patients- titration,,none,0
+524,lmtm,,none,0
+525,cholinesterase inhibitor,,none,0
+526,mk-7622,CHEMBL4078588,exact,0
+527,achei,,none,0
+528,vorinostat,CHEMBL98,exact,0
+529,biological,,none,0
+530,vaccine bacillus calmette-guerin,,none,0
+531,bcg,,none,0
+532,nicotinamide riboside,CHEMBL438497,exact,0
+533,latozinemab,CHEMBL4650439,exact,0
+534,ramipril,CHEMBL1168,exact,0
+535,cilostazol,CHEMBL799,exact,0
+536,baricitinib,CHEMBL2105759,exact,0
+537,preprocessed thawed donor fmt,,none,0
+538,"5-(6-benzothiazolylmethylene)-3,5-dihydro-2-(((1s)-1-(methoxymethyl)-3-methylbutyl)amino)-4h-imidazol-4-one, (5z)-",CHEMBL5426285,exact,0
+539,cellready drug product of 50 millions,,none,0
+540,cellready drug product of 100 millions,,none,0
+541,bapineuzumab 1 0 m,,none,0
+542,scyllitol,CHEMBL468154,exact,0
+543,tamibarotene,CHEMBL25202,exact,0
+544,daoi-b,,none,0
+545,medi1814 for,,none,0
+546,resveratrol,CHEMBL165,exact,0
+547,ispronicline,CHEMBL188462,exact,0
+548,caffeine bupropion rosiglitazone omeprazole midazolam bilirubin,,none,0
+549,zoplicone,,none,0
+550,emtricitabine and tenofovir disoproxil fumarate combination,,none,0
+551,indomethacin,CHEMBL6,exact,0
+552,sta-1,,none,0
+553,bryostatin 1,CHEMBL449158,exact,0
+554,primec,,none,0
+555,av-133,,none,1
+556,crenezumab level 1,,none,0
+557,crenezumab level 2,,none,0
+558,crenezumb level 3,,none,0
+559,tramiprosate,CHEMBL149082,exact,0
+560,cap,,none,0
+561,group 1 elnd005,,none,0
+562,group 2 elnd005,,none,0
+563,cstc1-bac,,none,0
+564,ub 311,,none,0
+565,probucol,CHEMBL608,exact,0
+566,deferiprone delayed release,,none,0
+567,zagotenemab,CHEMBL4298021,exact,0
+568,verubulin,CHEMBL492399,compact,1
+569,rilapladib,CHEMBL2104981,exact,0
+570,qlh2405,,none,0
+571,pf-08161842,,none,0
+572,nabilone,CHEMBL2218896,exact,0
+573,feppa,,none,1
+574,ginkgo,CHEMBL2108466,exact,0
+575,nio752,,none,0
+576,add-on astragalus,,none,0
+577,pozanicline,CHEMBL127071,exact,0
+578,apnmab005,,none,0
+579,blood collection,,none,1
+580,folic acid,CHEMBL1622,exact,0
+581,pyridoxine,CHEMBL1364,exact,0
+582,vitamin b12,,none,0
+583,etazolate,CHEMBL356388,exact,0
+584,human umbilical cord blood derived mesenchymal stem cells,,none,0
+585,cts21166,,none,0
+586,terazosin,CHEMBL611,exact,0
+587,trx0037,,none,0
+588,allogeneic msc,,none,0
+589,nos,,none,1
+590,pbr28,,none,1
+591,pepinemab,CHEMBL4297884,exact,0
+592,gsk933776,CHEMBL2109300,exact,0
+593,reminyl retard,,none,0
+594,asp0777,,none,0
+595,s47445,,none,0
+596,zt-1,,none,0
+597,np001,,none,0
+598,acetylcholinesterase inhibitors,,none,0
+599,abbv-1758,,none,0
+600,cyclo(prolylglycyl),CHEMBL360216,exact,0
+601,mar,,none,0
+602,gut-x-001,,none,0
+603,50561,,none,0
+604,troculeucel,CHEMBL5314888,exact,0
+605,tideglusib,CHEMBL3545157,exact,0
+606,formoterol,CHEMBL1256786,exact,0
+607,interferon beta-1a,CHEMBL1201562,exact,0
+608,cm383,,none,0
+609,g-csf filgrastim,,none,0
+610,flos gossypii flavonoids,,none,0
+611,axs-05,,none,0
+612,benfotiamine,CHEMBL4303665,exact,0
+613,123i impy spect imaging,,none,0
+614,abt-957,,none,0
+615,abbv-552,,none,0
+616,alprazolam,CHEMBL661,exact,0
+617,ckd-355a,,none,0
+618,ckd-355b,,none,0
+619,mni-513-01,,none,0
+620,al003,,none,0
+621,alpha-linolenic acid,,none,0
+622,gsk2981710,,none,0
+623,gsk2647544 bolus,,none,1
+624,aab-003,,none,0
+625,explas,,none,0
+626,octaplasma,,none,0
+627,bioactive dietary polyphenol preparation,,none,0
+628,aleplasinin,CHEMBL325424,exact,0
+629,obicetrapib,CHEMBL3785197,exact,0
+630,radioligand azd4694,,none,1
+631,approximately 100 million cells allogeneic hmsc,,none,0
+632,thc-free cbd oil,,none,0
+633,dimebon ir,,none,0
+634,rph201 botanical drug product,,none,0
+635,mk-3328,,none,1
+636,bezisterim,CHEMBL4297284,exact,0
+637,blood,,none,0
+638,human mesenchymal stem cells,,none,0
+639,f-arag,CHEMBL3143549,exact,1
+640,hmsc,,none,0
+641,pramlintide,CHEMBL2103758,exact,0
+642,epax 1050tg,,none,0
+643,tml-6,,none,0
+644,mem 1003,,none,0
+645,liraglutide,CHEMBL4084119,exact,0
+646,day switch to,,none,0
+647,dimebon mr1,,none,0
+648,dimebon mr2,,none,0
+649,dimebon mr3,,none,0
+650,dimebon mr4,,none,0
+651,ac-ole-01-va,,none,0
+652,developed by chong kun dang co ltd,,none,0
+653,itraconazole,CHEMBL64391,exact,0
+654,hydrocodone,CHEMBL1457,exact,0
+655,apap,,none,0
+656,conventional anti-dementia treatment group,,none,0
+657,nerve growth factor,CHEMBL4297796,exact,0
+658,oxybate,CHEMBL1342,exact,0
+659,mni-1126,,none,1
+660,feobv radiotracer,,none,1
+661,affitope ad03,,none,0
+662,alum,,none,0
+663,gsi-136,CHEMBL480558,exact,0
+664,bupropion,CHEMBL894,exact,0
+665,mk0952,,none,0
+666,pbt2,,none,0
+667,2-(aminomethyl)phenol,CHEMBL155572,exact,0
+668,bms-986446,,none,0
+669,tpi-287,,none,0
+670,nbi-1117567,,none,0
+671,ht-4253,,none,0
+672,kds2010,,none,0
+673,cannabidiol,CHEMBL190461,compact,0
+674,astragalus,,none,0
+675,d3fsp,,none,1
+676,ly4405094,,none,0
+677,edicotinib,CHEMBL3674570,exact,0
+678,arundic acid,CHEMBL3187683,exact,0
+679,alz-801 fasting,,none,0
+680,alz-801 after food,,none,0
+681,acd856,,none,0
+682,cyclophosphamate,,none,0
+683,jnj-39393406,CHEMBL3545291,exact,0
+684,chf 5074 1x,,none,0
+685,chf 5074 2x,,none,0
+686,fluorbetazine,,none,1
+687,non-active study drug,,none,0
+688,niacin,CHEMBL573,exact,0
+689,leronlimab,CHEMBL2109343,exact,0
+690,vt301,,none,0
+691,montelukast buccal film,,none,0
+692,ro7269162,,none,0
+693,nmra-323511,,none,0
+694,exosomes derived from umbilical cord mesenchymal stem cell for drop,,none,0
+695,x-ec,,none,0
+696,bi 425809 1,,none,0
+697,bi 425809 2,,none,0
+698,bi 425809 3,,none,0
+699,bi 425809 4,,none,0
+700,semaglutide plus il-2,,none,0
+701,ro4602522,,none,0
+702,exv-802,,none,0
+703,deramciclane,CHEMBL2104698,exact,0
+704,sar448851,,none,0
+705,rg6289,,none,0
+706,ly-2599666,CHEMBL4298015,exact,0
+707,high cbd,,none,0
+708,low thc sublingual,,none,0
+709,hyperpolarized xenon-129,,none,0
+710,cholinesterase inhibitors,,none,0
+711,flutriciclamide,,none,1
+712,dexmedetomidine,CHEMBL778,exact,0
+713,neramexane,CHEMBL2110954,exact,0
+714,donepezil tds version a,,none,0
+715,donepezil tds version b,,none,0
+716,donepezil tds version d,,none,0
+717,donepezil tds version e,,none,0
+718,daoi-a group,,none,0
+719,daoi-b group,,none,0
+720,daoi-c group,,none,0
+721,psilocybin,CHEMBL194378,exact,0
+722,haldol,,none,0
+723,"ginseng, asian",CHEMBL2108467,exact,0
+724,hpp854,,none,0
+725,raloxifene,CHEMBL81,exact,0
+726,cx516,CHEMBL136800,exact,0
+727,i123mni388,,none,0
+728,i123mni390,,none,0
+729,ex039,,none,0
+730,affitope ad01,,none,0
+731,affitope ad01 adjuvanted,,none,0
+732,daridorexant,CHEMBL4297590,exact,0
+733,donepezil drug treatment,,none,0
+734,tacrolimus anhydrous,CHEMBL269732,exact,0
+735,talsaclidine,CHEMBL2111051,exact,0
+736,vg-3927,,none,0
+737,dhp1401,,none,0
+738,bms-986368,,none,0
+739,npi-001,,none,0
+740,pf-03654746,CHEMBL2151197,exact,0
+741,aricept tab,,none,0
+742,tau pet,,none,1
+743,gabapentin,CHEMBL940,exact,0
+744,gb-5001a,,none,0
+745,gb-5001d,,none,0
+746,cohort,,none,0
+747,cerebrolysin,,none,0
+748,pf-04494700 - arm,,none,0
+749,l lactis ckdb001,,none,0
+750,ketamine,CHEMBL742,exact,0
+751,alia-1758,,none,0
+752,tesofensine,CHEMBL3989690,exact,0
+753,av-1451-pet,,none,1
+754,dimethyl fumarate,CHEMBL2107333,exact,0
+755,curcumin and ginkgo extract,,none,0
+756,long-chain triglyceride,,none,0
+757,vitamin e vitamin c and alpha-lipoic acid,,none,0
+758,coenzyme q,,none,0
+759,dabigatran etexilate,CHEMBL539697,exact,0
+760,dabigatran,CHEMBL48361,exact,0
+761,administration of stable isotope-labelled leucine,,none,0
+762,trehalose,CHEMBL1236395,exact,0
+763,of ad-svf via and,,none,0
+764,123-i mni-340,,none,0
+765,senicapoc,CHEMBL405821,exact,0
+766,tram-34,CHEMBL498270,exact,0
+767,epigalocatechin gallate,CHEMBL297453,compact,0
+768,huperzine a controlled-release,,none,0
+769,sgs-742,CHEMBL112797,exact,0
+770,vgh-ad1,,none,0
+771,descovy,,none,0
+772,taf,,none,0
+773,123i mni-672 spect,,none,0
+774,jnj-54861911 10 milligram,,none,0
+775,siponimod,CHEMBL2336071,exact,0
+776,sodium fluoride,CHEMBL1528,exact,1
+777,flutafuranol,CHEMBL2048308,exact,1
+778,nutritional supplement,,none,0
+779,pym50028,,none,0
+780,foralumab tzls-401,,none,0
+781,spinal fluid collection,,none,0
+782,perindopril,CHEMBL1581,exact,0
+783,nsc001,,none,0
+784,bey2153,,none,0
+785,acp-204,,none,0
+786,vhb937,,none,0
+787,rp-115 pet,,none,1
+788,mri or pet,,none,1
+789,ct and mri,,none,1
+790,chf 5074 3x,,none,0
+791,bpdo-1603,,none,0
+792,alz-101,,none,0
+793,pib-pet,,none,1
+794,mri,,none,1
+795,roflumilast,CHEMBL193240,exact,0
+796,sar228810,,none,0
+797,nanolithium np03,,none,0
+798,tandospirone,CHEMBL274047,exact,0
+799,gb-5001,,none,0
+800,pxt00864,,none,0
+801,dapagliflozin,CHEMBL429910,exact,0
+802,an-1792 also known as aip-001,,none,0
+803,flurimedrimer (18f),CHEMBL5314743,exact,1
+804,c14 ct1812,,none,0
+805,gonadorelin,CHEMBL1007,exact,0
+806,cs6253 for,,none,0
+807,ivl3003,,none,0
+808,cad106 immunotherapy,,none,0
+809,amx0035,,none,0
+810,mk-1708,,none,0
+811,emraclidine,CHEMBL5314557,exact,0
+812,of mononuclear cells from umbilical cord blood,,none,0
+813,conventional medical treatment donepezil rivastigmine or galantamine,,none,0
+814,digoxin,CHEMBL1751,exact,0
+815,fasudil,CHEMBL38380,exact,0
+816,pentaborate,CHEMBL5316166,exact,0
+817,tau2,,none,0
+818,t807 pet,,none,1
+819,exenatide,CHEMBL414357,exact,0
+820,mlc601,,none,0
+821,choline bitartrate,CHEMBL2105935,exact,0
+822,vitacholine,,none,0
+823,choline,CHEMBL920,exact,0
+824,citalopram celexa,,none,0
+825,perphenazine trilafon,,none,0
+826,xanomeline,CHEMBL21536,exact,0
+827,trospium,CHEMBL1888176,exact,0
+828,bcg vaccine,CHEMBL2108905,exact,0
+829,app-311,CHEMBL5999955,exact,0
+830,cere-110 adeno-associated virus surgery,,none,0
+831,combined metabolic activators,,none,0
+832,encapsulated probiotic preparation,,none,0
+833,e2511,,none,0
+834,lhp588,,none,0
+835,candesartan multivitamin-mineral containing vitamin d and calcium increased hygiene and a tooth lozenge,,none,0
+836,pf974,,none,1
+837,temporal interference ti,,none,0
+838,aro-mapt,,none,0
+839,ly3439539,,none,0
+840,yangxue qingnao pills,,none,0
+841,active native estradiol,,none,0
+842,testosterone,CHEMBL386630,exact,0
+843,protollin,,none,0
+844,adx-001,,none,0
+845,facinicline,CHEMBL2151439,exact,0
+846,t-817,CHEMBL4302089,exact,0
+847,lamivudine,CHEMBL141,exact,0
+848,choline alfoscerate,CHEMBL6067974,exact,0
+849,dietary intervention,,none,0
+850,pi2620,,none,1
+851,edaravone,CHEMBL290916,exact,0
+852,av-1959d,,none,0
+853,ttyp01 tables,,none,0
+854,fluconazole,CHEMBL106,exact,0
+855,dnl921,,none,0
+856,mirtazapine,CHEMBL654,exact,0
+857,brivaracetam,CHEMBL607400,exact,0
+858,ly3202626,,none,0
+859,medical cannabis,,none,0
+860,ak152,,none,0
+861,nni-362,,none,0
+862,pf-05212377,CHEMBL3329435,exact,0
+863,dronabinol,CHEMBL465,exact,0
+864,guanfacine,CHEMBL862,exact,0
+865,evp-0962,,none,0
+866,booster vaccine,,none,0
+867,123i av94,,none,0
+868,astragalus membranaceus root,,none,0
+869,thn391,,none,0
+870,rph201,,none,0
+871,grapeseed phenol extract,,none,0
+872,perflutren,CHEMBL1663,exact,0
+873,bradanicline,CHEMBL1258006,exact,0
+874,t-817ma-h,,none,0
+875,t-817ma-l,,none,0
+876,br4002,,none,0
+877,br4002-1,,none,0
+878,cgb3002,,none,0
+879,comparator drug,,none,0
+880,snp318,,none,0
+881,rifaximin 550 milligrams,,none,0
+882,leuprolide,CHEMBL1201199,exact,0
+883,sra-444,,none,0
+884,wei li bai,,none,0
+885,mf59,,none,0
+886,abt-354,,none,0
+887,ginkgo biloba dispersible,,none,0
+888,donepezil ginkgo biloba dispersible,,none,0
+889,htl-9936,CHEMBL5314959,exact,0
+890,mni-952,,none,1
+891,mk-6240 185 mbq,,none,1
+892,mk-6240 160 mbq,,none,1
+893,clinic and neuropsychologic evaluation,,none,0
+894,apolipoprotein e genotyping,,none,0
+895,study of cerebrospinal fluid,,none,0
+896,igc ad1,,none,0
+897,gemfibrozil,CHEMBL457,exact,0
+898,cms-121,CHEMBL1951865,exact,0
+899,biib076,,none,0
+900,bromocriptine,CHEMBL493,exact,0
+901,htl0009936 modified release,,none,0
+902,htl0009936 immediate release,,none,0
+903,nilotinib be,,none,0
+904,ro-948,,none,1
+905,mk-8189,CHEMBL5314924,exact,0
+906,htl0018318,,none,0
+907,galantamine and donepezil,,none,0
+908,lyn-057,,none,0
+909,tdap,,none,0
+910,123i mni-308,,none,0
+911,caffeine,CHEMBL113,exact,0
+912,dasatinib anhydrous,CHEMBL1421,exact,0
+913,quercetin,CHEMBL50,exact,0
+914,ibutamoren,CHEMBL13817,compact,0
+915,radiopharmaceuticals,,none,0
+916,sage,,none,0
+917,soy isoflavones,CHEMBL4298060,exact,0
+918,filgrastim,CHEMBL1201567,exact,0
+919,pbr111,,none,1
+920,active treatment- ct1812,,none,0
+921,sertraline zoloft,,none,0
+922,prednisone,CHEMBL635,exact,0
+923,av 1451,,none,1
+924,a positon emission tomography exam,,none,0
+925,aci-35 030,,none,0
+926,jaci-35 054,,none,0
+927,carvedilol,CHEMBL723,exact,0
+928,aqw051,CHEMBL3545232,exact,0
+929,alzheimer disease,,none,0
+930,asn51,,none,0
+931,24hrs,,none,0
+932,l-deprenyl-d2,,none,1
+933,hydralazine,CHEMBL276832,exact,0
+934,3f4ap,,none,1
+935,ro7812653,,none,0
+936,human umbilical cord derived msc,,none,0
+937,gal-101 salt,,none,0
+938,hb-admscs,,none,0
+939,fecal microbiota transplant,,none,0
+940,mc1,,none,1
+941,ps13,,none,1
+942,administer leqemi,,none,0
+943,kg every two weeks,,none,0
+944,acetaminophen,CHEMBL112,exact,0
+945,pm012,,none,0
+946,gosuranemab,CHEMBL3990042,exact,0
+947,ifn-alpha2a,,none,0
+948,dexmedetomidine and midodrine,,none,0
+949,resequinil,CHEMBL2107801,exact,0
+950,varenicline,CHEMBL1076903,exact,0
+951,mlc 901,,none,0
+952,fk-962,CHEMBL4303387,exact,0
+953,fenm,,none,0
+954,phenserine,CHEMBL74926,exact,0
+955,human mesenchymal stem cells and lactated riunger s,,none,0
+956,riluzole,CHEMBL744,exact,0
+957,lu af87908,,none,0
+958,ceperognastat,CHEMBL5095251,exact,0
+959,mib-626,,none,0
+960,bumetanide,CHEMBL1072,exact,0
+961,acetylcarnitine,CHEMBL1697733,exact,0
+962,axon peptide 108,,none,0
+963,sunflower oil,,none,0
+964,maltodextrin,CHEMBL2107951,exact,0
+965,hyoscine s c,,none,0
+966,pib pet,,none,1
+967,brand name for cerebrolysin cerebrolysin,,none,0
+968,quinidine,CHEMBL1294,exact,0
+969,lortab,,none,0
