@@ -77,6 +77,23 @@ names = pd.concat([iv, other], ignore_index=True)
 # 3. Drop placebos and similar non-drug comparators
 # ---------------------------------------------------------------------------
 PLACEBO = re.compile(r"placebo|sugar pill|dummy|sham|vehicle", re.I)
+
+# Generic placeholders that aren't a specific drug
+JUNK_NAMES = {
+    "study drug", "study medication", "investigational product", "investigational drug",
+    "active drug", "active", "drug", "treatment", "standard care", "standard of care",
+    "usual care", "control", "day", "days", "week", "weeks", "dose", "doses",
+}
+
+# PET/SPECT imaging agents: used to SEE amyloid/tau, not to treat Alzheimer's.
+# Flagged (not dropped) so the team can decide whether to exclude them.
+DIAGNOSTIC = re.compile(
+    r"florbetapir|florbetaben|flutemetamol|flortaucipir|pittsburgh compound|\bpib\b|"
+    r"av-?45|av-?1451|mk-?6240|pi-?2620|\bfdg\b|fluorodeoxyglucose|"
+    r"\b18f\b|\bf ?-?18\b|\[18f\]|\b11c\b|\bc-?11\b|99m ?tc|technetium|gadolinium|"
+    r"tracer|radioligand|contrast agent",
+    re.I,
+)
 placebo_ids = set(names.loc[names["raw_name"].str.contains(PLACEBO, na=False), "intervention_id"])
 names = names[~names["intervention_id"].isin(placebo_ids)]
 
@@ -89,13 +106,21 @@ DOSE = re.compile(
 FORM_ROUTE = re.compile(
     r"\b(iv|intravenous|oral|orally|subcutaneous|sc|im|intramuscular|intranasal|"
     r"transdermal|patch|tablets?|capsules?|injection|infusion|solution|"
-    r"suspension|extended[- ]release|er|xr|sr|daily|once|twice|bid|qd|tid)\b",
+    r"suspension|extended[- ]release|er|xr|sr|daily|once|twice|bid|qd|tid|"
+    r"injections|infusions|tablet|per|a day|times|weekly|monthly|"
+    r"low dose|high dose|dose)\b",
     re.I,
 )
 
 
+ISOTOPE = re.compile(r"\[?\b(18f|f-?18|11c|c-?11)\b\]?\s*-?", re.I)
+PREFIX = re.compile(r"^(active|drug|biological|experimental)\s*:\s*", re.I)
+
+
 def normalize(name):
     s = str(name).lower()
+    s = PREFIX.sub("", s)
+    s = ISOTOPE.sub(" ", s)
     s = DOSE.sub(" ", s)
     s = FORM_ROUTE.sub(" ", s)
     s = re.sub(r"[^\w\s\-]", " ", s)   # drop punctuation except hyphens
@@ -121,7 +146,7 @@ for r in names.itertuples(index=False):
         is_combo = len(parts) > 1
         for part in parts:
             norm = normalize(part)
-            if len(norm) >= 3:          # skip leftovers like "a" or "1"
+            if len(norm) >= 3 and norm not in JUNK_NAMES:  # skip "a", "1", "day", "study drug"
                 rows.append({
                     "nct_id": r.nct_id,
                     "intervention_id": r.intervention_id,
@@ -130,6 +155,7 @@ for r in names.itertuples(index=False):
                     "raw_name": raw,
                     "normalized_name": norm,
                     "is_combination": is_combo,
+                    "is_diagnostic": bool(DIAGNOSTIC.search(raw)),
                 })
 
 out = pd.DataFrame(rows).drop_duplicates(subset=["intervention_id", "normalized_name"])
@@ -143,6 +169,7 @@ print(f"Drug/biological interventions kept:  {iv['intervention_id'].nunique() - 
 print(f"Placebo interventions dropped:       {len(placebo_ids):,}")
 print(f"Name rows written:                   {len(out):,}")
 print(f"Distinct normalized names:           {out['normalized_name'].nunique():,}")
+print(f"Names flagged as imaging/diagnostic:  {out.loc[out['is_diagnostic'], 'normalized_name'].nunique():,}")
 print("\nMost common normalized names:")
 print(out["normalized_name"].value_counts().head(15).to_string())
 print(f"\nWrote {OUT/'alzheimer_nct_ids_draft.csv'} and {OUT/'drug_names.csv'}")

@@ -1,699 +1,682 @@
-normalized_name,chembl_id,chembl_pref_name,match_method,n_trials,example_raw_name
-donepezil,CHEMBL502,DONEPEZIL,exact,81,donepezil
-aricept,CHEMBL502,DONEPEZIL,exact,49,donezepil (Aricept)
-memantine,CHEMBL807,MEMANTINE,exact,35,Memantine
-amyvid,CHEMBL1908919,FLORBETAPIR,exact,30,Amyvid
-florbetapir f 18,CHEMBL1908919,FLORBETAPIR,exact,27,florbetapir F 18
-rivastigmine,CHEMBL636,RIVASTIGMINE,exact,26,Rivastigmine transdermal patch
-18f-av-45,CHEMBL1908919,FLORBETAPIR,exact,26,18F-AV-45
-florbetapir,CHEMBL1908919,FLORBETAPIR,exact,22,florbetapir (18F)
-dimebon,CHEMBL589390,LATREPIRDINE,exact,18,Dimebon + Dextromethorphan
-18f-av-1451,CHEMBL3546271,FLORTAUCIPIR,exact,18,18F-AV-1451
-flortaucipir f18,CHEMBL3546271,FLORTAUCIPIR,exact,17,Flortaucipir F18
-galantamine,CHEMBL659,GALANTAMINE,exact,16,Galantamine
-donanemab,CHEMBL4297245,DONANEMAB,exact,14,donanemab
-donepezil hydrochloride,CHEMBL502,DONEPEZIL,exact,14,Donepezil Hydrochloride
-f-18 t807,CHEMBL3546271,FLORTAUCIPIR,compact,13,[F-18]T807
-gantenerumab,CHEMBL1743025,GANTENERUMAB,exact,13,Gantenerumab
-lecanemab,CHEMBL3833321,LECANEMAB,exact,13,Lecanemab
-rosiglitazone,CHEMBL121,ROSIGLITAZONE,exact,12,Rosiglitazone
-bapineuzumab,CHEMBL2108576,BAPINEUZUMAB,exact,12,bapineuzumab
-galantamine hydrobromide,CHEMBL659,GALANTAMINE,exact,12,Galantamine hydrobromide
-risperidone,CHEMBL85,RISPERIDONE,exact,12,risperidone
-bms-708163,CHEMBL1090771,AVAGACESTAT,exact,12,BMS-708163
-ly3002813,CHEMBL4297245,DONANEMAB,exact,12,LY3002813
-namenda,CHEMBL807,MEMANTINE,exact,11,Namenda
-aducanumab,CHEMBL3039540,ADUCANUMAB,exact,11,Aducanumab (BIIB037)
-ly2062430,CHEMBL1743072,SOLANEZUMAB,exact,11,LY2062430
-jnj-54861911,CHEMBL3916243,ATABECESTAT,exact,11,"JNJ-54861911, 10 mg"
-ly3191748,CHEMBL3546271,FLORTAUCIPIR,exact,11,LY3191748
-sam-531,CHEMBL2103880,CERLAPIRDINE,exact,10,SAM-531
-solanezumab,CHEMBL1743072,SOLANEZUMAB,exact,10,solanezumab
-acc-001,CHEMBL2108058,VANUTIDE CRIDIFICAR,exact,9,ACC-001
-insulin,CHEMBL1201631,INSULIN HUMAN,exact,9,Insulin (Humulin® R U-100)
-ebixa,CHEMBL807,MEMANTINE,exact,9,Ebixa
-ban2401,CHEMBL3833321,LECANEMAB,exact,9,BAN2401 2.5 mg/kg
-levetiracetam,CHEMBL1286,LEVETIRACETAM,exact,9,Levetiracetam 250mg
-methylphenidate,CHEMBL796,METHYLPHENIDATE,exact,9,Transdermal Methylphenidate
-aab-001,CHEMBL2108576,BAPINEUZUMAB,exact,9,AAB-001
-escitalopram,CHEMBL1508,ESCITALOPRAM,exact,8,Escitalopram (Lexapro)
-exelon,CHEMBL636,RIVASTIGMINE,exact,8,Exelon
-pti-125,CHEMBL4650230,SIMUFILAM,exact,8,50 mg PTI-125
-lexapro,CHEMBL1508,ESCITALOPRAM,exact,7,Escitalopram (Lexapro)
-azd3480,CHEMBL188462,ISPRONICLINE,exact,7,AZD3480
-pf-04360365,CHEMBL1743058,PONEZUMAB,exact,7,PF-04360365 10 mg/kg
-biib037,CHEMBL3039540,ADUCANUMAB,exact,7,Aducanumab (BIIB037)
-ag10,CHEMBL3940890,ACORAMIDIS,exact,7,AG10
-abt-126,CHEMBL3545231,ABT-126,exact,7,ABT-126
-cad106,CHEMBL2108328,AMILOMOTIDE,exact,6,CAD106
-crenezumab,CHEMBL1743004,CRENEZUMAB,exact,6,Crenezumab
-tricaprilin,CHEMBL1406148,TRICAPRILIN,exact,6,tricaprilin
-simufilam,CHEMBL4650230,SIMUFILAM,exact,6,Simufilam 100 mg tablet
-simvastatin,CHEMBL1064,SIMVASTATIN,exact,6,Simvastatin
-flutemetamol,CHEMBL579205,FLUTEMETAMOL,exact,6,Flutemetamol (Vizamyl)
-aripiprazole,CHEMBL1112,ARIPIPRAZOLE,exact,6,aripiprazole
-idalopirdine,CHEMBL3286580,IDALOPIRDINE,exact,6,Idalopirdine
-tauvid,CHEMBL3546271,FLORTAUCIPIR,exact,6,Tauvid
-18f flutemetamol,CHEMBL579205,FLUTEMETAMOL,compact,6,[18F]Flutemetamol
-azd3293,CHEMBL3989948,LANABECESTAT,exact,6,AZD3293
-acoramidis,CHEMBL3940890,ACORAMIDIS,exact,6,Acoramidis
-lecozotan,CHEMBL372205,LECOZOTAN,exact,6,lecozotan SR
-lu ae58054,CHEMBL3286580,IDALOPIRDINE,exact,5,Lu AE58054
-dexamethasone,CHEMBL384467,DEXAMETHASONE,exact,5,Dexamethasone
-posiphen,CHEMBL4297417,BUNTANETAP,exact,5,Posiphen
-ro4909832,CHEMBL1743025,GANTENERUMAB,compact,5,RO4909832
-florbetaben,CHEMBL1908906,FLORBETABEN,exact,5,Florbetaben (BAY94-9172)
-memantine hydrochloride,CHEMBL807,MEMANTINE,exact,5,Memantine Hydrochloride Tablets
-ly3372993,CHEMBL5095484,REMTERNETUG,exact,5,LY3372993
-e2609,CHEMBL4204869,ELENBECESTAT,exact,5,E2609
-sb-742457,CHEMBL1083390,INTEPIRDINE,exact,5,SB-742457
-ritalin,CHEMBL796,METHYLPHENIDATE,exact,5,Ritalin
-gv-971,CHEMBL4650397,GV-971,exact,5,GV-971 capsule
-donepezil hcl,CHEMBL502,DONEPEZIL,exact,4,Donepezil HCL
-mabt5102a,CHEMBL1743004,CRENEZUMAB,exact,4,MABT5102A
-quetiapine,CHEMBL716,QUETIAPINE,exact,4,Quetiapine
-ly450139,CHEMBL520733,SEMAGACESTAT,exact,4,LY450139
-remternetug,CHEMBL5095484,REMTERNETUG,exact,4,Remternetug (SC)
-bryostatin 1,CHEMBL449158,BRYOSTATIN 1,exact,4,Bryostatin 1
-quercetin,CHEMBL50,QUERCETIN,exact,4,Quercetin
-qs-21,CHEMBL4297817,QS-21,exact,4,ACC-001 (10 mcg) + QS-21
-dasatinib,CHEMBL1421,DASATINIB ANHYDROUS,exact,4,Dasatinib
-bpn14770,CHEMBL4541964,ZATOLMILAST,exact,4,BPN14770
-brexpiprazole,CHEMBL2105760,BREXPIPRAZOLE,exact,4,Brexpiprazole
-mk-8931,CHEMBL3301601,VERUBECESTAT,exact,4,MK-8931
-daridorexant,CHEMBL4297590,DARIDOREXANT,exact,4,Daridorexant 50 mg
-ro7126209,CHEMBL5095377,TRONTINEMAB,exact,4,RO7126209
-olanzapine,CHEMBL715,OLANZAPINE,exact,4,Olanzapine
-ly2886721,CHEMBL2396989,LY-2886721,exact,4,LY2886721
-e2814,CHEMBL6068452,ETALANETUG,exact,4,E2814
-lithium carbonate,CHEMBL1200826,LITHIUM CARBONATE,exact,4,Lithium Carbonate
-xpro1595,CHEMBL4802208,PEGIPANERMIN,exact,4,XPro1595
-moxifloxacin,CHEMBL32,MOXIFLOXACIN,exact,4,Moxifloxacin
-keppra,CHEMBL1286,LEVETIRACETAM,exact,4,Keppra
-itraconazole,CHEMBL64391,ITRACONAZOLE,exact,4,Itraconazole 200 mg
-ac-1202,CHEMBL1406148,TRICAPRILIN,exact,4,AC-1202
-trontinemab,CHEMBL5095377,TRONTINEMAB,exact,4,Trontinemab
-semaglutide,CHEMBL2108724,SEMAGLUTIDE,exact,4,Semaglutide
-ibuprofen,CHEMBL521,IBUPROFEN,exact,4,Ibuprofen
-vitamin e,CHEMBL3989727,VITAMIN E,exact,4,Vitamin E
-saline,CHEMBL1200574,SODIUM CHLORIDE,exact,4,Saline
-estrogen,CHEMBL592868,ESTROGEN,exact,4,Estrogen
-vx-745,CHEMBL119385,NEFLAMAPIMOD,exact,4,VX-745
-18f-mk-6240,CHEMBL4804173,FLORQUINITAU,compact,4,18F-MK-6240
-trx0237,CHEMBL549963,HYDROMETHYLTHIONINE,exact,4,TRx0237 16 mg/day
-tertomotide,CHEMBL2108308,TERTOMOTIDE,exact,4,Tertomotide 0.84mg
-evp-6124,CHEMBL2151572,ENCENICLINE,exact,4,EVP-6124
-gv1001,CHEMBL2108308,TERTOMOTIDE,exact,4,GV1001 0.56mg
-e2020,CHEMBL502,DONEPEZIL,exact,3,E2020
-mpc-7869,CHEMBL190083,TARENFLURBIL,exact,3,MPC-7869
-gsk2647544,CHEMBL3634561,GSK-2647544,exact,3,GSK2647544
-ro7105705,CHEMBL4298093,SEMORINEMAB,exact,3,RO7105705
-talsaclidine,CHEMBL2111051,TALSACLIDINE,exact,3,Talsaclidine
-neuraceq,CHEMBL1908906,FLORBETABEN,exact,3,Neuraceq (florbetaben 18F)
-citalopram,CHEMBL549,CITALOPRAM,exact,3,Citalopram
-xpro,CHEMBL4802208,PEGIPANERMIN,exact,3,INB03/XPro™
-xanamem,CHEMBL6068050,EMESTEDASTAT,exact,3,Xanamem
-f-18 pmpbb3,CHEMBL5095503,FLORZOLOTAU,exact,3,F-18 PMPBB3
-leukine,CHEMBL1201670,SARGRAMOSTIM,exact,3,Leukine
-pf-01913539,CHEMBL589390,LATREPIRDINE,exact,3,PF-01913539 5 mg
-rvt-101,CHEMBL1083390,INTEPIRDINE,exact,3,RVT-101 35 mg
-t3d-959,CHEMBL3545176,DB959,exact,3,T3D-959
-minipress,CHEMBL2,PRAZOSIN,exact,3,Minipress
-trospium chloride,CHEMBL1888176,TROSPIUM,exact,3,Xanomeline/Trospium Chloride Capsule
-dn-tnf,CHEMBL4802208,PEGIPANERMIN,exact,3,DN-TNF
-ly3303560,CHEMBL4298021,ZAGOTENEMAB,exact,3,LY3303560 - IV
-dextromethorphan,CHEMBL52440,DEXTROMETHORPHAN,exact,3,Dextromethorphan
-ly3314814,CHEMBL3989948,LANABECESTAT,exact,3,LY3314814
-vizamyl,CHEMBL579205,FLUTEMETAMOL,exact,3,Flutemetamol (Vizamyl)
-divalproex,CHEMBL109,VALPROIC ACID,exact,3,Divalproex ER
-masitinib,CHEMBL1908391,MASITINIB,exact,3,Masitinib
-18f-mk6240,CHEMBL4804173,FLORQUINITAU,compact,3,18F-MK6240
-zocor,CHEMBL1064,SIMVASTATIN,exact,3,Zocor
-abt-089,CHEMBL127071,POZANICLINE,exact,3,ABT-089
-memantine hcl,CHEMBL807,MEMANTINE,exact,3,memantine HCl
-gsi-953,CHEMBL463981,BEGACESTAT,exact,3,GSI-953
-ab1010,CHEMBL1908391,MASITINIB,exact,3,masitinib (AB1010)
-metformin,CHEMBL1431,METFORMIN,exact,3,Metformin
-ttp488,CHEMBL3989929,AZELIRAGON,exact,3,TTP488
-11c-pib,CHEMBL93124,PITTSBURGH COMPOUND B UNLABELLED,compact,3,11C-PIB
-pimavanserin,CHEMBL2111101,PIMAVANSERIN,exact,3,Pimavanserin
-pf-04447943,CHEMBL2179105,EDELINONTRINE,exact,3,PF-04447943
-agb101,CHEMBL1286,LEVETIRACETAM,compact,3,AGB101 220 mg tablet
-pioglitazone,CHEMBL595,PIOGLITAZONE,exact,3,pioglitazone
-inb03,CHEMBL4802208,PEGIPANERMIN,exact,3,INB03/XPro™
-bms-984923,CHEMBL4571075,BMS-984923,exact,3,BMS-984923
-18f apn-1607,CHEMBL5095503,FLORZOLOTAU,compact,3,[18F]APN-1607
-anavex2-73,CHEMBL4297224,BLARCAMESINE,exact,3,ANAVEX2-73 Oral
-semagacestat,CHEMBL520733,SEMAGACESTAT,exact,3,semagacestat
-anle138b,CHEMBL4748063,EMRUSOLMIN,exact,3,anle138b
-bi 409306,CHEMBL4206492,OSORESNONTRINE,exact,3,BI 409306 25 mg
-scyllo-inositol,CHEMBL468154,SCYLLITOL,exact,3,ELND005 (scyllo-inositol)
-scopolamine,CHEMBL569713,SCOPOLAMINE,exact,3,Scopolamine 0.6 MG/ML
-lanabecestat,CHEMBL3989948,LANABECESTAT,exact,3,Lanabecestat
-rapamycin,CHEMBL413,SIROLIMUS,exact,3,Rapamycin
-ena713,CHEMBL636,RIVASTIGMINE,compact,3,ENA713
-razadyne,CHEMBL659,GALANTAMINE,exact,3,Razadyne ER
-xanomeline,CHEMBL21536,XANOMELINE,exact,3,Xanomeline/Trospium Chloride Capsule
-ath-1017,CHEMBL5095419,FOSGONIMETON,exact,3,ATH-1017
-azeliragon,CHEMBL3989929,AZELIRAGON,exact,3,Azeliragon
-atorvastatin,CHEMBL1487,ATORVASTATIN,exact,3,Atorvastatin
-xenp1595,CHEMBL4802208,PEGIPANERMIN,exact,3,XENP1595
-prx-03140,CHEMBL3306918,PRX-03140,exact,3,PRX-03140
-verubecestat,CHEMBL3301601,VERUBECESTAT,exact,3,Verubecestat 12 mg (Parts 1 and 2)
-empagliflozin,CHEMBL2107830,EMPAGLIFLOZIN,exact,3,empagliflozin (Jardiance) 25 mg
-snk01,CHEMBL5314888,TROCULEUCEL,exact,3,SNK01
-elnd005,CHEMBL468154,SCYLLITOL,exact,3,ELND005
-pittsburgh compound b,CHEMBL93124,PITTSBURGH COMPOUND B UNLABELLED,exact,3,Pittsburgh Compound B (C-11 PiB)
-caffeine,CHEMBL113,CAFFEINE,exact,3,Caffeine
-buntanetap,CHEMBL4297417,BUNTANETAP,exact,3,buntanetap/posiphen
-pq912,CHEMBL3659477,VAROGLUTAMSTAT,exact,3,PQ912
-prazosin,CHEMBL2,PRAZOSIN,exact,3,Prazosin
-allopregnanolone,CHEMBL207538,BREXANOLONE,exact,3,Allopregnanolone
-progesterone,CHEMBL103,PROGESTERONE,exact,3,Progesterone
-htl0009936,CHEMBL5314959,HTL-9936,exact,2,HTL0009936
-gsk933776,CHEMBL2109300,GSK933776,exact,2,GSK933776
-iti-007,CHEMBL3306803,LUMATEPERONE,exact,2,ITI-007
-insulin glulisine,CHEMBL1201613,INSULIN GLULISINE,exact,2,Insulin glulisine
-insulin detemir,CHEMBL2104391,INSULIN DETEMIR,exact,2,insulin detemir
-lenalidomide,CHEMBL848,LENALIDOMIDE,exact,2,Lenalidomide 10 mg
-jnj-63733657,CHEMBL4650402,POSDINEMAB,exact,2,JNJ-63733657
-gsk239512,CHEMBL3092650,GSK239512,exact,2,GSK239512
-idazoxan,CHEMBL10316,IDAZOXAN,exact,2,Idazoxan
-insulin aspart,CHEMBL1201496,INSULIN ASPART,exact,2,Insulin Aspart
-gammagard liquid,CHEMBL1201599,HUMAN IMMUNOGLOBULIN G,exact,2,Gammagard Liquid
-ketoconazole,CHEMBL157101,KETOCONAZOLE,exact,2,Dimebon + Ketoconazole
-kisunla,CHEMBL4297245,DONANEMAB,exact,2,Kisunla
-leuprolide acetate,CHEMBL1201199,LEUPROLIDE,exact,2,Leuprolide acetate
-ginkgo biloba extract,CHEMBL2108466,GINKGO,exact,2,Ginkgo Biloba Extract
-levemir,CHEMBL2104391,INSULIN DETEMIR,exact,2,Levemir
-lorazepam,CHEMBL580,LORAZEPAM,exact,2,lorazepam
-lithium,CHEMBL1201333,LITHIUM,exact,2,Lithium
-leqembi,CHEMBL3833321,LECANEMAB,exact,2,Leqembi
-lipitor,CHEMBL1487,ATORVASTATIN,exact,2,Lipitor
-liraglutide,CHEMBL4084119,LIRAGLUTIDE,exact,2,Liraglutide
-huperzine a,CHEMBL395280,HUPERZINE A,exact,2,Huperzine A
-lemborexant,CHEMBL3545367,LEMBOREXANT,exact,2,Lemborexant 10 mg
-posiphen tartrate,CHEMBL4297417,BUNTANETAP,exact,2,Posiphen® tartrate capsules
-ly451395,CHEMBL1277001,MIBAMPATOR,exact,2,LY451395
-seroquel,CHEMBL716,QUETIAPINE,exact,2,Seroquel
-suvn-502,CHEMBL4117187,MASUPIRDINE,exact,2,SUVN-502
-st101,CHEMBL4297437,ISMIDENON,exact,2,ST101
-sra-333,CHEMBL372205,LECOZOTAN,exact,2,SRA-333
-sr57667b,CHEMBL2107767,PALIRODEN,exact,2,SR57667B
-spg302,CHEMBL5314966,SPG-302,exact,2,SPG302
-sirolimus,CHEMBL413,SIROLIMUS,exact,2,Sirolimus
-semorinemab,CHEMBL4298093,SEMORINEMAB,exact,2,Semorinemab
-t807,CHEMBL3546271,FLORTAUCIPIR,exact,2,T807
-sch 900931,CHEMBL3301601,VERUBECESTAT,exact,2,SCH 900931
-saracatinib,CHEMBL217092,SARACATINIB,exact,2,saracatinib
-sage-718,CHEMBL5095095,DALZANEMDOR,exact,2,SAGE-718
-sabirnetug,CHEMBL5314772,SABIRNETUG,exact,2,sabirnetug
-rybelsus,CHEMBL2108724,SEMAGLUTIDE,exact,2,Semaglutide (Rybelsus®)
-rotigotine,CHEMBL1303,ROTIGOTINE,exact,2,Rotigotine transdermal patch
-suvorexant,CHEMBL1083659,SUVOREXANT,exact,2,Suvorexant 20 mg
-tafamidis,CHEMBL2103837,TAFAMIDIS,exact,2,Tafamidis
-rilapladib,CHEMBL2104981,RILAPLADIB,exact,2,250mg rilapladib
-vanutide cridificar,CHEMBL2108058,VANUTIDE CRIDIFICAR,exact,2,ACC-001 (vanutide cridificar)
-xaliproden,CHEMBL1512580,XALIPRODEN,exact,2,xaliproden (SR57746A)
-warfarin,CHEMBL1464,WARFARIN,exact,2,Warfarin
-vitamin d,CHEMBL1536,ERGOCALCIFEROL,exact,2,Vitamin D
-venlafaxine,CHEMBL637,VENLAFAXINE,exact,2,Venlafaxine
-varoglutamstat,CHEMBL3659477,VAROGLUTAMSTAT,exact,2,Varoglutamstat
-varenicline,CHEMBL1076903,VARENICLINE,exact,2,Varenicline
-valtrex,CHEMBL1349,VALACYCLOVIR,exact,2,Valtrex
-targretin,CHEMBL1023,BEXAROTENE,exact,2,Targretin®
-ue2343,CHEMBL6068050,EMESTEDASTAT,exact,2,UE2343
-trx0014,CHEMBL191083,METHYLENE BLUE CATION,exact,2,TRx0014
-trazodone,CHEMBL621,TRAZODONE,exact,2,Trazodone
-tilavonemab,CHEMBL4297860,TILAVONEMAB,exact,2,Tilavonemab
-tideglusib,CHEMBL3545157,TIDEGLUSIB,exact,2,tideglusib
-telmisartan,CHEMBL1017,TELMISARTAN,exact,2,Telmisartan 20mg
-risperdal,CHEMBL85,RISPERIDONE,exact,2,Risperdal
-rifampin,CHEMBL374478,RIFAMPIN,exact,2,rifampin
-masupirdine,CHEMBL4117187,MASUPIRDINE,exact,2,Masupirdine 50 mg
-mtau9937a,CHEMBL4298093,SEMORINEMAB,exact,2,MTAU9937A
-nicotinamide,CHEMBL1140,NIACINAMIDE,exact,2,Nicotinamide
-neu-p11,CHEMBL4297523,PIROMELATINE,exact,2,Neu-P11
-neflamapimod,CHEMBL119385,NEFLAMAPIMOD,exact,2,neflamapimod
-ne3107,CHEMBL4297284,BEZISTERIM,exact,2,NE3107
-naproxen,CHEMBL154,NAPROXEN,exact,2,Naproxen
-nabilone,CHEMBL2218896,NABILONE,exact,2,Nabilone
-mt-4666,CHEMBL2151572,ENCENICLINE,exact,2,MT-4666
-np031112,CHEMBL3545157,TIDEGLUSIB,exact,2,NP031112
-modafinil,CHEMBL1373,MODAFINIL,exact,2,modafinil
-mivelsiran,CHEMBL5314850,MIVELSIRAN,exact,2,Mivelsiran
-mirtazapine,CHEMBL654,MIRTAZAPINE,exact,2,Mirtazapine
-midazolam,CHEMBL655,MIDAZOLAM,exact,2,Midazolam
-micardis,CHEMBL1017,TELMISARTAN,exact,2,Micardis
-melatonin,CHEMBL45,MELATONIN,exact,2,Melatonin
-nicotine,CHEMBL3,NICOTINE,exact,2,Nicotine Transdermal Patch
-obicetrapib,CHEMBL3785197,OBICETRAPIB,exact,2,Obicetrapib 10 mg
-rifampicin,CHEMBL374478,RIFAMPIN,exact,2,rifampicin
-provigil,CHEMBL1373,MODAFINIL,exact,2,Provigil
-rifadin,CHEMBL374478,RIFAMPIN,exact,2,Rifadin
-revusiran,CHEMBL4594492,REVUSIRAN,exact,2,Revusiran (ALN-TTRSC)
-rasagiline,CHEMBL887,RASAGILINE,exact,2,Rasagiline
-raloxifene,CHEMBL81,RALOXIFENE,exact,2,Raloxifene
-qs21,CHEMBL4297817,QS-21,exact,2,ACC-001+ QS21 (3mcg)
-psilocybin,CHEMBL194378,PSILOCYBIN,exact,2,Psilocybin
-propofol,CHEMBL526,PROPOFOL,exact,2,Propofol
-octohydroaminoacridine succinate,CHEMBL263198,OCTAAMINOACRIDINE,exact,2,Octohydroaminoacridine Succinate Tablets
-piromelatine,CHEMBL4297523,PIROMELATINE,exact,2,Piromelatine
-pf-05212377,CHEMBL3329435,PF-05212377,exact,2,PF-05212377
-paz-417,CHEMBL325424,ALEPLASININ,exact,2,PAZ-417
-paracetamol,CHEMBL112,ACETAMINOPHEN,exact,2,Paracetamol
-orm-12741,CHEMBL4297312,ORM-12741,exact,2,ORM-12741
-opc-34712,CHEMBL2105760,BREXPIPRAZOLE,exact,2,OPC-34712
-fx-1006a,CHEMBL2103837,TAFAMIDIS,exact,2,Fx-1006A
-0 9 nacl,CHEMBL1200574,SODIUM CHLORIDE,compact,2,Sterile Normal Saline (0.9% NaCl)
-azd1446,CHEMBL2179529,AZD1446,exact,2,AZD1446
-cx516,CHEMBL136800,CX516,exact,2,CX516
-cromolyn,CHEMBL428880,CROMOLYN,exact,2,ALZT-OP1 (cromolyn and ibuprofen) ALZT-OP1a (cromolyn) and ALZT-OP1b (ibuprofen)
-bexarotene,CHEMBL1023,BEXAROTENE,exact,2,Bexarotene
-18f nav4694,CHEMBL2048308,FLUTAFURANOL,compact,2,[18F]NAV4694
-bupropion,CHEMBL894,BUPROPION,exact,2,Bupropion
-emtriva,CHEMBL885,EMTRICITABINE,exact,2,Emtriva Capsule
-cilostazol,CHEMBL799,CILOSTAZOL,exact,2,Cilostazol
-datscan,CHEMBL1945778,IOFLUPANE,exact,2,DatSCAN
-azd0530,CHEMBL217092,SARACATINIB,exact,2,AZD0530 100mg daily
-daratumumab,CHEMBL1743007,DARATUMUMAB,exact,2,Daratumumab SC
-emtricitabine,CHEMBL885,EMTRICITABINE,exact,2,Emtricitabine (FTC)
-18f mk6240,CHEMBL4804173,FLORQUINITAU,compact,2,[18F]MK6240
-aldesleukin,CHEMBL1201438,ALDESLEUKIN,exact,2,Aldesleukin
-av-45,CHEMBL1908919,FLORBETAPIR,exact,2,AV-45
-effexor,CHEMBL637,VENLAFAXINE,exact,2,Effexor XR
-abbv-8e12,CHEMBL4297860,TILAVONEMAB,exact,2,ABBV-8E12
-etanercept,CHEMBL1201572,ETANERCEPT,exact,2,Etanercept
-aduhelm,CHEMBL3039540,ADUCANUMAB,exact,2,Aduhelm
-abilify,CHEMBL1112,ARIPIPRAZOLE,exact,2,Abilify
-egb761,CHEMBL2108466,GINKGO,compact,2,EGb761®
-cor388,CHEMBL5095230,ATUZAGINSTAT,exact,2,COR388
-18f mni-958,CHEMBL5095503,FLORZOLOTAU,compact,2,[18F]MNI-958
-ac-1204,CHEMBL1406148,TRICAPRILIN,exact,2,AC-1204
-fish oil,CHEMBL3833369,FISH OIL,exact,2,Fish Oil
-florbetapir f18,CHEMBL1908919,FLORBETAPIR,compact,2,Florbetapir F18
-celecoxib,CHEMBL118,CELECOXIB,exact,2,Celecoxib (Celebrex)
-dexmedetomidine,CHEMBL778,DEXMEDETOMIDINE,exact,2,Dexmedetomidine
-cbd,CHEMBL190461,CANNABIDIOL,compact,2,CBD
-11c pib,CHEMBL93124,PITTSBURGH COMPOUND B UNLABELLED,compact,2,[11C]PIB
-apidra,CHEMBL1201613,INSULIN GLULISINE,exact,2,Apidra
-depakote,CHEMBL109,VALPROIC ACID,exact,2,Depakote
-atabecestat,CHEMBL3916243,ATABECESTAT,exact,2,"Atabecestat, 5 mg"
-choline alfoscerate,CHEMBL6067974,CHOLINE ALFOSCERATE,exact,2,Choline Alfoscerate 400mg
-enbrel,CHEMBL1201572,ETANERCEPT,exact,2,Enbrel
-18f -apn-1607,CHEMBL5095503,FLORZOLOTAU,compact,2,[18F]-APN-1607
-ativan,CHEMBL580,LORAZEPAM,exact,2,Ativan
-acu193,CHEMBL5314772,SABIRNETUG,exact,2,ACU193
-atomoxetine,CHEMBL641,ATOMOXETINE,exact,2,Atomoxetine
-dayvigo,CHEMBL3545367,LEMBOREXANT,exact,2,DAYVIGO
-doxycycline,CHEMBL1433,DOXYCYCLINE ANHYDROUS,exact,2,doxycycline
-18f mk-6240,CHEMBL4804173,FLORQUINITAU,compact,2,[18F]MK-6240
-azd0328,CHEMBL2151437,AZD0328,exact,1,AZD0328
-baricitinib,CHEMBL2105759,BARICITINIB,exact,1,Baricitinib
-axura,CHEMBL807,MEMANTINE,exact,1,Axura
-azd3839,CHEMBL2177913,AZD-3839,exact,1,AZD3839
-avelox,CHEMBL32,MOXIFLOXACIN,exact,1,Avelox
-riluzole,CHEMBL744,RILUZOLE,exact,1,Riluzole
-rivastigmine tartrate,CHEMBL636,RIVASTIGMINE,exact,1,"Exelon (Rivastigmine Tartrate), Witgen (Memantine)"
-bay85-8102,CHEMBL512306,DPA-714,exact,1,F-18 DPA-714 (BAY85-8102)
-ave1625,CHEMBL3545166,DRINABANT,exact,1,AVE1625
-fluorine-18,CHEMBL1528,SODIUM FLUORIDE,exact,1,Fluorine-18
-atuzaginstat,CHEMBL5095230,ATUZAGINSTAT,exact,1,atuzaginstat
-avandia,CHEMBL121,ROSIGLITAZONE,exact,1,Avandia
-atorvastatin calcium,CHEMBL1487,ATORVASTATIN,exact,1,Atorvastatin calcium
-aqw051,CHEMBL3545232,AQW051,exact,1,AQW051
-atacand,CHEMBL1014,CANDESARTAN CILEXETIL,exact,1,Atacand
-sargramostim,CHEMBL1201670,SARGRAMOSTIM,exact,1,Sargramostim
-sapropterin,CHEMBL1201774,SAPROPTERIN,exact,1,Sapropterin
-sam-760,CHEMBL3329435,PF-05212377,exact,1,PF-05212377 (SAM-760)
-salsalate,CHEMBL154111,SALSALATE,exact,1,Salsalate
-atomoxetine hydrochloride,CHEMBL641,ATOMOXETINE,exact,1,atomoxetine hydrochloride
-atropine,CHEMBL517712,ATROPINE,exact,1,Atropine
-avagacestat,CHEMBL1090771,AVAGACESTAT,exact,1,Avagacestat
-s-equol,CHEMBL198877,AUS-131,compact,1,S-equol
-s -equol,CHEMBL198877,AUS-131,compact,1,S -Equol
-aus-131,CHEMBL198877,AUS-131,exact,1,AUS-131
-rozerem,CHEMBL1218,RAMELTEON,exact,1,Rozerem
-av45,CHEMBL1908919,FLORBETAPIR,compact,1,AV45
-roflumilast,CHEMBL193240,ROFLUMILAST,exact,1,Roflumilast
-rofecoxib,CHEMBL122,ROFECOXIB,exact,1,Rofecoxib
-rg6102,CHEMBL5095377,TRONTINEMAB,exact,1,RG6102
-rapamune,CHEMBL413,SIROLIMUS,exact,1,Rapamune
-bcg vaccine,CHEMBL2108905,BCG VACCINE,exact,1,BCG vaccine
-canakinumab,CHEMBL1201834,CANAKINUMAB,exact,1,Canakinumab
-precedex,CHEMBL778,DEXMEDETOMIDINE,exact,1,Precedex
-prazosin hcl,CHEMBL2,PRAZOSIN,exact,1,Prazosin HCl
-bumetanide,CHEMBL1072,BUMETANIDE,exact,1,Bumetanide
-pravastatin,CHEMBL1144,PRAVASTATIN,exact,1,pravastatin
-pradaxa,CHEMBL539697,DABIGATRAN ETEXILATE,exact,1,Pradaxa
-bumex,CHEMBL1072,BUMETANIDE,exact,1,Bumex
-buprenorphine,CHEMBL511142,BUPRENORPHINE,exact,1,Buprenorphine
-pomalidomide,CHEMBL43452,POMALIDOMIDE,exact,1,Pomalidomide
-caffeine citrate,CHEMBL113,CAFFEINE,exact,1,Caffeine citrate
-pitavastatin,CHEMBL1201753,PITAVASTATIN,exact,1,Pitavastatin
-candesartan,CHEMBL1016,CANDESARTAN,exact,1,Candesartan
-resveratrol,CHEMBL165,RESVERATROL,exact,1,Resveratrol
-pinitol,CHEMBL493737,METHYLINOSITOL,exact,1,Pinitol
-pimavanserin tartrate,CHEMBL2111101,PIMAVANSERIN,exact,1,Pimavanserin tartrate
-cannabidiol,CHEMBL190461,CANNABIDIOL,exact,1,Cannabidiol
-phenserine,CHEMBL74926,PHENSERINE,exact,1,Phenserine
-phenazopyridine hydrochloride,CHEMBL1242,PHENAZOPYRIDINE,exact,1,Phenazopyridine hydrochloride
-pf-06852231,CHEMBL5314557,EMRACLIDINE,exact,1,PF-06852231
-caprylic triglyceride,CHEMBL1406148,TRICAPRILIN,exact,1,caprylic triglyceride
-pf-04494700,CHEMBL3989929,AZELIRAGON,exact,1,PF-04494700
-carvedilol,CHEMBL723,CARVEDILOL,exact,1,Carvedilol
-pf-03654746,CHEMBL2151197,PF-03654746,exact,1,PF-03654746
-prednisone,CHEMBL635,PREDNISONE,exact,1,Prednisone
-probucol,CHEMBL608,PROBUCOL,exact,1,Probucol
-bromocriptine mesilate,CHEMBL493,BROMOCRIPTINE,exact,1,Bromocriptine Mesilate
-proleukin,CHEMBL1201438,ALDESLEUKIN,exact,1,Proleukin
-begacestat,CHEMBL463981,BEGACESTAT,exact,1,Begacestat
-reminyl,CHEMBL659,GALANTAMINE,exact,1,Galantamine (Reminyl®)
-remeron,CHEMBL654,MIRTAZAPINE,exact,1,Remeron
-belsomra,CHEMBL1083659,SUVOREXANT,exact,1,Belsomra
-benfotiamine,CHEMBL4303665,BENFOTIAMINE,exact,1,Benfotiamine
-benzgalantamine,CHEMBL5095056,BENZGALANTAMINE,exact,1,Benzgalantamine
-seltorexant,CHEMBL3597971,SELTOREXANT,exact,1,Seltorexant
-ramipril,CHEMBL1168,RAMIPRIL,exact,1,Ramipril
-ramelteon,CHEMBL1218,RAMELTEON,exact,1,Ramelteon
-bepranemab,CHEMBL4594612,BEPRANEMAB,exact,1,Bepranemab
-r-pramipexole,CHEMBL249420,DEXPRAMIPEXOLE,compact,1,R-pramipexole
-quinidine,CHEMBL1294,QUINIDINE,exact,1,Dextromethorphan/Quinidine
-quetiapine fumarate,CHEMBL716,QUETIAPINE,exact,1,Quetiapine Fumarate
-bhv-4157,CHEMBL4297586,TRORILUZOLE,exact,1,BHV-4157
-bifeprunox,CHEMBL218166,BIFEPRUNOX,exact,1,bifeprunox
-biib080,CHEMBL5315012,BIIB-080,exact,1,BIIB080
-biib092,CHEMBL3990042,GOSURANEMAB,exact,1,BIIB092
-blarcamesine,CHEMBL4297224,BLARCAMESINE,exact,1,Blarcamesine
-bortezomib,CHEMBL325041,BORTEZOMIB,exact,1,Bortezomib
-brivaracetam,CHEMBL607400,BRIVARACETAM,exact,1,Brivaracetam
-briviact,CHEMBL607400,BRIVARACETAM,exact,1,Briviact
-selinexor,CHEMBL3545185,SELINEXOR,exact,1,Selinexor
-siponimod,CHEMBL2336071,SIPONIMOD,exact,1,Siponimod
-androgel,CHEMBL386630,TESTOSTERONE,exact,1,AndroGel (Solvay Pharmaceuticals)
-abt-288,CHEMBL3545029,ABT-288,exact,1,ABT-288
-2-hydroxybenzylamine acetate,CHEMBL155572,2-(AMINOMETHYL)PHENOL,exact,1,2-hydroxybenzylamine acetate
-valproic acid,CHEMBL109,VALPROIC ACID,exact,1,Valproic Acid
-valproate,CHEMBL109,VALPROIC ACID,exact,1,Valproate
-valiltramiprosate,CHEMBL4650301,VALILTRAMIPROSATE,exact,1,valiltramiprosate
-valacyclovir,CHEMBL1349,VALACYCLOVIR,exact,1,Valacyclovir
-valaciclovir,CHEMBL1349,VALACYCLOVIR,exact,1,Valaciclovir 500Mg Tablet
-3tc,CHEMBL141,LAMIVUDINE,exact,1,3TC
-udenafil,CHEMBL2103849,UDENAFIL,exact,1,Zydena (Udenafil) 50mg + Donepezil 5mg or 10mg
-ucb-j,CHEMBL5999955,APP-311,exact,1,UCB-J
-tryptophan,CHEMBL54976,TRYPTOPHAN,exact,1,Tryptophan
-abt-384,CHEMBL4297256,ABT-384,exact,1,ABT-384
-thalidomide,CHEMBL468,THALIDOMIDE,exact,1,Thalidomide
-troriluzole,CHEMBL4297586,TRORILUZOLE,exact,1,troriluzole
-ac-3933,CHEMBL2107801,RESEQUINIL,exact,1,AC-3933
-trehalose,CHEMBL1236395,TREHALOSE,exact,1,Trehalose
-aceclofenac,CHEMBL93645,ACECLOFENAC,exact,1,Nonsteroidal anti-inflammatory drugs (aceclofenac)
-traneurocin,CHEMBL360216,CYCLO(PROLYLGLYCYL),exact,1,N-831(Traneurocin) 10 mg QD
-tramiprosate,CHEMBL149082,TRAMIPROSATE,exact,1,Tramiprosate (3APS)
-tram-34,CHEMBL498270,,exact,1,TRAM-34
-tolbutamide,CHEMBL782,TOLBUTAMIDE,exact,1,Tolbutamide
-acetaminophen,CHEMBL112,ACETAMINOPHEN,exact,1,Acetaminophen
-acetyl-l-carnitine,CHEMBL1697733,ACETYLCARNITINE,exact,1,Acetyl-L-Carnitine
-2-hoba,CHEMBL155572,2-(AMINOMETHYL)PHENOL,exact,1,2-HOBA
-18f-flutemetamol,CHEMBL579205,FLUTEMETAMOL,compact,1,18F-Flutemetamol
-18f-fdg,CHEMBL2068864,FLUDEOXYGLUCOSE,exact,1,18F-FDG
-vascepa,CHEMBL2095209,ICOSAPENT ETHYL,exact,1,Vascepa
-zunveyl,CHEMBL5095056,BENZGALANTAMINE,exact,1,Zunveyl®
-zolpidem,CHEMBL911,ZOLPIDEM,exact,1,Zolpidem
-zoloft,CHEMBL809,SERTRALINE,exact,1,Sertraline (Zoloft)
-zagotenemab,CHEMBL4298021,ZAGOTENEMAB,exact,1,Zagotenemab
-zagociguat,CHEMBL5314620,ZAGOCIGUAT,exact,1,zagociguat
-18-f-av-1451,CHEMBL3546271,FLORTAUCIPIR,compact,1,Tau (18-F-AV-1451)
-18-f-flortaucipir,CHEMBL3546271,FLORTAUCIPIR,compact,1,18-F-Flortaucipir
-xefo,CHEMBL1569487,LORNOXICAM,exact,1,Xefo
-xbd173,CHEMBL513922,EMAPUNIL,exact,1,XBD173
-18f -mk6240,CHEMBL4804173,FLORQUINITAU,compact,1,[18F]-MK6240
-18f av-1451,CHEMBL3546271,FLORTAUCIPIR,compact,1,[18F]AV-1451
-18f azd4694,CHEMBL2048308,FLUTAFURANOL,compact,1,[18F]AZD4694
-18f flortaucipir,CHEMBL3546271,FLORTAUCIPIR,compact,1,[18F]Flortaucipir Injection
-18f mk 6240,CHEMBL4804173,FLORQUINITAU,compact,1,[18F]MK 6240
-vorinostat,CHEMBL98,VORINOSTAT,exact,1,N-hydroxy-N'-phenyl-octanediamide (Vorinostat)
-vitamin k,CHEMBL1201519,VITAMIN K,exact,1,"Interacting drugs - Cooperstown Cocktail (midazolam, warfarin, (+ vitamin K), caffeine, omeprazole and dextromethorphan)"
-vitamin b6,CHEMBL1364,PYRIDOXINE,exact,1,Vitamin B6
-victoza,CHEMBL4084119,LIRAGLUTIDE,exact,1,Victoza
-18f-av-133,CHEMBL579217,FLORBENAZINE,exact,1,18F-AV-133
-velusetrag,CHEMBL2087337,VELUSETRAG,exact,1,Velusetrag
-velcade,CHEMBL325041,BORTEZOMIB,exact,1,Velcade
-thiethylperazine,CHEMBL1378,THIETHYLPERAZINE,exact,1,Thiethylperazine
-tetrahydrobiopterin,CHEMBL1201774,SAPROPTERIN,exact,1,Tetrahydrobiopterin
-ampalex,CHEMBL136800,CX516,exact,1,CX516 (Ampalex)
-sodium oxybate,CHEMBL1342,OXYBATE,exact,1,Sodium Oxybate
-aldactone,CHEMBL1393,SPIRONOLACTONE,exact,1,Aldactone
-sprycel,CHEMBL1421,DASATINIB ANHYDROUS,exact,1,Sprycel
-spironolactone,CHEMBL1393,SPIRONOLACTONE,exact,1,Spironolactone
-aleve,CHEMBL154,NAPROXEN,exact,1,Naproxen Sodium (Aleve)
-sovateltide,CHEMBL3188091,SOVATELITIDE,exact,1,PMZ-1620 (sovateltide) along with standard treatment
-sorbitol,CHEMBL1682,SORBITOL,exact,1,Sorbitol
-solifenacin,CHEMBL1734,SOLIFENACIN,exact,1,Solifenacin
-solian,CHEMBL243712,AMISULPRIDE,exact,1,Solian
-alkeran,CHEMBL852,MELPHALAN,exact,1,Alkeran
-sodium pentaborate pentahydrate,CHEMBL5316166,PENTABORATE,exact,1,Sodium Pentaborate Pentahydrate
-alpha lipoic acid,CHEMBL33864,"LIPOIC ACID, ALPHA",exact,1,alpha lipoic acid
-tetracycline,CHEMBL1440,TETRACYCLINE,exact,1,Tetracycline
-alprazolam,CHEMBL661,ALPRAZOLAM,exact,1,alprazolam
-perindopril,CHEMBL1581,PERINDOPRIL,exact,1,Perindopril
-altace,CHEMBL1168,RAMIPRIL,exact,1,Altace
-alz-801,CHEMBL4650301,VALILTRAMIPROSATE,exact,1,ALZ-801
-shingrix,CHEMBL4297975,VARICELLA ZOSTER VIRUS ENVELOPE GLYCOPROTEIN E,exact,1,Shingrix
-sgs742,CHEMBL112797,SGS-742,exact,1,SGS742
-sertraline,CHEMBL809,SERTRALINE,exact,1,Sertraline (Zoloft)
-ambien cr,CHEMBL911,ZOLPIDEM,exact,1,Ambien CR
-senicapoc,CHEMBL405821,SENICAPOC,exact,1,Senicapoc
-amisulpride,CHEMBL243712,AMISULPRIDE,exact,1,Amisulpride
-ssr180711c,CHEMBL559478,SSR180711,exact,1,SSR180711C
-al001,CHEMBL4650439,LATOZINEMAB,exact,1,AL001
-strattera,CHEMBL641,ATOMOXETINE,exact,1,Strattera
-aducanumab-avwa,CHEMBL3039540,ADUCANUMAB,exact,1,Aducanumab-avwa
-tesofensine,CHEMBL3989690,TESOFENSINE,exact,1,NS 2330 (Tesofensine)
-acitretin,CHEMBL1131,ACITRETIN,exact,1,Acitretin
-terazosin,CHEMBL611,TERAZOSIN,exact,1,Terazosin (Hytrin)
-acp-103,CHEMBL2111101,PIMAVANSERIN,exact,1,ACP-103
-tc-5619,CHEMBL1258006,BRADANICLINE,exact,1,TC-5619
-tc-1734,CHEMBL188462,ISPRONICLINE,exact,1,TC-1734
-actos,CHEMBL595,PIOGLITAZONE,exact,1,Actos
-actrapid,CHEMBL1201631,INSULIN HUMAN,exact,1,Actrapid
-tandospirone citrate,CHEMBL274047,TANDOSPIRONE,exact,1,Tandospirone Citrate
-tanakan,CHEMBL2108466,GINKGO,exact,1,EGb 761® (Tanakan®)
-tamibarotene,CHEMBL25202,TAMIBAROTENE,exact,1,Tamibarotene
-tak-375,CHEMBL1218,RAMELTEON,exact,1,TAK-375
-tak-071,CHEMBL4594351,TAK-071,exact,1,TAK-071
-acz885,CHEMBL1201834,CANAKINUMAB,exact,1,ACZ885
-tadalafil,CHEMBL779,TADALAFIL,exact,1,tadalafil
-tacrolimus,CHEMBL269732,TACROLIMUS ANHYDROUS,exact,1,Tacrolimus
-ta-8995,CHEMBL3785197,OBICETRAPIB,exact,1,TA-8995
-ad-4833,CHEMBL595,PIOGLITAZONE,exact,1,AD-4833
-adenosine triphosphate,CHEMBL14249,ADENOSINE TRIPHOSPHATE,exact,1,ADENOSINE TRIPHOSPHATE
-t-817ma,CHEMBL4302089,T-817,exact,1,T-817MA
-symlin,CHEMBL2103758,PRAMLINTIDE,exact,1,Symlin
-celebrex,CHEMBL118,CELECOXIB,exact,1,Celecoxib (Celebrex)
-cholecalciferol,CHEMBL1042,CHOLECALCIFEROL,exact,1,cholecalciferol
-performist,CHEMBL1256786,FORMOTEROL,exact,1,Performist
-encenicline,CHEMBL2151572,ENCENICLINE,exact,1,encenicline
-lamivudine,CHEMBL141,LAMIVUDINE,exact,1,lamivudine
-lacosamide,CHEMBL58323,LACOSAMIDE,exact,1,Lacosamide 100 mg
-l-serine,CHEMBL11298,SERINE,exact,1,L-Serine
-l-histidine,CHEMBL17962,HISTIDINE,exact,1,l-Histidine
-l-cysteine,CHEMBL863,CYSTEINE,exact,1,Vitamin D + L-cysteine
-l-arginine,CHEMBL1485,ARGININE,exact,1,L-Arginine
-kuvan,CHEMBL1201774,SAPROPTERIN,exact,1,Kuvan
-ena713d,CHEMBL636,RIVASTIGMINE,compact,1,ENA713D
-kiovig,CHEMBL1201599,HUMAN IMMUNOGLOBULIN G,exact,1,KIOVIG
-ketamine,CHEMBL742,KETAMINE,exact,1,Ketamine (0.5 mg/kg)
-epigallocatechin-gallate,CHEMBL297453,EPIGALOCATECHIN GALLATE,compact,1,Epigallocatechin-Gallate
-latrepirdine dihydrochloride,CHEMBL589390,LATREPIRDINE,exact,1,Latrepirdine Dihydrochloride
-epivir,CHEMBL141,LAMIVUDINE,exact,1,Epivir
-jnj-42847922,CHEMBL3597971,SELTOREXANT,exact,1,JNJ-42847922
-jnj-40346527,CHEMBL3674570,EDICOTINIB,exact,1,JNJ-40346527
-jnj-39393406,CHEMBL3545291,JNJ-39393406,exact,1,JNJ-39393406
-jardiance,CHEMBL2107830,EMPAGLIFLOZIN,exact,1,empagliflozin (Jardiance) 25 mg
-j147,CHEMBL2387144,J147,exact,1,J147
-ixazomib,CHEMBL2141296,IXAZOMIB,exact,1,Ixazomib
-iw-6463,CHEMBL5314620,ZAGOCIGUAT,exact,1,IW-6463
-es-citalopram,CHEMBL1508,ESCITALOPRAM,compact,1,es-citalopram
-escitalopram oxalate,CHEMBL1508,ESCITALOPRAM,exact,1,Escitalopram Oxalate
-latrepirdine,CHEMBL589390,LATREPIRDINE,exact,1,Dimebon (latrepirdine)
-11c -pib,CHEMBL93124,PITTSBURGH COMPOUND B UNLABELLED,compact,1,[11C]-PIB
-lutrelef,CHEMBL1007,GONADORELIN,exact,1,Lutrelef
-lithane,CHEMBL1200826,LITHIUM CARBONATE,exact,1,Lithane
-lps,CHEMBL4630622,LPS,exact,1,LPS
-lornoxicam,CHEMBL1569487,LORNOXICAM,exact,1,Lornoxicam
-lorelco,CHEMBL608,PROBUCOL,exact,1,Lorelco (trade name in Japan)
-dronabinol,CHEMBL465,DRONABINOL,exact,1,Dronabinol (Marinol®)
-lnk-754,CHEMBL4297367,CP-609754,exact,1,LNK-754
-lithotabs,CHEMBL1200826,LITHIUM CARBONATE,exact,1,Lithotabs
-lithonate,CHEMBL1200826,LITHIUM CARBONATE,exact,1,Lithonate
-lithobid,CHEMBL1200826,LITHIUM CARBONATE,exact,1,Lithobid
-duloxetine,CHEMBL1175,DULOXETINE,exact,1,Duloxetine
-e2212,CHEMBL2151205,E-2212,exact,1,E2212
-lisdexamfetamine,CHEMBL1201222,LISDEXAMFETAMINE,exact,1,Lisdexamfetamine
-emraclidine,CHEMBL5314557,EMRACLIDINE,exact,1,Emraclidine
-edaravone,CHEMBL290916,EDARAVONE,exact,1,Edaravone
-efavirenz,CHEMBL223228,EFAVIRENZ,exact,1,Efavirenz
-levodopa,CHEMBL1009,LEVODOPA,exact,1,Levodopa
-egb 761,CHEMBL2108466,GINKGO,exact,1,EGb 761® (Tanakan®)
-eht 0202,CHEMBL356388,ETAZOLATE,compact,1,EHT 0202
-ei-1071,CHEMBL5882296,ENRUPATINIB,exact,1,"EI-1071 tablet, oral"
-leucettinib-21,CHEMBL5426285,"5-(6-BENZOTHIAZOLYLMETHYLENE)-3,5-DIHYDRO-2-(((1S)-1-(METHOXYMETHYL)-3-METHYLBUTYL)AMINO)-4H-IMIDAZOL-4-ONE, (5Z)-",exact,1,Leucettinib-21
-leronlimab,CHEMBL2109343,LERONLIMAB,exact,1,Leronlimab (700mg)
-elenbecestat,CHEMBL4204869,ELENBECESTAT,exact,1,Elenbecestat
-emgality,CHEMBL3707328,GALCANEZUMAB,exact,1,Emgality
-isotretinoin,CHEMBL547,ISOTRETINOIN,exact,1,Isotretinoin
-isoflurane,CHEMBL1256,ISOFLURANE,exact,1,Isoflurane
-isocarboxazid,CHEMBL1201168,ISOCARBOXAZID,exact,1,Isocarboxazid
-ginkgo biloba,CHEMBL2108466,GINKGO,exact,1,Ginkgo biloba
-fdg-pet,CHEMBL2068864,FLUDEOXYGLUCOSE,exact,1,FDG-PET
-guanfacine,CHEMBL862,GUANFACINE,exact,1,Guanfacine
-filgrastim,CHEMBL1201567,FILGRASTIM,exact,1,Filgrastim (75mcg/0.3ml)
-fk962,CHEMBL4303387,FK-962,exact,1,FK962
-gsk1034702,CHEMBL5095238,GSK-1034702,exact,1,GSK1034702
-florbetaben 18f,CHEMBL1908906,FLORBETABEN,compact,1,Neuraceq (florbetaben 18F)
-gsi-136,CHEMBL480558,GSI-136,exact,1,GSI-136
-gsi 136,CHEMBL480558,GSI-136,compact,1,GSI 136
-glucophage,CHEMBL1431,METFORMIN,exact,1,Glucophage
-florbetapir 18f,CHEMBL1908919,FLORBETAPIR,compact,1,florbetapir 18F
-gemfibrozil,CHEMBL457,GEMFIBROZIL,exact,1,Gemfibrozil
-irl-1620,CHEMBL3188091,SOVATELITIDE,exact,1,IRL-1620
-florquinitau,CHEMBL4804173,FLORQUINITAU,exact,1,Florquinitau
-galcanezumab,CHEMBL3707328,GALCANEZUMAB,exact,1,Galcanezumab
-flortaucipir f 18,CHEMBL3546271,FLORTAUCIPIR,exact,1,flortaucipir F 18
-galantamine hbr,CHEMBL659,GALANTAMINE,salt,1,Galantamine HBr
-fluconazole,CHEMBL106,FLUCONAZOLE,exact,1,Fluconazole
-gabapentin enacarbil,CHEMBL1628502,GABAPENTIN ENACARBIL,exact,1,Gabapentin Enacarbil
-gabapentin,CHEMBL940,GABAPENTIN,exact,1,Gabapentin
-fludeoxyglucose,CHEMBL2068864,FLUDEOXYGLUCOSE,exact,1,fludeoxyglucose (18F)
-ftc,CHEMBL885,EMTRICITABINE,compact,1,Emtricitabine (FTC)
-folate,CHEMBL1622,FOLIC ACID,exact,1,Folate
-fasudil,CHEMBL38380,FASUDIL,exact,1,Fasudil
-haloperidol,CHEMBL54,HALOPERIDOL,exact,1,Haloperidol
-horizant,CHEMBL1628502,GABAPENTIN ENACARBIL,exact,1,Horizant
-farxiga,CHEMBL429910,DAPAGLIFLOZIN,exact,1,Farxiga
-interleukin-2,CHEMBL1201438,ALDESLEUKIN,exact,1,Interleukin-2
-interleukin 2,CHEMBL1201438,ALDESLEUKIN,exact,1,Interleukin 2
-interferon beta-1a,CHEMBL1201562,INTERFERON BETA-1A,exact,1,Interferon beta-1a
-insulin lispro,CHEMBL1201538,INSULIN LISPRO,exact,1,Insulin LISPRO
-eskalith,CHEMBL1200826,LITHIUM CARBONATE,exact,1,Eskalith
-estradiol,CHEMBL135,ESTRADIOL,exact,1,Transdermal estradiol
-etazolate,CHEMBL356388,ETAZOLATE,exact,1,etazolate
-indomethacin,CHEMBL6,INDOMETHACIN,exact,1,indomethacin
-incb28050,CHEMBL2105759,BARICITINIB,compact,1,INCB28050
-evista,CHEMBL81,RALOXIFENE,exact,1,Evista
-exenatide,CHEMBL414357,EXENATIDE,exact,1,Exenatide SC
-exendin-4,CHEMBL414357,EXENATIDE,exact,1,Exendin-4 SC
-icosapent ethyl,CHEMBL2095209,ICOSAPENT ETHYL,exact,1,icosapent ethyl (IPE)
-f 18 t807,CHEMBL3546271,FLORTAUCIPIR,compact,1,F 18 T807
-hytrin,CHEMBL611,TERAZOSIN,exact,1,Terazosin (Hytrin)
-hyoscine hydrobromide,CHEMBL569713,SCOPOLAMINE,exact,1,Hyoscine hydrobromide
-hydroxypropyl beta cyclodextrin,CHEMBL577294,2-HYDROXYPROPYL-BETA-CYCLODEXTRIN,compact,1,Hydroxypropyl Beta Cyclodextrin
-hydrocodone,CHEMBL1457,HYDROCODONE,exact,1,hydrocodone/APAP
-hydralazine hydrochloride,CHEMBL276832,HYDRALAZINE,exact,1,Hydralazine hydrochloride 25mg tablets
-f18 t807,CHEMBL3546271,FLORTAUCIPIR,compact,1,[F18]T807
-humalog,CHEMBL1201538,INSULIN LISPRO,exact,1,Humalog
-lumason,CHEMBL1796998,SULFUR HEXAFLUORIDE,exact,1,Lumason
-dotarem,CHEMBL2219415,GADOTERATE MEGLUMINE,exact,1,Dotarem
-pepinemab,CHEMBL4297884,PEPINEMAB,exact,1,Pepinemab
-colecalciferol,CHEMBL1042,CHOLECALCIFEROL,exact,1,Colecalciferol
-nicetile,CHEMBL1697733,ACETYLCARNITINE,exact,1,Nicetile
-nic5-15,CHEMBL493737,METHYLINOSITOL,exact,1,NIC5-15
-niacinamide,CHEMBL1140,NIACINAMIDE,exact,1,Niacinamide
-niacin,CHEMBL573,NIACIN,exact,1,Extended Release Niacin
-clarithromycin,CHEMBL1741,CLARITHROMYCIN,exact,1,Clarithromycin 500 mg
-neupogen,CHEMBL1201567,FILGRASTIM,exact,1,NEUPOGEN®
-cms121,CHEMBL1951865,CMS-121,exact,1,CMS121
-nerve growth factor,CHEMBL4297796,NERVE GROWTH FACTOR,exact,1,Nerve Growth Factor
-neramexane,CHEMBL2110954,NERAMEXANE,exact,1,Neramexane
-neod001,CHEMBL3833345,BIRTAMIMAB,exact,1,NEOD001
-nefiracetam,CHEMBL260829,NEFIRACETAM,exact,1,Nefiracetam
-nicotinamide riboside,CHEMBL438497,NICOTINAMIDE RIBOSIDE,exact,1,Nicotinamide riboside
-ndx-1017,CHEMBL5095419,FOSGONIMETON,exact,1,NDX-1017
-naproxen sodium,CHEMBL154,NAPROXEN,exact,1,Naproxen Sodium (Aleve)
-cor388 hcl,CHEMBL5095230,ATUZAGINSTAT,salt,1,COR388 HCl
-cort108297,CHEMBL271220,CORT 108297,compact,1,CORT108297
-coversyl,CHEMBL1581,PERINDOPRIL,exact,1,Coversyl
-na-831,CHEMBL360216,CYCLO(PROLYLGLYCYL),exact,1,NA-831 (Traneurocin) 20 mg QD
-mycose,CHEMBL1236395,TREHALOSE,exact,1,Mycose
-mw150,CHEMBL4129018,MW-150,exact,1,MW150
-cpg1018,CHEMBL4297680,1018 ISS,compact,1,CpG1018
-msdc-0160,CHEMBL146624,MITOGLITAZONE,exact,1,MSDC-0160
-circadin,CHEMBL45,MELATONIN,exact,1,Circadin
-cipralex,CHEMBL1508,ESCITALOPRAM,exact,1,Cipralex
-ly2599666,CHEMBL4298015,LY-2599666,exact,1,LY2599666
-omega-3 fatty acids,CHEMBL4298065,OMEGA-3 FATTY ACIDS,exact,1,omega-3 fatty acids
-celexa,CHEMBL549,CITALOPRAM,exact,1,Celexa
-panax ginseng,CHEMBL2108467,"GINSENG, ASIAN",exact,1,Panax Ginseng
-ozanimod,CHEMBL3707247,OZANIMOD,exact,1,Ozanimod
-oxaloacetic acid,CHEMBL1794791,OXALOACETATE,exact,1,Oxaloacetic acid
-oxaloacetate,CHEMBL1794791,OXALOACETATE,exact,1,Oxaloacetate (OAA) 1g
-oxalacetic acid,CHEMBL1794791,OXALOACETATE,exact,1,Oxalacetic acid
-cesamet,CHEMBL2218896,NABILONE,exact,1,Cesamet
-fluvoxamine,CHEMBL814,FLUVOXAMINE,exact,1,Fluvoxamine
-ono-2506po,CHEMBL3187683,ARUNDIC ACID,exact,1,ONO-2506PO
-omeprazole,CHEMBL1503,OMEPRAZOLE,exact,1,Dimebon + Omeprazole
-olumiant,CHEMBL2105759,BARICITINIB,exact,1,Olumiant
-nilvadipine,CHEMBL517427,NILVADIPINE,exact,1,Nilvadipine
-oloctinebart,CHEMBL5314759,OLOCTINEBART,exact,1,oloctinebart
-choline,CHEMBL920,CHOLINE,exact,1,Choline
-choline bitartrate,CHEMBL2105935,CHOLINE BITARTRATE,exact,1,Choline Bitartrate
-nsc 339555,CHEMBL449158,BRYOSTATIN 1,compact,1,NSC 339555
-ns 2330,CHEMBL3989690,TESOFENSINE,exact,1,NS 2330 (Tesofensine)
-np12,CHEMBL3545157,TIDEGLUSIB,compact,1,NP12
-np-12,CHEMBL3545157,TIDEGLUSIB,exact,1,NP-12
-novolog,CHEMBL1201496,INSULIN ASPART,exact,1,"NovoLog, 20 IU"
-novasoy,CHEMBL4298060,SOY ISOFLAVONES,exact,1,Novasoy
-normal saline,CHEMBL1200574,SODIUM CHLORIDE,exact,1,Normal saline
-curcumin,CHEMBL140,CURCUMIN,exact,1,Curcumin
-mp-101,CHEMBL273386,"2,4-DINITROPHENOL",exact,1,MP-101
-cvl-231,CHEMBL5314557,EMRACLIDINE,exact,1,CVL-231
-ly450139 dihydrate,CHEMBL520733,SEMAGACESTAT,salt,1,LY450139 dihydrate
-mem 3454,CHEMBL2151439,FACINICLINE,exact,1,MEM 3454
-melphalan,CHEMBL852,MELPHALAN,exact,1,Melphalan
-mefloquine,CHEMBL416956,MEFLOQUINE,exact,1,Mefloquine
-medroxyprogesterone,CHEMBL717,MEDROXYPROGESTERONE ACETATE,exact,1,Medroxyprogesterone
-mayzent,CHEMBL2336071,SIPONIMOD,exact,1,Mayzent
-definity,CHEMBL1663,PERFLUTREN,exact,1,Definity
-delta-9-tetrahydrocannabinol,CHEMBL465,DRONABINOL,exact,1,delta-9-tetrahydrocannabinol (delta-THC)
-marinol,CHEMBL465,DRONABINOL,exact,1,Dronabinol (Marinol®)
-maltodextrin,CHEMBL2107951,MALTODEXTRIN,exact,1,sunflower oil + maltodextrin
-deramciclane,CHEMBL2104698,DERAMCICLANE,exact,1,deramciclane
-dexpramipexole,CHEMBL249420,DEXPRAMIPEXOLE,exact,1,Dexpramipexole
-montelukast,CHEMBL787,MONTELUKAST,exact,1,Montelukast
-ly3372689,CHEMBL5095251,CEPEROGNASTAT,exact,1,LY3372689
-dextroamphetamine,CHEMBL612,DEXTROAMPHETAMINE,exact,1,Dextroamphetamine
-digoxin,CHEMBL1751,DIGOXIN,exact,1,digoxin
-dimethyl fumarate,CHEMBL2107333,DIMETHYL FUMARATE,exact,1,dimethyl fumarate
-ly3154207,CHEMBL3421729,MEVIDALEN,exact,1,LY3154207
-ly3009104,CHEMBL2105759,BARICITINIB,exact,1,LY3009104
-dmxb-a,CHEMBL134713,GTS-21,exact,1,DMXB-A
-ly2979165,CHEMBL4303379,LY2979165,exact,1,LY2979165
-docosahexaenoic acid,CHEMBL367149,DOCONEXENT,exact,1,DHA (Docosahexaenoic Acid)
-ly2811376,CHEMBL2333941,LY-2811376,exact,1,LY2811376
-daytrana,CHEMBL796,METHYLPHENIDATE,exact,1,Daytrana
-daxas,CHEMBL193240,ROFLUMILAST,exact,1,Daxas
-memantine-hcl,CHEMBL807,MEMANTINE,compact,1,Memantine-HCl
-methylene blue,CHEMBL191083,METHYLENE BLUE CATION,exact,1,Methylene Blue
-mobilan,CHEMBL6,INDOMETHACIN,exact,1,Mobilan (M-VM3)
-mk0677,CHEMBL13817,IBUTAMOREN,compact,1,MK0677
-mk0249,CHEMBL476323,MK-0249,exact,1,MK0249
-cy6463,CHEMBL5314620,ZAGOCIGUAT,exact,1,CY6463
-mk-8189,CHEMBL5314924,MK-8189,exact,1,MK-8189
-mk-7622,CHEMBL4078588,MK-7622,exact,1,MK-7622
-mk-6240,CHEMBL4804173,FLORQUINITAU,exact,1,MK-6240
-mk-4305,CHEMBL1083659,SUVOREXANT,exact,1,MK-4305
-mk-0249,CHEMBL476323,MK-0249,exact,1,MK-0249 7.5 mg
-cyclophosphamide,CHEMBL88,CYCLOPHOSPHAMIDE ANHYDROUS,exact,1,Cyclophosphamide
-mitoglitazone,CHEMBL146624,MITOGLITAZONE,exact,1,Mitoglitazone
-cymbalta,CHEMBL1175,DULOXETINE,exact,1,cymbalta
-mirodenafil,CHEMBL4297518,MIRODENAFIL,exact,1,mirodenafil 10mg
-minocycline,CHEMBL1434,MINOCYCLINE,exact,1,Minocycline
-d-pinitol,CHEMBL493737,METHYLINOSITOL,exact,1,d-Pinitol
-mifepristone,CHEMBL1276308,MIFEPRISTONE,exact,1,Mifepristone
-d797,CHEMBL502,DONEPEZIL,compact,1,CKD-355A (D797/Memantine HCl 20mg)
-dabigatran,CHEMBL48361,DABIGATRAN,exact,1,Dabigatran
-mibampator,CHEMBL1277001,MIBAMPATOR,exact,1,mibampator
-mevidalen,CHEMBL3421729,MEVIDALEN,exact,1,Mevidalen
-dapagliflozin,CHEMBL429910,DAPAGLIFLOZIN,exact,1,Dapagliflozin
-zydena,CHEMBL2103849,UDENAFIL,exact,1,Zydena (Udenafil) 50mg + Donepezil 5mg or 10mg
+normalized_name,chembl_id,chembl_pref_name,match_method,n_trials,is_diagnostic,example_raw_name
+donepezil,CHEMBL502,DONEPEZIL,exact,81,False,donepezil
+aricept,CHEMBL502,DONEPEZIL,exact,49,False,donezepil (Aricept)
+memantine,CHEMBL807,MEMANTINE,exact,35,False,Memantine
+florbetapir,CHEMBL1908919,FLORBETAPIR,exact,33,True,florbetapir 18F
+amyvid,CHEMBL1908919,FLORBETAPIR,exact,30,False,Amyvid
+florbetapir f 18,CHEMBL1908919,FLORBETAPIR,exact,27,True,florbetapir F 18
+av-45,CHEMBL1908919,FLORBETAPIR,exact,26,True,18F-AV-45
+rivastigmine,CHEMBL636,RIVASTIGMINE,exact,26,False,Rivastigmine transdermal patch
+dimebon,CHEMBL589390,LATREPIRDINE,exact,18,False,Dimebon + Dextromethorphan
+flortaucipir,CHEMBL3546271,FLORTAUCIPIR,exact,18,True,Flortaucipir F18
+t807,CHEMBL3546271,FLORTAUCIPIR,exact,18,True,[18F]T807 ([18F]MNI-777)
+galantamine,CHEMBL659,GALANTAMINE,exact,16,False,Galantamine
+florbetaben,CHEMBL1908906,FLORBETABEN,exact,15,True,Florbetaben (BAY94-9172)
+donanemab,CHEMBL4297245,DONANEMAB,exact,14,False,donanemab
+donepezil hydrochloride,CHEMBL502,DONEPEZIL,exact,14,False,Donepezil Hydrochloride
+lecanemab,CHEMBL3833321,LECANEMAB,exact,13,False,Lecanemab
+gantenerumab,CHEMBL1743025,GANTENERUMAB,exact,13,False,Gantenerumab
+bapineuzumab,CHEMBL2108576,BAPINEUZUMAB,exact,12,False,bapineuzumab
+galantamine hydrobromide,CHEMBL659,GALANTAMINE,exact,12,False,Galantamine hydrobromide
+rosiglitazone,CHEMBL121,ROSIGLITAZONE,exact,12,False,Rosiglitazone
+ly3002813,CHEMBL4297245,DONANEMAB,exact,12,False,LY3002813
+risperidone,CHEMBL85,RISPERIDONE,exact,12,False,risperidone
+bms-708163,CHEMBL1090771,AVAGACESTAT,exact,12,False,BMS-708163
+ly3191748,CHEMBL3546271,FLORTAUCIPIR,exact,11,False,LY3191748
+namenda,CHEMBL807,MEMANTINE,exact,11,False,Namenda
+ly2062430,CHEMBL1743072,SOLANEZUMAB,exact,11,False,LY2062430
+aducanumab,CHEMBL3039540,ADUCANUMAB,exact,11,False,Aducanumab (BIIB037)
+jnj-54861911,CHEMBL3916243,ATABECESTAT,exact,11,False,"JNJ-54861911, 10 mg"
+flutemetamol,CHEMBL579205,FLUTEMETAMOL,exact,10,True,[18F]Flutemetamol
+sam-531,CHEMBL2103880,CERLAPIRDINE,exact,10,False,SAM-531
+solanezumab,CHEMBL1743072,SOLANEZUMAB,exact,10,False,solanezumab
+ebixa,CHEMBL807,MEMANTINE,exact,9,False,Ebixa
+aab-001,CHEMBL2108576,BAPINEUZUMAB,exact,9,False,AAB-001
+ban2401,CHEMBL3833321,LECANEMAB,exact,9,False,BAN2401 2.5 mg/kg
+acc-001,CHEMBL2108058,VANUTIDE CRIDIFICAR,exact,9,False,ACC-001
+methylphenidate,CHEMBL796,METHYLPHENIDATE,exact,9,False,Transdermal Methylphenidate
+insulin,CHEMBL1201631,INSULIN HUMAN,exact,9,False,Insulin (Humulin® R U-100)
+levetiracetam,CHEMBL1286,LEVETIRACETAM,exact,9,False,Levetiracetam 250mg
+pti-125,CHEMBL4650230,SIMUFILAM,exact,8,False,50 mg PTI-125
+escitalopram,CHEMBL1508,ESCITALOPRAM,exact,8,False,Escitalopram (Lexapro)
+exelon,CHEMBL636,RIVASTIGMINE,exact,8,False,Exelon
+ag10,CHEMBL3940890,ACORAMIDIS,exact,7,False,AG10
+biib037,CHEMBL3039540,ADUCANUMAB,exact,7,False,Aducanumab (BIIB037)
+pf-04360365,CHEMBL1743058,PONEZUMAB,exact,7,False,PF-04360365 10 mg/kg
+abt-126,CHEMBL3545231,ABT-126,exact,7,False,ABT-126
+lexapro,CHEMBL1508,ESCITALOPRAM,exact,7,False,Escitalopram (Lexapro)
+azd3480,CHEMBL188462,ISPRONICLINE,exact,7,False,AZD3480
+mk6240,CHEMBL4804173,FLORQUINITAU,compact,6,True,18F-MK6240
+acoramidis,CHEMBL3940890,ACORAMIDIS,exact,6,False,Acoramidis
+crenezumab,CHEMBL1743004,CRENEZUMAB,exact,6,False,Crenezumab
+e2609,CHEMBL4204869,ELENBECESTAT,exact,6,False,E2609
+lecozotan,CHEMBL372205,LECOZOTAN,exact,6,False,lecozotan SR
+tauvid,CHEMBL3546271,FLORTAUCIPIR,exact,6,False,Tauvid
+aripiprazole,CHEMBL1112,ARIPIPRAZOLE,exact,6,False,aripiprazole
+tricaprilin,CHEMBL1406148,TRICAPRILIN,exact,6,False,tricaprilin
+evp-6124,CHEMBL2151572,ENCENICLINE,exact,6,False,EVP-6124
+cad106,CHEMBL2108328,AMILOMOTIDE,exact,6,False,CAD106
+simufilam,CHEMBL4650230,SIMUFILAM,exact,6,False,Simufilam 100 mg tablet
+idalopirdine,CHEMBL3286580,IDALOPIRDINE,exact,6,False,Idalopirdine
+azd3293,CHEMBL3989948,LANABECESTAT,exact,6,False,AZD3293
+simvastatin,CHEMBL1064,SIMVASTATIN,exact,6,False,Simvastatin
+mk-6240,CHEMBL4804173,FLORQUINITAU,exact,6,True,[18F]MK-6240
+ly3372993,CHEMBL5095484,REMTERNETUG,exact,5,False,LY3372993
+thk-5351,CHEMBL4650352,THK-5351,exact,5,True,18F-THK-5351
+pittsburgh compound b,CHEMBL93124,PITTSBURGH COMPOUND B UNLABELLED,exact,5,True,Pittsburgh Compound B (C-11 PiB)
+posiphen,CHEMBL4297417,BUNTANETAP,exact,5,False,Posiphen
+lu ae58054,CHEMBL3286580,IDALOPIRDINE,exact,5,False,Lu AE58054
+memantine hydrochloride,CHEMBL807,MEMANTINE,exact,5,False,Memantine Hydrochloride Tablets
+ro4909832,CHEMBL1743025,GANTENERUMAB,compact,5,False,RO4909832
+ritalin,CHEMBL796,METHYLPHENIDATE,exact,5,False,Ritalin
+dexamethasone,CHEMBL384467,DEXAMETHASONE,exact,5,False,Dexamethasone
+gv-971,CHEMBL4650397,GV-971,exact,5,False,GV-971 capsule
+sb-742457,CHEMBL1083390,INTEPIRDINE,exact,5,False,SB-742457
+keppra,CHEMBL1286,LEVETIRACETAM,exact,4,False,Keppra
+semaglutide,CHEMBL2108724,SEMAGLUTIDE,exact,4,False,Semaglutide
+ro7126209,CHEMBL5095377,TRONTINEMAB,exact,4,False,RO7126209
+lithium carbonate,CHEMBL1200826,LITHIUM CARBONATE,exact,4,False,Lithium Carbonate
+saline,CHEMBL1200574,SODIUM CHLORIDE,exact,4,False,Saline
+estrogen,CHEMBL592868,ESTROGEN,exact,4,False,Estrogen
+bpn14770,CHEMBL4541964,ZATOLMILAST,exact,4,False,BPN14770
+brexpiprazole,CHEMBL2105760,BREXPIPRAZOLE,exact,4,False,Brexpiprazole
+bryostatin 1,CHEMBL449158,BRYOSTATIN 1,exact,4,False,Bryostatin 1
+e2814,CHEMBL6068452,ETALANETUG,exact,4,False,E2814
+itraconazole,CHEMBL64391,ITRACONAZOLE,exact,4,False,Itraconazole 200 mg
+remternetug,CHEMBL5095484,REMTERNETUG,exact,4,False,Remternetug (SC)
+gv1001,CHEMBL2108308,TERTOMOTIDE,exact,4,False,GV1001 0.56mg
+donepezil hcl,CHEMBL502,DONEPEZIL,exact,4,False,Donepezil HCL
+dasatinib,CHEMBL1421,DASATINIB ANHYDROUS,exact,4,False,Dasatinib
+daridorexant,CHEMBL4297590,DARIDOREXANT,exact,4,False,Daridorexant 50 mg
+quetiapine,CHEMBL716,QUETIAPINE,exact,4,False,Quetiapine
+quercetin,CHEMBL50,QUERCETIN,exact,4,False,Quercetin
+qs-21,CHEMBL4297817,QS-21,exact,4,False,ACC-001 (10 mcg) + QS-21
+ibuprofen,CHEMBL521,IBUPROFEN,exact,4,False,Ibuprofen
+tertomotide,CHEMBL2108308,TERTOMOTIDE,exact,4,False,Tertomotide 0.84mg
+moxifloxacin,CHEMBL32,MOXIFLOXACIN,exact,4,False,Moxifloxacin
+ac-1202,CHEMBL1406148,TRICAPRILIN,exact,4,False,AC-1202
+ly450139,CHEMBL520733,SEMAGACESTAT,exact,4,False,LY450139
+mabt5102a,CHEMBL1743004,CRENEZUMAB,exact,4,False,MABT5102A
+mk-8931,CHEMBL3301601,VERUBECESTAT,exact,4,False,MK-8931
+vitamin e,CHEMBL3989727,VITAMIN E,exact,4,False,Vitamin E
+trx0237,CHEMBL549963,HYDROMETHYLTHIONINE,exact,4,False,TRx0237 16 mg/day
+olanzapine,CHEMBL715,OLANZAPINE,exact,4,False,Olanzapine
+xpro1595,CHEMBL4802208,PEGIPANERMIN,exact,4,False,XPro1595
+vx-745,CHEMBL119385,NEFLAMAPIMOD,exact,4,False,VX-745
+anavex2-73,CHEMBL4297224,BLARCAMESINE,exact,4,False,High dose ANAVEX2-73
+trontinemab,CHEMBL5095377,TRONTINEMAB,exact,4,False,Trontinemab
+ly2886721,CHEMBL2396989,LY-2886721,exact,4,False,LY2886721
+pf-04447943,CHEMBL2179105,EDELINONTRINE,exact,3,False,PF-04447943
+verubecestat,CHEMBL3301601,VERUBECESTAT,exact,3,False,Verubecestat 12 mg (Parts 1 and 2)
+ath-1017,CHEMBL5095419,FOSGONIMETON,exact,3,False,ATH-1017
+agb101,CHEMBL1286,LEVETIRACETAM,compact,3,False,AGB101 220 mg tablet
+metformin,CHEMBL1431,METFORMIN,exact,3,False,Metformin
+anle138b,CHEMBL4748063,EMRUSOLMIN,exact,3,False,anle138b
+allopregnanolone,CHEMBL207538,BREXANOLONE,exact,3,False,Allopregnanolone
+razadyne,CHEMBL659,GALANTAMINE,exact,3,False,Razadyne ER
+dn-tnf,CHEMBL4802208,PEGIPANERMIN,exact,3,False,DN-TNF
+inb03,CHEMBL4802208,PEGIPANERMIN,exact,3,False,INB03/XPro™
+divalproex,CHEMBL109,VALPROIC ACID,exact,3,False,Divalproex ER
+snk01,CHEMBL5314888,TROCULEUCEL,exact,3,False,SNK01
+dextromethorphan,CHEMBL52440,DEXTROMETHORPHAN,exact,3,False,Dextromethorphan
+vizamyl,CHEMBL579205,FLUTEMETAMOL,exact,3,True,Flutemetamol (Vizamyl)
+rapamycin,CHEMBL413,SIROLIMUS,exact,3,False,Rapamycin
+alz-801,CHEMBL4650301,VALILTRAMIPROSATE,exact,3,False,Experimental: ALZ-801
+bi 409306,CHEMBL4206492,OSORESNONTRINE,exact,3,False,BI 409306 25 mg
+e2020,CHEMBL502,DONEPEZIL,exact,3,False,E2020
+prx-03140,CHEMBL3306918,PRX-03140,exact,3,False,PRX-03140
+neuraceq,CHEMBL1908906,FLORBETABEN,exact,3,True,Neuraceq (florbetaben 18F)
+rvt-101,CHEMBL1083390,INTEPIRDINE,exact,3,False,RVT-101 35 mg
+zocor,CHEMBL1064,SIMVASTATIN,exact,3,False,Zocor
+ro7105705,CHEMBL4298093,SEMORINEMAB,exact,3,False,RO7105705
+ab1010,CHEMBL1908391,MASITINIB,exact,3,False,masitinib (AB1010)
+abt-089,CHEMBL127071,POZANICLINE,exact,3,False,ABT-089
+xpro,CHEMBL4802208,PEGIPANERMIN,exact,3,False,INB03/XPro™
+xenp1595,CHEMBL4802208,PEGIPANERMIN,exact,3,False,XENP1595
+xanomeline,CHEMBL21536,XANOMELINE,exact,3,False,Xanomeline/Trospium Chloride Capsule
+xanamem,CHEMBL6068050,EMESTEDASTAT,exact,3,False,Xanamem
+scopolamine,CHEMBL569713,SCOPOLAMINE,exact,3,False,Scopolamine 0.6 MG/ML
+ena713,CHEMBL636,RIVASTIGMINE,compact,3,False,ENA713
+mpc-7869,CHEMBL190083,TARENFLURBIL,exact,3,False,MPC-7869
+scyllo-inositol,CHEMBL468154,SCYLLITOL,exact,3,False,ELND005 (scyllo-inositol)
+empagliflozin,CHEMBL2107830,EMPAGLIFLOZIN,exact,3,False,empagliflozin (Jardiance) 25 mg
+elnd005,CHEMBL468154,SCYLLITOL,exact,3,False,ELND005
+semagacestat,CHEMBL520733,SEMAGACESTAT,exact,3,False,semagacestat
+gsi-953,CHEMBL463981,BEGACESTAT,exact,3,False,GSI-953
+gsk2647544,CHEMBL3634561,GSK-2647544,exact,3,False,GSK2647544
+memantine hcl,CHEMBL807,MEMANTINE,exact,3,False,memantine HCl
+minipress,CHEMBL2,PRAZOSIN,exact,3,False,Minipress
+masitinib,CHEMBL1908391,MASITINIB,exact,3,False,Masitinib
+caffeine,CHEMBL113,CAFFEINE,exact,3,False,Caffeine
+talsaclidine,CHEMBL2111051,TALSACLIDINE,exact,3,False,Talsaclidine
+pimavanserin,CHEMBL2111101,PIMAVANSERIN,exact,3,False,Pimavanserin
+azeliragon,CHEMBL3989929,AZELIRAGON,exact,3,False,Azeliragon
+av45,CHEMBL1908919,FLORBETAPIR,compact,3,True,F18-AV45
+buntanetap,CHEMBL4297417,BUNTANETAP,exact,3,False,buntanetap/posiphen
+trospium chloride,CHEMBL1888176,TROSPIUM,exact,3,False,Xanomeline/Trospium Chloride Capsule
+lanabecestat,CHEMBL3989948,LANABECESTAT,exact,3,False,Lanabecestat
+t3d-959,CHEMBL3545176,DB959,exact,3,False,T3D-959
+ly3314814,CHEMBL3989948,LANABECESTAT,exact,3,False,LY3314814
+citalopram,CHEMBL549,CITALOPRAM,exact,3,False,Citalopram
+prazosin,CHEMBL2,PRAZOSIN,exact,3,False,Prazosin
+ttp488,CHEMBL3989929,AZELIRAGON,exact,3,False,TTP488
+progesterone,CHEMBL103,PROGESTERONE,exact,3,False,Progesterone
+bms-984923,CHEMBL4571075,BMS-984923,exact,3,False,BMS-984923
+atorvastatin,CHEMBL1487,ATORVASTATIN,exact,3,False,Atorvastatin
+pioglitazone,CHEMBL595,PIOGLITAZONE,exact,3,False,pioglitazone
+pf-01913539,CHEMBL589390,LATREPIRDINE,exact,3,False,PF-01913539 5 mg
+pq912,CHEMBL3659477,VAROGLUTAMSTAT,exact,3,False,PQ912
+leukine,CHEMBL1201670,SARGRAMOSTIM,exact,3,False,Leukine
+ly3303560,CHEMBL4298021,ZAGOTENEMAB,exact,3,False,LY3303560 - IV
+gammagard liquid,CHEMBL1201599,HUMAN IMMUNOGLOBULIN G,exact,2,False,Gammagard Liquid
+iti-007,CHEMBL3306803,LUMATEPERONE,exact,2,False,ITI-007
+levemir,CHEMBL2104391,INSULIN DETEMIR,exact,2,False,Levemir
+rilapladib,CHEMBL2104981,RILAPLADIB,exact,2,False,250mg rilapladib
+rifampicin,CHEMBL374478,RIFAMPIN,exact,2,False,rifampicin
+ginkgo biloba extract,CHEMBL2108466,GINKGO,exact,2,False,Ginkgo Biloba Extract
+leuprolide acetate,CHEMBL1201199,LEUPROLIDE,exact,2,False,Leuprolide acetate
+rifampin,CHEMBL374478,RIFAMPIN,exact,2,False,rifampin
+mt-4666,CHEMBL2151572,ENCENICLINE,exact,2,False,MT-4666
+lipitor,CHEMBL1487,ATORVASTATIN,exact,2,False,Lipitor
+paracetamol,CHEMBL112,ACETAMINOPHEN,exact,2,False,Paracetamol
+neflamapimod,CHEMBL119385,NEFLAMAPIMOD,exact,2,False,neflamapimod
+ne3107,CHEMBL4297284,BEZISTERIM,exact,2,False,NE3107
+lorazepam,CHEMBL580,LORAZEPAM,exact,2,False,lorazepam
+pf-05212377,CHEMBL3329435,PF-05212377,exact,2,False,PF-05212377
+lithium,CHEMBL1201333,LITHIUM,exact,2,False,Lithium
+naproxen,CHEMBL154,NAPROXEN,exact,2,False,Naproxen
+paz-417,CHEMBL325424,ALEPLASININ,exact,2,False,PAZ-417
+nabilone,CHEMBL2218896,NABILONE,exact,2,False,Nabilone
+nic5-15,CHEMBL493737,METHYLINOSITOL,exact,2,False,NIC5-15
+mtau9937a,CHEMBL4298093,SEMORINEMAB,exact,2,False,MTAU9937A
+fx-1006a,CHEMBL2103837,TAFAMIDIS,exact,2,False,Fx-1006A
+liraglutide,CHEMBL4084119,LIRAGLUTIDE,exact,2,False,Liraglutide
+risperdal,CHEMBL85,RISPERIDONE,exact,2,False,Risperdal
+rifadin,CHEMBL374478,RIFAMPIN,exact,2,False,Rifadin
+nicotinamide,CHEMBL1140,NIACINAMIDE,exact,2,False,Nicotinamide
+nicotine,CHEMBL3,NICOTINE,exact,2,False,Low Dose Nicotine (7mg)
+leqembi,CHEMBL3833321,LECANEMAB,exact,2,False,Leqembi
+revusiran,CHEMBL4594492,REVUSIRAN,exact,2,False,Revusiran (ALN-TTRSC)
+gsk239512,CHEMBL3092650,GSK239512,exact,2,False,GSK239512
+octohydroaminoacridine succinate,CHEMBL263198,OCTAAMINOACRIDINE,exact,2,False,Octohydroaminoacridine Succinate Tablets
+jnj-63733657,CHEMBL4650402,POSDINEMAB,exact,2,False,JNJ-63733657
+raloxifene,CHEMBL81,RALOXIFENE,exact,2,False,Raloxifene
+orm-12741,CHEMBL4297312,ORM-12741,exact,2,False,ORM-12741
+idazoxan,CHEMBL10316,IDAZOXAN,exact,2,False,Idazoxan
+melatonin,CHEMBL45,MELATONIN,exact,2,False,Melatonin
+insulin aspart,CHEMBL1201496,INSULIN ASPART,exact,2,False,Insulin Aspart
+insulin detemir,CHEMBL2104391,INSULIN DETEMIR,exact,2,False,insulin detemir
+midazolam,CHEMBL655,MIDAZOLAM,exact,2,False,Midazolam
+insulin glulisine,CHEMBL1201613,INSULIN GLULISINE,exact,2,False,Insulin glulisine
+micardis,CHEMBL1017,TELMISARTAN,exact,2,False,Micardis
+qs21,CHEMBL4297817,QS-21,exact,2,False,ACC-001+ QS21 (3mcg)
+propofol,CHEMBL526,PROPOFOL,exact,2,False,Propofol
+provigil,CHEMBL1373,MODAFINIL,exact,2,False,Provigil
+psilocybin,CHEMBL194378,PSILOCYBIN,exact,2,False,Psilocybin
+masupirdine,CHEMBL4117187,MASUPIRDINE,exact,2,False,Masupirdine 50 mg
+ketoconazole,CHEMBL157101,KETOCONAZOLE,exact,2,False,Dimebon + Ketoconazole
+rasagiline,CHEMBL887,RASAGILINE,exact,2,False,Rasagiline
+ly451395,CHEMBL1277001,MIBAMPATOR,exact,2,False,LY451395
+piromelatine,CHEMBL4297523,PIROMELATINE,exact,2,False,Piromelatine
+opc-34712,CHEMBL2105760,BREXPIPRAZOLE,exact,2,False,OPC-34712
+modafinil,CHEMBL1373,MODAFINIL,exact,2,False,modafinil
+gsk933776,CHEMBL2109300,GSK933776,exact,2,False,GSK933776
+lenalidomide,CHEMBL848,LENALIDOMIDE,exact,2,False,Lenalidomide 10 mg
+lemborexant,CHEMBL3545367,LEMBOREXANT,exact,2,False,Lemborexant 10 mg
+np031112,CHEMBL3545157,TIDEGLUSIB,exact,2,False,NP031112
+huperzine a,CHEMBL395280,HUPERZINE A,exact,2,False,Huperzine A
+mivelsiran,CHEMBL5314850,MIVELSIRAN,exact,2,False,Mivelsiran
+obicetrapib,CHEMBL3785197,OBICETRAPIB,exact,2,False,Obicetrapib 10 mg
+htl0009936,CHEMBL5314959,HTL-9936,exact,2,False,HTL0009936
+posiphen tartrate,CHEMBL4297417,BUNTANETAP,exact,2,False,Posiphen® tartrate capsules
+kisunla,CHEMBL4297245,DONANEMAB,exact,2,False,Kisunla
+mirtazapine,CHEMBL654,MIRTAZAPINE,exact,2,False,Mirtazapine
+0 9 nacl,CHEMBL1200574,SODIUM CHLORIDE,compact,2,False,Sterile Normal Saline (0.9% NaCl)
+neu-p11,CHEMBL4297523,PIROMELATINE,exact,2,False,Neu-P11
+fish oil,CHEMBL3833369,FISH OIL,exact,2,False,Fish Oil
+ativan,CHEMBL580,LORAZEPAM,exact,2,False,Ativan
+atabecestat,CHEMBL3916243,ATABECESTAT,exact,2,False,"Atabecestat, 5 mg"
+cor388,CHEMBL5095230,ATUZAGINSTAT,exact,2,False,COR388
+varenicline,CHEMBL1076903,VARENICLINE,exact,2,False,Varenicline
+apidra,CHEMBL1201613,INSULIN GLULISINE,exact,2,False,Apidra
+varoglutamstat,CHEMBL3659477,VAROGLUTAMSTAT,exact,2,False,Varoglutamstat
+cromolyn,CHEMBL428880,CROMOLYN,exact,2,False,ALZT-OP1 (cromolyn and ibuprofen) ALZT-OP1a (cromolyn) and ALZT-OP1b (ibuprofen)
+suvorexant,CHEMBL1083659,SUVOREXANT,exact,2,False,Suvorexant 20 mg
+suvn-502,CHEMBL4117187,MASUPIRDINE,exact,2,False,SUVN-502
+cx516,CHEMBL136800,CX516,exact,2,False,CX516
+st101,CHEMBL4297437,ISMIDENON,exact,2,False,ST101
+sra-333,CHEMBL372205,LECOZOTAN,exact,2,False,SRA-333
+venlafaxine,CHEMBL637,VENLAFAXINE,exact,2,False,Venlafaxine
+daratumumab,CHEMBL1743007,DARATUMUMAB,exact,2,False,Daratumumab SC
+datscan,CHEMBL1945778,IOFLUPANE,exact,2,False,DatSCAN
+spg302,CHEMBL5314966,SPG-302,exact,2,False,SPG302
+dayvigo,CHEMBL3545367,LEMBOREXANT,exact,2,False,DAYVIGO
+depakote,CHEMBL109,VALPROIC ACID,exact,2,False,Depakote
+vanutide cridificar,CHEMBL2108058,VANUTIDE CRIDIFICAR,exact,2,False,ACC-001 (vanutide cridificar)
+tafamidis,CHEMBL2103837,TAFAMIDIS,exact,2,False,Tafamidis
+aldesleukin,CHEMBL1201438,ALDESLEUKIN,exact,2,False,Aldesleukin
+atomoxetine,CHEMBL641,ATOMOXETINE,exact,2,False,Atomoxetine
+bexarotene,CHEMBL1023,BEXAROTENE,exact,2,False,Bexarotene
+benfotiamine,CHEMBL4303665,BENFOTIAMINE,exact,2,False,Benfotiamine
+tilavonemab,CHEMBL4297860,TILAVONEMAB,exact,2,False,Tilavonemab
+trx0014,CHEMBL191083,METHYLENE BLUE CATION,exact,2,False,TRx0014
+tideglusib,CHEMBL3545157,TIDEGLUSIB,exact,2,False,tideglusib
+azd1446,CHEMBL2179529,AZD1446,exact,2,False,AZD1446
+azd0530,CHEMBL217092,SARACATINIB,exact,2,False,AZD0530 100mg daily
+ue2343,CHEMBL6068050,EMESTEDASTAT,exact,2,False,UE2343
+bupropion,CHEMBL894,BUPROPION,exact,2,False,Bupropion
+rotigotine,CHEMBL1303,ROTIGOTINE,exact,2,False,Rotigotine transdermal patch
+telmisartan,CHEMBL1017,TELMISARTAN,exact,2,False,Telmisartan 20mg
+cbd,CHEMBL190461,CANNABIDIOL,compact,2,False,CBD
+targretin,CHEMBL1023,BEXAROTENE,exact,2,False,Targretin®
+celecoxib,CHEMBL118,CELECOXIB,exact,2,False,Celecoxib (Celebrex)
+choline alfoscerate,CHEMBL6067974,CHOLINE ALFOSCERATE,exact,2,False,Choline Alfoscerate 400mg
+cilostazol,CHEMBL799,CILOSTAZOL,exact,2,False,Cilostazol
+valtrex,CHEMBL1349,VALACYCLOVIR,exact,2,False,Valtrex
+vitamin d,CHEMBL1536,ERGOCALCIFEROL,exact,2,False,Vitamin D
+sr57667b,CHEMBL2107767,PALIRODEN,exact,2,False,SR57667B
+enbrel,CHEMBL1201572,ETANERCEPT,exact,2,False,Enbrel
+emtriva,CHEMBL885,EMTRICITABINE,exact,2,False,Emtriva Capsule
+seroquel,CHEMBL716,QUETIAPINE,exact,2,False,Seroquel
+xaliproden,CHEMBL1512580,XALIPRODEN,exact,2,False,xaliproden (SR57746A)
+effexor,CHEMBL637,VENLAFAXINE,exact,2,False,Effexor XR
+semorinemab,CHEMBL4298093,SEMORINEMAB,exact,2,False,Semorinemab
+egb761,CHEMBL2108466,GINKGO,compact,2,False,EGb761®
+ac-1204,CHEMBL1406148,TRICAPRILIN,exact,2,False,AC-1204
+emtricitabine,CHEMBL885,EMTRICITABINE,exact,2,False,Emtricitabine (FTC)
+sch 900931,CHEMBL3301601,VERUBECESTAT,exact,2,False,SCH 900931
+warfarin,CHEMBL1464,WARFARIN,exact,2,False,Warfarin
+saracatinib,CHEMBL217092,SARACATINIB,exact,2,False,saracatinib
+etanercept,CHEMBL1201572,ETANERCEPT,exact,2,False,Etanercept
+abilify,CHEMBL1112,ARIPIPRAZOLE,exact,2,False,Abilify
+sage-718,CHEMBL5095095,DALZANEMDOR,exact,2,False,SAGE-718
+abbv-8e12,CHEMBL4297860,TILAVONEMAB,exact,2,False,ABBV-8E12
+sabirnetug,CHEMBL5314772,SABIRNETUG,exact,2,False,sabirnetug
+rybelsus,CHEMBL2108724,SEMAGLUTIDE,exact,2,False,Semaglutide (Rybelsus®)
+acu193,CHEMBL5314772,SABIRNETUG,exact,2,False,ACU193
+trazodone,CHEMBL621,TRAZODONE,exact,2,False,Trazodone
+aduhelm,CHEMBL3039540,ADUCANUMAB,exact,2,False,Aduhelm
+sirolimus,CHEMBL413,SIROLIMUS,exact,2,False,Sirolimus
+doxycycline,CHEMBL1433,DOXYCYCLINE ANHYDROUS,exact,2,False,doxycycline
+dexmedetomidine,CHEMBL778,DEXMEDETOMIDINE,exact,2,False,Dexmedetomidine
+vascepa,CHEMBL2095209,ICOSAPENT ETHYL,exact,1,False,Vascepa
+zagotenemab,CHEMBL4298021,ZAGOTENEMAB,exact,1,False,Zagotenemab
+oxaloacetic acid,CHEMBL1794791,OXALOACETATE,exact,1,False,Oxaloacetic acid
+valaciclovir,CHEMBL1349,VALACYCLOVIR,exact,1,False,Valaciclovir 500Mg Tablet
+ns 2330,CHEMBL3989690,TESOFENSINE,exact,1,False,NS 2330 (Tesofensine)
+np12,CHEMBL3545157,TIDEGLUSIB,compact,1,False,NP12
+novasoy,CHEMBL4298060,SOY ISOFLAVONES,exact,1,False,Novasoy
+ozanimod,CHEMBL3707247,OZANIMOD,exact,1,False,Ozanimod
+udenafil,CHEMBL2103849,UDENAFIL,exact,1,False,Zydena (Udenafil) 50mg + Donepezil 5mg or 10mg
+ucb-j,CHEMBL5999955,APP-311,exact,1,False,UCB-J
+panax ginseng,CHEMBL2108467,"GINSENG, ASIAN",exact,1,False,Panax Ginseng
+novolog,CHEMBL1201496,INSULIN ASPART,exact,1,False,"NovoLog, 20 IU"
+tryptophan,CHEMBL54976,TRYPTOPHAN,exact,1,False,Tryptophan
+nsc 339555,CHEMBL449158,BRYOSTATIN 1,compact,1,False,NSC 339555
+niacin,CHEMBL573,NIACIN,exact,1,False,Extended Release Niacin
+zoloft,CHEMBL809,SERTRALINE,exact,1,False,Sertraline (Zoloft)
+troriluzole,CHEMBL4297586,TRORILUZOLE,exact,1,False,troriluzole
+trehalose,CHEMBL1236395,TREHALOSE,exact,1,False,Trehalose
+zolpidem,CHEMBL911,ZOLPIDEM,exact,1,False,Zolpidem
+pepinemab,CHEMBL4297884,PEPINEMAB,exact,1,False,Pepinemab
+neupogen,CHEMBL1201567,FILGRASTIM,exact,1,False,NEUPOGEN®
+performist,CHEMBL1256786,FORMOTEROL,exact,1,False,Performist
+perindopril,CHEMBL1581,PERINDOPRIL,exact,1,False,Perindopril
+zunveyl,CHEMBL5095056,BENZGALANTAMINE,exact,1,False,Zunveyl®
+niacinamide,CHEMBL1140,NIACINAMIDE,exact,1,False,Niacinamide
+valacyclovir,CHEMBL1349,VALACYCLOVIR,exact,1,False,Valacyclovir
+oxaloacetate,CHEMBL1794791,OXALOACETATE,exact,1,False,Oxaloacetate (OAA) 1g
+ono-2506po,CHEMBL3187683,ARUNDIC ACID,exact,1,False,ONO-2506PO
+nilvadipine,CHEMBL517427,NILVADIPINE,exact,1,False,Nilvadipine
+traneurocin,CHEMBL360216,CYCLO(PROLYLGLYCYL),exact,1,False,N-831(Traneurocin) 10 mg QD
+velcade,CHEMBL325041,BORTEZOMIB,exact,1,False,Velcade
+nicotinamide riboside,CHEMBL438497,NICOTINAMIDE RIBOSIDE,exact,1,False,Nicotinamide riboside
+velusetrag,CHEMBL2087337,VELUSETRAG,exact,1,False,Velusetrag
+olumiant,CHEMBL2105759,BARICITINIB,exact,1,False,Olumiant
+omega-3 fatty acids,CHEMBL4298065,OMEGA-3 FATTY ACIDS,exact,1,False,omega-3 fatty acids
+xbd173,CHEMBL513922,EMAPUNIL,exact,1,False,XBD173
+omeprazole,CHEMBL1503,OMEPRAZOLE,exact,1,False,Dimebon + Omeprazole
+vorinostat,CHEMBL98,VORINOSTAT,exact,1,False,N-hydroxy-N'-phenyl-octanediamide (Vorinostat)
+xefo,CHEMBL1569487,LORNOXICAM,exact,1,False,Xefo
+normal saline,CHEMBL1200574,SODIUM CHLORIDE,exact,1,False,Normal saline
+oloctinebart,CHEMBL5314759,OLOCTINEBART,exact,1,False,oloctinebart
+victoza,CHEMBL4084119,LIRAGLUTIDE,exact,1,False,Victoza
+np-12,CHEMBL3545157,TIDEGLUSIB,exact,1,False,NP-12
+op-801,CHEMBL5314743,FLURIMEDRIMER (18F),exact,1,True,18F-OP-801
+vitamin b6,CHEMBL1364,PYRIDOXINE,exact,1,False,Vitamin B6
+nicetile,CHEMBL1697733,ACETYLCARNITINE,exact,1,False,Nicetile
+valproic acid,CHEMBL109,VALPROIC ACID,exact,1,False,Valproic Acid
+valproate,CHEMBL109,VALPROIC ACID,exact,1,False,Valproate
+ory-2001,CHEMBL4802155,VAFIDEMSTAT,exact,1,False,ORY-2001 Low dose
+zagociguat,CHEMBL5314620,ZAGOCIGUAT,exact,1,False,zagociguat
+oxalacetic acid,CHEMBL1794791,OXALOACETATE,exact,1,False,Oxalacetic acid
+valiltramiprosate,CHEMBL4650301,VALILTRAMIPROSATE,exact,1,False,valiltramiprosate
+vitamin k,CHEMBL1201519,VITAMIN K,exact,1,False,"Interacting drugs - Cooperstown Cocktail (midazolam, warfarin, (+ vitamin K), caffeine, omeprazole and dextromethorphan)"
+terazosin,CHEMBL611,TERAZOSIN,exact,1,False,Terazosin (Hytrin)
+pf-03654746,CHEMBL2151197,PF-03654746,exact,1,False,PF-03654746
+ramelteon,CHEMBL1218,RAMELTEON,exact,1,False,Ramelteon
+reminyl,CHEMBL659,GALANTAMINE,exact,1,False,Galantamine (Reminyl®)
+remeron,CHEMBL654,MIRTAZAPINE,exact,1,False,Remeron
+siponimod,CHEMBL2336071,SIPONIMOD,exact,1,False,Siponimod
+sodium oxybate,CHEMBL1342,OXYBATE,exact,1,False,Sodium Oxybate
+sodium pentaborate pentahydrate,CHEMBL5316166,PENTABORATE,exact,1,False,Sodium Pentaborate Pentahydrate
+rapamune,CHEMBL413,SIROLIMUS,exact,1,False,Rapamune
+ramipril,CHEMBL1168,RAMIPRIL,exact,1,False,Ramipril
+solian,CHEMBL243712,AMISULPRIDE,exact,1,False,Solian
+ssr180711c,CHEMBL559478,SSR180711,exact,1,False,SSR180711C
+solifenacin,CHEMBL1734,SOLIFENACIN,exact,1,False,Solifenacin
+sorbitol,CHEMBL1682,SORBITOL,exact,1,False,Sorbitol
+r-pramipexole,CHEMBL249420,DEXPRAMIPEXOLE,compact,1,False,R-pramipexole
+quinidine,CHEMBL1294,QUINIDINE,exact,1,False,Dextromethorphan/Quinidine
+sovateltide,CHEMBL3188091,SOVATELITIDE,exact,1,False,PMZ-1620 (sovateltide) along with standard treatment
+quetiapine fumarate,CHEMBL716,QUETIAPINE,exact,1,False,Quetiapine Fumarate
+spironolactone,CHEMBL1393,SPIRONOLACTONE,exact,1,False,Spironolactone
+shingrix,CHEMBL4297975,VARICELLA ZOSTER VIRUS ENVELOPE GLYCOPROTEIN E,exact,1,False,Shingrix
+sgs742,CHEMBL112797,SGS-742,exact,1,False,SGS742
+sertraline,CHEMBL809,SERTRALINE,exact,1,False,Sertraline (Zoloft)
+senicapoc,CHEMBL405821,SENICAPOC,exact,1,False,Senicapoc
+roflumilast,CHEMBL193240,ROFLUMILAST,exact,1,False,Roflumilast
+rozerem,CHEMBL1218,RAMELTEON,exact,1,False,Rozerem
+rofecoxib,CHEMBL122,ROFECOXIB,exact,1,False,Rofecoxib
+s -equol,CHEMBL198877,AUS-131,compact,1,False,S -Equol
+s-equol,CHEMBL198877,AUS-131,compact,1,False,S-equol
+rivastigmine tartrate,CHEMBL636,RIVASTIGMINE,exact,1,False,"Exelon (Rivastigmine Tartrate), Witgen (Memantine)"
+salsalate,CHEMBL154111,SALSALATE,exact,1,False,Salsalate
+nerve growth factor,CHEMBL4297796,NERVE GROWTH FACTOR,exact,1,False,Nerve Growth Factor
+sapropterin,CHEMBL1201774,SAPROPTERIN,exact,1,False,Sapropterin
+riluzole,CHEMBL744,RILUZOLE,exact,1,False,Riluzole
+sargramostim,CHEMBL1201670,SARGRAMOSTIM,exact,1,False,Sargramostim
+selinexor,CHEMBL3545185,SELINEXOR,exact,1,False,Selinexor
+seltorexant,CHEMBL3597971,SELTOREXANT,exact,1,False,Seltorexant
+rg6102,CHEMBL5095377,TRONTINEMAB,exact,1,False,RG6102
+resveratrol,CHEMBL165,RESVERATROL,exact,1,False,Resveratrol
+sprycel,CHEMBL1421,DASATINIB ANHYDROUS,exact,1,False,Sprycel
+strattera,CHEMBL641,ATOMOXETINE,exact,1,False,Strattera
+tramiprosate,CHEMBL149082,TRAMIPROSATE,exact,1,False,Tramiprosate (3APS)
+pimavanserin tartrate,CHEMBL2111101,PIMAVANSERIN,exact,1,False,Pimavanserin tartrate
+tc-1734,CHEMBL188462,ISPRONICLINE,exact,1,False,TC-1734
+tc-5619,CHEMBL1258006,BRADANICLINE,exact,1,False,TC-5619
+tesofensine,CHEMBL3989690,TESOFENSINE,exact,1,False,NS 2330 (Tesofensine)
+pinitol,CHEMBL493737,METHYLINOSITOL,exact,1,False,Pinitol
+tetracycline,CHEMBL1440,TETRACYCLINE,exact,1,False,Tetracycline
+tetrahydrobiopterin,CHEMBL1201774,SAPROPTERIN,exact,1,False,Tetrahydrobiopterin
+thalidomide,CHEMBL468,THALIDOMIDE,exact,1,False,Thalidomide
+thiethylperazine,CHEMBL1378,THIETHYLPERAZINE,exact,1,False,Thiethylperazine
+proleukin,CHEMBL1201438,ALDESLEUKIN,exact,1,False,Proleukin
+thk5351,CHEMBL4650352,THK-5351,compact,1,True,[18F] THK5351
+phenserine,CHEMBL74926,PHENSERINE,exact,1,False,Phenserine
+phenazopyridine hydrochloride,CHEMBL1242,PHENAZOPYRIDINE,exact,1,False,Phenazopyridine hydrochloride
+pf-06852231,CHEMBL5314557,EMRACLIDINE,exact,1,False,PF-06852231
+tolbutamide,CHEMBL782,TOLBUTAMIDE,exact,1,False,Tolbutamide
+pf-04494700,CHEMBL3989929,AZELIRAGON,exact,1,False,PF-04494700
+tram-34,CHEMBL498270,,exact,1,False,TRAM-34
+tandospirone citrate,CHEMBL274047,TANDOSPIRONE,exact,1,False,Tandospirone Citrate
+tanakan,CHEMBL2108466,GINKGO,exact,1,False,EGb 761® (Tanakan®)
+pitavastatin,CHEMBL1201753,PITAVASTATIN,exact,1,False,Pitavastatin
+tamibarotene,CHEMBL25202,TAMIBAROTENE,exact,1,False,Tamibarotene
+symlin,CHEMBL2103758,PRAMLINTIDE,exact,1,False,Symlin
+probucol,CHEMBL608,PROBUCOL,exact,1,False,Probucol
+prednisone,CHEMBL635,PREDNISONE,exact,1,False,Prednisone
+precedex,CHEMBL778,DEXMEDETOMIDINE,exact,1,False,Precedex
+t-817ma,CHEMBL4302089,T-817,exact,1,False,T-817MA
+ta-8995,CHEMBL3785197,OBICETRAPIB,exact,1,False,TA-8995
+prazosin hcl,CHEMBL2,PRAZOSIN,exact,1,False,Prazosin HCl
+tacrolimus,CHEMBL269732,TACROLIMUS ANHYDROUS,exact,1,False,Tacrolimus
+tadalafil,CHEMBL779,TADALAFIL,exact,1,False,tadalafil
+pravastatin,CHEMBL1144,PRAVASTATIN,exact,1,False,pravastatin
+pradaxa,CHEMBL539697,DABIGATRAN ETEXILATE,exact,1,False,Pradaxa
+tak-071,CHEMBL4594351,TAK-071,exact,1,False,TAK-071
+tak-375,CHEMBL1218,RAMELTEON,exact,1,False,TAK-375
+pomalidomide,CHEMBL43452,POMALIDOMIDE,exact,1,False,Pomalidomide
+pittsburgh compound-b,CHEMBL93124,PITTSBURGH COMPOUND B UNLABELLED,compact,1,True,11C-Pittsburgh Compound-B
+sam-760,CHEMBL3329435,PF-05212377,exact,1,False,PF-05212377 (SAM-760)
+lithane,CHEMBL1200826,LITHIUM CARBONATE,exact,1,False,Lithane
+neramexane,CHEMBL2110954,NERAMEXANE,exact,1,False,Neramexane
+circadin,CHEMBL45,MELATONIN,exact,1,False,Circadin
+d-pinitol,CHEMBL493737,METHYLINOSITOL,exact,1,False,d-Pinitol
+cymbalta,CHEMBL1175,DULOXETINE,exact,1,False,cymbalta
+cyclophosphamide,CHEMBL88,CYCLOPHOSPHAMIDE ANHYDROUS,exact,1,False,Cyclophosphamide
+cy6463,CHEMBL5314620,ZAGOCIGUAT,exact,1,False,CY6463
+cvl-231,CHEMBL5314557,EMRACLIDINE,exact,1,False,CVL-231
+curcumin,CHEMBL140,CURCUMIN,exact,1,False,Curcumin
+cpg1018,CHEMBL4297680,1018 ISS,compact,1,False,CpG1018
+coversyl,CHEMBL1581,PERINDOPRIL,exact,1,False,Coversyl
+cort108297,CHEMBL271220,CORT 108297,compact,1,False,CORT108297
+cor388 hcl,CHEMBL5095230,ATUZAGINSTAT,salt,1,False,COR388 HCl
+colecalciferol,CHEMBL1042,CHOLECALCIFEROL,exact,1,False,Colecalciferol
+cms121,CHEMBL1951865,CMS-121,exact,1,False,CMS121
+clarithromycin,CHEMBL1741,CLARITHROMYCIN,exact,1,False,Clarithromycin 500 mg
+cipralex,CHEMBL1508,ESCITALOPRAM,exact,1,False,Cipralex
+escitalopram oxalate,CHEMBL1508,ESCITALOPRAM,exact,1,False,Escitalopram Oxalate
+choline bitartrate,CHEMBL2105935,CHOLINE BITARTRATE,exact,1,False,Choline Bitartrate
+choline,CHEMBL920,CHOLINE,exact,1,False,Choline
+cholecalciferol,CHEMBL1042,CHOLECALCIFEROL,exact,1,False,cholecalciferol
+cesamet,CHEMBL2218896,NABILONE,exact,1,False,Cesamet
+celexa,CHEMBL549,CITALOPRAM,exact,1,False,Celexa
+celebrex,CHEMBL118,CELECOXIB,exact,1,False,Celecoxib (Celebrex)
+carvedilol,CHEMBL723,CARVEDILOL,exact,1,False,Carvedilol
+caprylic triglyceride,CHEMBL1406148,TRICAPRILIN,exact,1,False,caprylic triglyceride
+cannabidiol,CHEMBL190461,CANNABIDIOL,exact,1,False,Cannabidiol
+candesartan,CHEMBL1016,CANDESARTAN,exact,1,False,Candesartan
+canakinumab,CHEMBL1201834,CANAKINUMAB,exact,1,False,Canakinumab
+caffeine citrate,CHEMBL113,CAFFEINE,exact,1,False,Caffeine citrate
+buprenorphine,CHEMBL511142,BUPRENORPHINE,exact,1,False,Buprenorphine
+d797,CHEMBL502,DONEPEZIL,compact,1,False,CKD-355A (D797/Memantine HCl 20mg)
+dabigatran,CHEMBL48361,DABIGATRAN,exact,1,False,Dabigatran
+dapagliflozin,CHEMBL429910,DAPAGLIFLOZIN,exact,1,False,Dapagliflozin
+daxas,CHEMBL193240,ROFLUMILAST,exact,1,False,Daxas
+epivir,CHEMBL141,LAMIVUDINE,exact,1,False,Epivir
+epigallocatechin-gallate,CHEMBL297453,EPIGALOCATECHIN GALLATE,compact,1,False,Epigallocatechin-Gallate
+encenicline,CHEMBL2151572,ENCENICLINE,exact,1,False,encenicline
+ena713d,CHEMBL636,RIVASTIGMINE,compact,1,False,ENA713D
+emraclidine,CHEMBL5314557,EMRACLIDINE,exact,1,False,Emraclidine
+emgality,CHEMBL3707328,GALCANEZUMAB,exact,1,False,Emgality
+elenbecestat,CHEMBL4204869,ELENBECESTAT,exact,1,False,Elenbecestat
+ei-1071,CHEMBL5882296,ENRUPATINIB,exact,1,False,"EI-1071 tablet, oral"
+eht 0202,CHEMBL356388,ETAZOLATE,compact,1,False,EHT 0202
+egb 761,CHEMBL2108466,GINKGO,exact,1,False,EGb 761® (Tanakan®)
+efavirenz,CHEMBL223228,EFAVIRENZ,exact,1,False,Efavirenz
+edaravone,CHEMBL290916,EDARAVONE,exact,1,False,Edaravone
+e2212,CHEMBL2151205,E-2212,exact,1,False,E2212
+duloxetine,CHEMBL1175,DULOXETINE,exact,1,False,Duloxetine
+dronabinol,CHEMBL465,DRONABINOL,exact,1,False,Dronabinol (Marinol®)
+dpa-714,CHEMBL512306,DPA-714,exact,1,True,F-18 DPA-714 (BAY85-8102)
+dotarem,CHEMBL2219415,GADOTERATE MEGLUMINE,exact,1,False,Dotarem
+docosahexaenoic acid,CHEMBL367149,DOCONEXENT,exact,1,False,DHA (Docosahexaenoic Acid)
+dmxb-a,CHEMBL134713,GTS-21,exact,1,False,DMXB-A
+dimethyl fumarate,CHEMBL2107333,DIMETHYL FUMARATE,exact,1,False,dimethyl fumarate
+digoxin,CHEMBL1751,DIGOXIN,exact,1,False,digoxin
+dextroamphetamine,CHEMBL612,DEXTROAMPHETAMINE,exact,1,False,Dextroamphetamine
+dexpramipexole,CHEMBL249420,DEXPRAMIPEXOLE,exact,1,False,Dexpramipexole
+deramciclane,CHEMBL2104698,DERAMCICLANE,exact,1,False,deramciclane
+delta-9-tetrahydrocannabinol,CHEMBL465,DRONABINOL,exact,1,False,delta-9-tetrahydrocannabinol (delta-THC)
+definity,CHEMBL1663,PERFLUTREN,exact,1,False,Definity
+daytrana,CHEMBL796,METHYLPHENIDATE,exact,1,False,Daytrana
+bumex,CHEMBL1072,BUMETANIDE,exact,1,False,Bumex
+bumetanide,CHEMBL1072,BUMETANIDE,exact,1,False,Bumetanide
+bromocriptine mesilate,CHEMBL493,BROMOCRIPTINE,exact,1,False,Bromocriptine Mesilate
+androgel,CHEMBL386630,TESTOSTERONE,exact,1,False,AndroGel (Solvay Pharmaceuticals)
+amisulpride,CHEMBL243712,AMISULPRIDE,exact,1,False,Amisulpride
+ambien cr,CHEMBL911,ZOLPIDEM,exact,1,False,Ambien CR
+altace,CHEMBL1168,RAMIPRIL,exact,1,False,Altace
+alprazolam,CHEMBL661,ALPRAZOLAM,exact,1,False,alprazolam
+alpha lipoic acid,CHEMBL33864,"LIPOIC ACID, ALPHA",exact,1,False,alpha lipoic acid
+alkeran,CHEMBL852,MELPHALAN,exact,1,False,Alkeran
+aleve,CHEMBL154,NAPROXEN,exact,1,False,Naproxen Sodium (Aleve)
+aldactone,CHEMBL1393,SPIRONOLACTONE,exact,1,False,Aldactone
+al001,CHEMBL4650439,LATOZINEMAB,exact,1,False,AL001
+aducanumab-avwa,CHEMBL3039540,ADUCANUMAB,exact,1,False,Aducanumab-avwa
+adenosine triphosphate,CHEMBL14249,ADENOSINE TRIPHOSPHATE,exact,1,False,ADENOSINE TRIPHOSPHATE
+ad-4833,CHEMBL595,PIOGLITAZONE,exact,1,False,AD-4833
+acz885,CHEMBL1201834,CANAKINUMAB,exact,1,False,ACZ885
+actrapid,CHEMBL1201631,INSULIN HUMAN,exact,1,False,Actrapid
+actos,CHEMBL595,PIOGLITAZONE,exact,1,False,Actos
+acp-103,CHEMBL2111101,PIMAVANSERIN,exact,1,False,ACP-103
+acitretin,CHEMBL1131,ACITRETIN,exact,1,False,Acitretin
+acetyl-l-carnitine,CHEMBL1697733,ACETYLCARNITINE,exact,1,False,Acetyl-L-Carnitine
+acetaminophen,CHEMBL112,ACETAMINOPHEN,exact,1,False,Acetaminophen
+aceclofenac,CHEMBL93645,ACECLOFENAC,exact,1,False,Nonsteroidal anti-inflammatory drugs (aceclofenac)
+ac-3933,CHEMBL2107801,RESEQUINIL,exact,1,False,AC-3933
+abt-384,CHEMBL4297256,ABT-384,exact,1,False,ABT-384
+abt-288,CHEMBL3545029,ABT-288,exact,1,False,ABT-288
+3tc,CHEMBL141,LAMIVUDINE,exact,1,False,3TC
+2-hydroxybenzylamine acetate,CHEMBL155572,2-(AMINOMETHYL)PHENOL,exact,1,False,2-hydroxybenzylamine acetate
+2-hoba,CHEMBL155572,2-(AMINOMETHYL)PHENOL,exact,1,False,2-HOBA
+18-f-flortaucipir,CHEMBL3546271,FLORTAUCIPIR,compact,1,True,18-F-Flortaucipir
+ampalex,CHEMBL136800,CX516,exact,1,False,CX516 (Ampalex)
+aqw051,CHEMBL3545232,AQW051,exact,1,False,AQW051
+briviact,CHEMBL607400,BRIVARACETAM,exact,1,False,Briviact
+atacand,CHEMBL1014,CANDESARTAN CILEXETIL,exact,1,False,Atacand
+brivaracetam,CHEMBL607400,BRIVARACETAM,exact,1,False,Brivaracetam
+bortezomib,CHEMBL325041,BORTEZOMIB,exact,1,False,Bortezomib
+blarcamesine,CHEMBL4297224,BLARCAMESINE,exact,1,False,Blarcamesine
+biib092,CHEMBL3990042,GOSURANEMAB,exact,1,False,BIIB092
+biib080,CHEMBL5315012,BIIB-080,exact,1,False,BIIB080
+bifeprunox,CHEMBL218166,BIFEPRUNOX,exact,1,False,bifeprunox
+bhv-4157,CHEMBL4297586,TRORILUZOLE,exact,1,False,BHV-4157
+bepranemab,CHEMBL4594612,BEPRANEMAB,exact,1,False,Bepranemab
+benzgalantamine,CHEMBL5095056,BENZGALANTAMINE,exact,1,False,Benzgalantamine
+belsomra,CHEMBL1083659,SUVOREXANT,exact,1,False,Belsomra
+begacestat,CHEMBL463981,BEGACESTAT,exact,1,False,Begacestat
+bcg vaccine,CHEMBL2108905,BCG VACCINE,exact,1,False,BCG vaccine
+bay85-8102,CHEMBL512306,DPA-714,exact,1,True,F-18 DPA-714 (BAY85-8102)
+baricitinib,CHEMBL2105759,BARICITINIB,exact,1,False,Baricitinib
+azd4694,CHEMBL2048308,FLUTAFURANOL,exact,1,True,[18F]AZD4694
+azd3839,CHEMBL2177913,AZD-3839,exact,1,False,AZD3839
+azd0328,CHEMBL2151437,AZD0328,exact,1,False,AZD0328
+axura,CHEMBL807,MEMANTINE,exact,1,False,Axura
+avelox,CHEMBL32,MOXIFLOXACIN,exact,1,False,Avelox
+ave1625,CHEMBL3545166,DRINABANT,exact,1,False,AVE1625
+avandia,CHEMBL121,ROSIGLITAZONE,exact,1,False,Avandia
+avagacestat,CHEMBL1090771,AVAGACESTAT,exact,1,False,Avagacestat
+aus-131,CHEMBL198877,AUS-131,exact,1,False,AUS-131
+atuzaginstat,CHEMBL5095230,ATUZAGINSTAT,exact,1,False,atuzaginstat
+atropine,CHEMBL517712,ATROPINE,exact,1,False,Atropine
+atorvastatin calcium,CHEMBL1487,ATORVASTATIN,exact,1,False,Atorvastatin calcium
+atomoxetine hydrochloride,CHEMBL641,ATOMOXETINE,exact,1,False,atomoxetine hydrochloride
+es-citalopram,CHEMBL1508,ESCITALOPRAM,compact,1,False,es-citalopram
+eskalith,CHEMBL1200826,LITHIUM CARBONATE,exact,1,False,Eskalith
+neod001,CHEMBL3833345,BIRTAMIMAB,exact,1,False,NEOD001
+lorelco,CHEMBL608,PROBUCOL,exact,1,False,Lorelco (trade name in Japan)
+marinol,CHEMBL465,DRONABINOL,exact,1,False,Dronabinol (Marinol®)
+maltodextrin,CHEMBL2107951,MALTODEXTRIN,exact,1,False,sunflower oil + maltodextrin
+ly450139 dihydrate,CHEMBL520733,SEMAGACESTAT,salt,1,False,LY450139 dihydrate
+ly3372689,CHEMBL5095251,CEPEROGNASTAT,exact,1,False,LY3372689
+ly3154207,CHEMBL3421729,MEVIDALEN,exact,1,False,LY3154207
+ly3009104,CHEMBL2105759,BARICITINIB,exact,1,False,LY3009104
+ly2979165,CHEMBL4303379,LY2979165,exact,1,False,LY2979165
+ly2811376,CHEMBL2333941,LY-2811376,exact,1,False,LY2811376
+ly2599666,CHEMBL4298015,LY-2599666,exact,1,False,LY2599666
+lutrelef,CHEMBL1007,GONADORELIN,exact,1,False,Lutrelef
+lumason,CHEMBL1796998,SULFUR HEXAFLUORIDE,exact,1,False,Lumason
+lps,CHEMBL4630622,LPS,exact,1,False,LPS
+lornoxicam,CHEMBL1569487,LORNOXICAM,exact,1,False,Lornoxicam
+lnk-754,CHEMBL4297367,CP-609754,exact,1,False,LNK-754
+estradiol,CHEMBL135,ESTRADIOL,exact,1,False,Transdermal estradiol
+lithotabs,CHEMBL1200826,LITHIUM CARBONATE,exact,1,False,Lithotabs
+lithonate,CHEMBL1200826,LITHIUM CARBONATE,exact,1,False,Lithonate
+lithobid,CHEMBL1200826,LITHIUM CARBONATE,exact,1,False,Lithobid
+18-f-av-1451,CHEMBL3546271,FLORTAUCIPIR,compact,1,True,Tau (18-F-AV-1451)
+lisdexamfetamine,CHEMBL1201222,LISDEXAMFETAMINE,exact,1,False,Lisdexamfetamine
+levodopa,CHEMBL1009,LEVODOPA,exact,1,False,Levodopa
+leucettinib-21,CHEMBL5426285,"5-(6-BENZOTHIAZOLYLMETHYLENE)-3,5-DIHYDRO-2-(((1S)-1-(METHOXYMETHYL)-3-METHYLBUTYL)AMINO)-4H-IMIDAZOL-4-ONE, (5Z)-",exact,1,False,Leucettinib-21
+leronlimab,CHEMBL2109343,LERONLIMAB,exact,1,False,Leronlimab (700mg)
+latrepirdine dihydrochloride,CHEMBL589390,LATREPIRDINE,exact,1,False,Latrepirdine Dihydrochloride
+latrepirdine,CHEMBL589390,LATREPIRDINE,exact,1,False,Dimebon (latrepirdine)
+lamivudine,CHEMBL141,LAMIVUDINE,exact,1,False,lamivudine
+lacosamide,CHEMBL58323,LACOSAMIDE,exact,1,False,Lacosamide 100 mg
+l-serine,CHEMBL11298,SERINE,exact,1,False,L-Serine
+mayzent,CHEMBL2336071,SIPONIMOD,exact,1,False,Mayzent
+medroxyprogesterone,CHEMBL717,MEDROXYPROGESTERONE ACETATE,exact,1,False,Medroxyprogesterone
+mefloquine,CHEMBL416956,MEFLOQUINE,exact,1,False,Mefloquine
+melphalan,CHEMBL852,MELPHALAN,exact,1,False,Melphalan
+nefiracetam,CHEMBL260829,NEFIRACETAM,exact,1,False,Nefiracetam
+ndx-1017,CHEMBL5095419,FOSGONIMETON,exact,1,False,NDX-1017
+naproxen sodium,CHEMBL154,NAPROXEN,exact,1,False,Naproxen Sodium (Aleve)
+na-831,CHEMBL360216,CYCLO(PROLYLGLYCYL),exact,1,False,NA-831 (Traneurocin) 20 mg QD
+mycose,CHEMBL1236395,TREHALOSE,exact,1,False,Mycose
+mw150,CHEMBL4129018,MW-150,exact,1,False,MW150
+msdc-0160,CHEMBL146624,MITOGLITAZONE,exact,1,False,MSDC-0160
+mpc6827,CHEMBL492399,VERUBULIN,compact,1,True,[11C]MPC6827
+mp-101,CHEMBL273386,"2,4-DINITROPHENOL",exact,1,False,MP-101
+montelukast,CHEMBL787,MONTELUKAST,exact,1,False,Montelukast
+mobilan,CHEMBL6,INDOMETHACIN,exact,1,False,Mobilan (M-VM3)
+mk0677,CHEMBL13817,IBUTAMOREN,compact,1,False,MK0677
+mk0249,CHEMBL476323,MK-0249,exact,1,False,MK0249
+mk-8189,CHEMBL5314924,MK-8189,exact,1,False,MK-8189
+mk-7622,CHEMBL4078588,MK-7622,exact,1,False,MK-7622
+mk-4305,CHEMBL1083659,SUVOREXANT,exact,1,False,MK-4305
+mk-0249,CHEMBL476323,MK-0249,exact,1,False,MK-0249 7.5 mg
+mk 6240,CHEMBL4804173,FLORQUINITAU,compact,1,True,[18F]MK 6240
+mitoglitazone,CHEMBL146624,MITOGLITAZONE,exact,1,False,Mitoglitazone
+mirodenafil,CHEMBL4297518,MIRODENAFIL,exact,1,False,mirodenafil 10mg
+minocycline,CHEMBL1434,MINOCYCLINE,exact,1,False,Minocycline
+mifepristone,CHEMBL1276308,MIFEPRISTONE,exact,1,False,Mifepristone
+mibampator,CHEMBL1277001,MIBAMPATOR,exact,1,False,mibampator
+mevidalen,CHEMBL3421729,MEVIDALEN,exact,1,False,Mevidalen
+methylene blue,CHEMBL191083,METHYLENE BLUE CATION,exact,1,False,Methylene Blue
+memantine-hcl,CHEMBL807,MEMANTINE,compact,1,False,Memantine-HCl
+mem 3454,CHEMBL2151439,FACINICLINE,exact,1,False,MEM 3454
+l-histidine,CHEMBL17962,HISTIDINE,exact,1,False,l-Histidine
+l-cysteine,CHEMBL863,CYSTEINE,exact,1,False,Vitamin D + L-cysteine
+l-arginine,CHEMBL1485,ARGININE,exact,1,False,L-Arginine
+gsk1034702,CHEMBL5095238,GSK-1034702,exact,1,False,GSK1034702
+gsi 136,CHEMBL480558,GSI-136,compact,1,False,GSI 136
+glucophage,CHEMBL1431,METFORMIN,exact,1,False,Glucophage
+ginkgo biloba,CHEMBL2108466,GINKGO,exact,1,False,Ginkgo biloba
+gemfibrozil,CHEMBL457,GEMFIBROZIL,exact,1,False,Gemfibrozil
+galcanezumab,CHEMBL3707328,GALCANEZUMAB,exact,1,False,Galcanezumab
+galantamine hbr,CHEMBL659,GALANTAMINE,salt,1,False,Galantamine HBr
+gabapentin enacarbil,CHEMBL1628502,GABAPENTIN ENACARBIL,exact,1,False,Gabapentin Enacarbil
+gabapentin,CHEMBL940,GABAPENTIN,exact,1,False,Gabapentin
+ftc,CHEMBL885,EMTRICITABINE,compact,1,False,Emtricitabine (FTC)
+folate,CHEMBL1622,FOLIC ACID,exact,1,False,Folate
+fluvoxamine,CHEMBL814,FLUVOXAMINE,exact,1,False,Fluvoxamine
+fluorine-18,CHEMBL1528,SODIUM FLUORIDE,exact,1,False,Fluorine-18
+fludeoxyglucose,CHEMBL2068864,FLUDEOXYGLUCOSE,exact,1,True,fludeoxyglucose (18F)
+fluconazole,CHEMBL106,FLUCONAZOLE,exact,1,False,Fluconazole
+flortaucipir f 18,CHEMBL3546271,FLORTAUCIPIR,exact,1,True,flortaucipir F 18
+florquinitau,CHEMBL4804173,FLORQUINITAU,exact,1,False,Florquinitau
+fk962,CHEMBL4303387,FK-962,exact,1,False,FK962
+filgrastim,CHEMBL1201567,FILGRASTIM,exact,1,False,Filgrastim (75mcg/0.3ml)
+fdg-pet,CHEMBL2068864,FLUDEOXYGLUCOSE,exact,1,True,FDG-PET
+fasudil,CHEMBL38380,FASUDIL,exact,1,False,Fasudil
+farxiga,CHEMBL429910,DAPAGLIFLOZIN,exact,1,False,Farxiga
+f-arag,CHEMBL3143549,F-ARAG,exact,1,True,Drug: [18F]F-AraG (PET tracer)
+f 18 t807,CHEMBL3546271,FLORTAUCIPIR,compact,1,True,F 18 T807
+exendin-4,CHEMBL414357,EXENATIDE,exact,1,False,Exendin-4 SC
+exenatide,CHEMBL414357,EXENATIDE,exact,1,False,Exenatide SC
+evista,CHEMBL81,RALOXIFENE,exact,1,False,Evista
+etazolate,CHEMBL356388,ETAZOLATE,exact,1,False,etazolate
+gsi-136,CHEMBL480558,GSI-136,exact,1,False,GSI-136
+guanfacine,CHEMBL862,GUANFACINE,exact,1,False,Guanfacine
+kuvan,CHEMBL1201774,SAPROPTERIN,exact,1,False,Kuvan
+haloperidol,CHEMBL54,HALOPERIDOL,exact,1,False,Haloperidol
+kiovig,CHEMBL1201599,HUMAN IMMUNOGLOBULIN G,exact,1,False,KIOVIG
+ketamine,CHEMBL742,KETAMINE,exact,1,False,Ketamine (0.5 mg/kg)
+jnj-42847922,CHEMBL3597971,SELTOREXANT,exact,1,False,JNJ-42847922
+jnj-40346527,CHEMBL3674570,EDICOTINIB,exact,1,False,JNJ-40346527
+jnj-39393406,CHEMBL3545291,JNJ-39393406,exact,1,False,JNJ-39393406
+jardiance,CHEMBL2107830,EMPAGLIFLOZIN,exact,1,False,empagliflozin (Jardiance) 25 mg
+j147,CHEMBL2387144,J147,exact,1,False,J147
+ixazomib,CHEMBL2141296,IXAZOMIB,exact,1,False,Ixazomib
+iw-6463,CHEMBL5314620,ZAGOCIGUAT,exact,1,False,IW-6463
+isotretinoin,CHEMBL547,ISOTRETINOIN,exact,1,False,Isotretinoin
+isoflurane,CHEMBL1256,ISOFLURANE,exact,1,False,Isoflurane
+isocarboxazid,CHEMBL1201168,ISOCARBOXAZID,exact,1,False,Isocarboxazid
+irl-1620,CHEMBL3188091,SOVATELITIDE,exact,1,False,IRL-1620
+interleukin-2,CHEMBL1201438,ALDESLEUKIN,exact,1,False,Interleukin-2
+interleukin 2,CHEMBL1201438,ALDESLEUKIN,exact,1,False,Interleukin 2
+interferon beta-1a,CHEMBL1201562,INTERFERON BETA-1A,exact,1,False,Interferon beta-1a
+insulin lispro,CHEMBL1201538,INSULIN LISPRO,exact,1,False,Insulin LISPRO
+indomethacin,CHEMBL6,INDOMETHACIN,exact,1,False,indomethacin
+incb28050,CHEMBL2105759,BARICITINIB,compact,1,False,INCB28050
+icosapent ethyl,CHEMBL2095209,ICOSAPENT ETHYL,exact,1,False,icosapent ethyl (IPE)
+hytrin,CHEMBL611,TERAZOSIN,exact,1,False,Terazosin (Hytrin)
+hyoscine hydrobromide,CHEMBL569713,SCOPOLAMINE,exact,1,False,Hyoscine hydrobromide
+hydroxypropyl beta cyclodextrin,CHEMBL577294,2-HYDROXYPROPYL-BETA-CYCLODEXTRIN,compact,1,False,Hydroxypropyl Beta Cyclodextrin
+hydrocodone,CHEMBL1457,HYDROCODONE,exact,1,False,hydrocodone/APAP
+hydralazine hydrochloride,CHEMBL276832,HYDRALAZINE,exact,1,False,Hydralazine hydrochloride 25mg tablets
+humalog,CHEMBL1201538,INSULIN LISPRO,exact,1,False,Humalog
+horizant,CHEMBL1628502,GABAPENTIN ENACARBIL,exact,1,False,Horizant
+zydena,CHEMBL2103849,UDENAFIL,exact,1,False,Zydena (Udenafil) 50mg + Donepezil 5mg or 10mg

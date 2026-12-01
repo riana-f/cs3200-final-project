@@ -17,8 +17,9 @@ sent to manual review instead of being guessed.
 
 Outputs (data/processed/):
   drug_matches_auto.csv         names that matched automatically
-  drug_matches_manual.csv       leftovers to resolve by hand (fill in the
-                                manual_chembl_id column; leave blank if none)
+  drug_matches_manual.csv       leftovers to resolve by hand (assigned to Sara;
+                                see docs/manual_matching.md). Rerunning this
+                                script KEEPS anything already filled in.
 
 Run from the repo root:
     python scripts/02_match_chembl.py
@@ -101,7 +102,11 @@ drug_names = pd.read_csv(NAMES, dtype=str)
 
 name_stats = (
     drug_names.groupby("normalized_name")
-    .agg(n_trials=("nct_id", "nunique"), example_raw_name=("raw_name", "first"))
+    .agg(
+        n_trials=("nct_id", "nunique"),
+        example_raw_name=("raw_name", "first"),
+        is_diagnostic=("is_diagnostic", lambda s: (s.astype(str) == "True").any()),
+    )
     .reset_index()
 )
 
@@ -135,15 +140,29 @@ name_stats = name_stats.merge(parents, on="parent_molregno", how="left")
 # ---------------------------------------------------------------------------
 auto = name_stats[name_stats["match_method"].isin(["exact", "compact", "salt"])]
 auto[["normalized_name", "chembl_id", "chembl_pref_name", "match_method",
-      "n_trials", "example_raw_name"]].sort_values("n_trials", ascending=False).to_csv(
+      "n_trials", "is_diagnostic", "example_raw_name"]].sort_values("n_trials", ascending=False).to_csv(
     OUT / "drug_matches_auto.csv", index=False
 )
 
 manual = name_stats[~name_stats.index.isin(auto.index)].copy()
-manual["manual_chembl_id"] = ""   # fill in by hand
-manual["notes"] = ""              # e.g. "imaging agent", "typo of X", "no ChEMBL record"
-manual[["normalized_name", "n_trials", "example_raw_name", "match_method",
-        "ambiguous_molregnos", "manual_chembl_id", "notes"]].sort_values(
+manual["assigned_to"] = "Sara"
+manual["manual_chembl_id"] = ""   # filled in by hand
+manual["notes"] = ""              # e.g. "imaging agent", "not a drug", "no ChEMBL record"
+
+# Keep any hand work already done, so rerunning never wipes Sara's edits
+manual_path = OUT / "drug_matches_manual.csv"
+if manual_path.exists():
+    prior = pd.read_csv(manual_path, dtype=str).fillna("")
+    keep = [c for c in ["assigned_to", "manual_chembl_id", "notes"] if c in prior.columns]
+    prior = prior[["normalized_name"] + keep].drop_duplicates("normalized_name")
+    manual = manual.drop(columns=keep).merge(prior, on="normalized_name", how="left")
+    manual["assigned_to"] = manual["assigned_to"].replace("", None).fillna("Sara")
+    manual = manual.fillna({"manual_chembl_id": "", "notes": ""})
+    done = (manual["manual_chembl_id"] != "") | (manual["notes"] != "")
+    print(f"Kept {done.sum():,} hand-resolved rows from the previous manual file")
+
+manual[["normalized_name", "n_trials", "is_diagnostic", "example_raw_name", "match_method",
+        "ambiguous_molregnos", "assigned_to", "manual_chembl_id", "notes"]].sort_values(
     "n_trials", ascending=False
 ).to_csv(OUT / "drug_matches_manual.csv", index=False)
 
@@ -163,6 +182,7 @@ print(f"Distinct ChEMBL drugs found: {auto['chembl_id'].nunique():,}")
 
 trials_weighted = auto["n_trials"].astype(int).sum() / name_stats["n_trials"].astype(int).sum()
 print(f"Share of name-trial links matched: {trials_weighted:.1%}")
+print(f"Left for manual review (Sara):    {len(manual):,}")
 
 print("\nTop unmatched names (start manual review here):")
 print(manual.sort_values("n_trials", ascending=False)[
