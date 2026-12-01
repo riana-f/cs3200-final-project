@@ -1,0 +1,25 @@
+# Raw data is multi-GB: share via Drive, never commit
+data/raw/*
+!data/raw/README.md
+
+# ChEMBL / AACT archives anywhere
+*.zip
+*.tar.gz
+*.dmp
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local credentials
+.env
+*.cnf
