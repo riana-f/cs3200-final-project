@@ -30,7 +30,7 @@ def read_aact(name, cols):
         sep="|",
         usecols=cols,
         dtype=str,
-        quoting=3,            # QUOTE_NONE: stray quotes in titles won't break parsing
+        # default quoting: reads every row (QUOTE_NONE dropped 22)
         on_bad_lines="warn",
         low_memory=False,
     )
@@ -45,7 +45,7 @@ studies = read_aact("studies", ["nct_id", "study_type"])
 
 alz_from_cond = cond.loc[cond["name"].str.contains("alzheimer", case=False, na=False), "nct_id"]
 alz_from_mesh = mesh.loc[mesh["mesh_term"].str.contains("alzheimer", case=False, na=False), "nct_id"]
-alz_ids = set(alz_from_cond) | set(alz_from_mesh)
+alz_ids = set(alz_from_cond)  # MeSH auto-tags are unreliable (e.g. amyloid heart trials tagged as Alzheimer's)
 
 interventional = set(
     studies.loc[studies["study_type"].str.upper() == "INTERVENTIONAL", "nct_id"]

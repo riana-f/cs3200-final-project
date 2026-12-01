@@ -16,12 +16,8 @@ NCT00842673,433491707,DRUG,intervention,ST101,st101,False,False
 NCT00842673,433491708,DRUG,intervention,ST101,st101,False,False
 NCT02006641,433073295,DRUG,intervention,Idalopirdine,idalopirdine,False,False
 NCT04602624,433905946,DRUG,intervention,SAGE-718,sage-718,False,False
-NCT05980572,433906019,DRUG,intervention,Glenohumeral joint and subacromial space triamcinolone injections,glenohumeral joint and subacromial space triamcinolone,False,False
-NCT05980572,433906021,DRUG,intervention,Nonsteroidal anti-inflammatory drugs (aceclofenac),nonsteroidal anti-inflammatory drugs,False,False
-NCT05980572,433906021,DRUG,intervention,Nonsteroidal anti-inflammatory drugs (aceclofenac),aceclofenac,False,False
 NCT04795466,433492093,BIOLOGICAL,intervention,Canakinumab,canakinumab,False,False
 NCT07172815,433907742,DRUG,intervention,tadalafil,tadalafil,False,False
-NCT00547560,433907820,DRUG,intervention,GSI-953,gsi-953,False,False
 NCT03491150,433907959,DRUG,intervention,Crenezumab,crenezumab,False,False
 NCT06022068,433073651,DRUG,intervention,Sirolimus,sirolimus,False,False
 NCT00726115,433908813,DRUG,intervention,SAM-531,sam-531,False,False
@@ -91,7 +87,6 @@ NCT01872598,433497333,DRUG,intervention,Masitinib,masitinib,False,False
 NCT04129060,433696855,DRUG,intervention,Cholinergic antagonist,cholinergic antagonist,False,False
 NCT02672306,433288571,BIOLOGICAL,intervention,UCMSCs,ucmscs,False,False
 NCT00742417,433697048,BIOLOGICAL,intervention,Albutein 5%,albutein 5,False,False
-NCT04685265,433697100,DRUG,intervention,anle138b,anle138b,False,False
 NCT02442765,433289318,DRUG,intervention,AVP-786,avp-786,False,False
 NCT01409694,433913271,DRUG,intervention,Memantine,memantine,False,False
 NCT01409694,433913272,DRUG,intervention,Vitamin D,vitamin d,False,False
@@ -103,9 +98,6 @@ NCT00979316,433499306,DRUG,intervention,BMS-708163,bms-708163,False,False
 NCT00979316,433499307,DRUG,intervention,BMS-708163,bms-708163,False,False
 NCT00979316,433499309,DRUG,intervention,Moxifloxacin,moxifloxacin,False,False
 NCT03113812,433499532,DRUG,intervention,ABvac40,abvac40,False,False
-NCT05574400,433698946,DRUG,intervention,Dextrose Water,dextrose water,False,False
-NCT05574400,433698947,DRUG,intervention,Caffeine citrate,caffeine citrate,False,False
-NCT05574400,433698948,DRUG,intervention,Caffeine citrate,caffeine citrate,False,False
 NCT01020838,433698963,DRUG,intervention,Florbetaben (BAY94-9172),florbetaben,False,True
 NCT01020838,433698963,DRUG,intervention,Florbetaben (BAY94-9172),bay94-9172,False,True
 NCT02103894,433290458,DRUG,intervention,[18F]T807 ([18F]MNI-777),t807,False,True
@@ -132,21 +124,15 @@ NCT00397891,433291772,DRUG,intervention,bapineuzumab,bapineuzumab,False,False
 NCT00397891,433291773,DRUG,intervention,bapineuzumab,bapineuzumab,False,False
 NCT00469456,433083128,DRUG,intervention,Memantine,memantine,False,False
 NCT01380288,433083229,DRUG,intervention,rivastigmine patch,rivastigmine,False,False
-NCT03451591,433502552,DRUG,intervention,Isosorbide Mononitrate XL (ISMN),isosorbide mononitrate xl,False,False
-NCT03451591,433502552,DRUG,intervention,Isosorbide Mononitrate XL (ISMN),ismn,False,False
-NCT03451591,433502553,DRUG,intervention,Cilostazol,cilostazol,False,False
-NCT03451591,433502554,DRUG,intervention,ISMN XL and Cilostazol,ismn xl and cilostazol,False,False
 NCT02423122,433702027,DRUG,intervention,VX-745,vx-745,False,False
 NCT01492374,433502590,DRUG,intervention,BMS-241027,bms-241027,False,False
 NCT01492374,433502591,DRUG,intervention,BMS-241027,bms-241027,False,False
 NCT01492374,433502592,DRUG,intervention,BMS-241027,bms-241027,False,False
-NCT00134953,433292155,DRUG,intervention,Rivastigmine,rivastigmine,False,False
 NCT03038035,433083821,DRUG,intervention,MLC901,mlc901,False,False
 NCT03062449,433083846,DRUG,intervention,L-Serine,l-serine,False,False
 NCT03790709,433083923,DRUG,intervention,High dose ANAVEX2-73,anavex2-73,False,False
 NCT03790709,433083924,DRUG,intervention,Mid dose ANAVEX2-73,mid anavex2-73,False,False
 NCT00890890,433084196,DRUG,intervention,Avagacestat,avagacestat,False,False
-NCT01522404,433702104,DRUG,intervention,Atomoxetine,atomoxetine,False,False
 NCT00904683,433084956,DRUG,intervention,LY2062430,ly2062430,False,False
 NCT00456417,433085295,DRUG,intervention,123-I MNI-187 Injection and Imaging Procedures,123-i mni-187 and imaging procedures,False,False
 NCT07422857,433085436,DRUG,intervention,[18F]-APN-1607,apn-1607,False,True
@@ -207,12 +193,10 @@ NCT06544616,433095282,DRUG,intervention,JNJ-64042056,jnj-64042056,False,False
 NCT01227252,433293849,DRUG,intervention,LY2886721,ly2886721,False,False
 NCT05478031,433097052,DRUG,intervention,REM0046127 High Dose,rem0046127,False,False
 NCT05478031,433097053,DRUG,intervention,REM0046127 Low Dose,rem0046127,False,False
-NCT00242593,433703858,DRUG,intervention,Rosiglitazone,rosiglitazone,False,False
 NCT00838110,433917359,DRUG,intervention,Dimebon,dimebon,False,False
 NCT00838110,433917361,DRUG,intervention,Dimebon,dimebon,False,False
 NCT02560753,433100128,DRUG,intervention,T3D-959,t3d-959,False,False
 NCT05681819,433100287,DRUG,intervention,SHR-1707,shr-1707,False,False
-NCT02570997,433100721,DRUG,intervention,CT1812,ct1812,False,False
 NCT04639050,433504964,DRUG,intervention,RO7126209,ro7126209,False,False
 NCT06673069,433100790,DRUG,intervention,ION269,ion269,False,False
 NCT01125631,433101049,BIOLOGICAL,intervention,PF-04360365 8.5 mg/kg,pf-04360365,True,False
@@ -235,8 +219,6 @@ NCT05189210,433105582,DRUG,intervention,GV1001 0.56mg,gv1001,False,False
 NCT05189210,433105583,DRUG,intervention,GV1001 1.12mg,gv1001,False,False
 NCT01953705,433106366,DRUG,intervention,Omega 3 PUFA,omega 3 pufa,False,False
 NCT01487395,433505319,DRUG,intervention,Donepezil .,donepezil,False,False
-NCT00870311,433919200,DRUG,intervention,Lithium Carbonate,lithium carbonate,False,False
-NCT01825577,433107390,DRUG,intervention,Transdermal Methylphenidate,methylphenidate,False,False
 NCT00285025,433108246,DRUG,intervention,SR57667B,sr57667b,False,False
 NCT00939822,433108988,DRUG,intervention,Simvastatin,simvastatin,False,False
 NCT01549834,433109140,DRUG,intervention,ABT-126,abt-126,False,False
@@ -278,7 +260,6 @@ NCT02593318,433711643,DRUG,intervention,Oxaloacetate (OAA) 2g,oaa,False,False
 NCT04576793,433712014,DRUG,intervention,11C-ER176,er176,False,True
 NCT04576793,433712015,DRUG,intervention,18F-MK6240,mk6240,False,True
 NCT04576793,433712016,DRUG,intervention,18F-Florbetaben,florbetaben,False,True
-NCT07217912,433712506,DRUG,intervention,Daridorexant 50 mg,daridorexant,False,False
 NCT07568041,433110246,DRUG,intervention,8M2D,8m2d,False,False
 NCT00051909,433712719,DRUG,intervention,LY451395,ly451395,False,False
 NCT05028114,433111647,DRUG,intervention,AC-1202,ac-1202,False,False
@@ -339,7 +320,6 @@ NCT03446001,433121080,DRUG,intervention,TRx0237 16 mg/day,trx0237,True,False
 NCT03446001,433121082,DRUG,intervention,TRx0237 8 mg/day,trx0237,True,False
 NCT00612872,433121625,DRUG,intervention,[123I]CLINDE,123i clinde,False,False
 NCT01066546,433297337,DRUG,intervention,Dimebon tablet for oral administration,dimebon for administration,False,False
-NCT02305836,433123245,DRUG,intervention,donepezil,donepezil,False,False
 NCT00380302,433123501,DRUG,intervention,AVE1625,ave1625,False,False
 NCT07688460,433123559,DRUG,intervention,Lecanemab,lecanemab,False,False
 NCT02406027,433297481,DRUG,intervention,"JNJ-54861911, 10 mg",jnj-54861911,False,False
@@ -348,27 +328,17 @@ NCT02406027,433297484,DRUG,intervention,"JNJ-54861911, 5 mg",jnj-54861911,False,
 NCT06194552,433124293,DRUG,intervention,NTRX-07,ntrx-07,False,False
 NCT01886820,433124922,DRUG,intervention,[18F]NAV4694,nav4694,False,True
 NCT02327182,433297717,DRUG,intervention,MT-4666,mt-4666,False,False
-NCT05532358,433718591,DRUG,intervention,anle138b (TEV-56286),anle138b,False,False
-NCT05532358,433718591,DRUG,intervention,anle138b (TEV-56286),tev-56286,False,False
-NCT05532358,433718592,DRUG,intervention,Fluvoxamine 100 mg QD for 5 days,fluvoxamine for 5 days,False,False
 NCT00982202,433719008,DRUG,intervention,pioglitazone,pioglitazone,False,False
 NCT02293915,433126133,DRUG,intervention,Sodium oligo-mannurarate 900mg,sodium oligo-mannurarate,False,False
 NCT04341467,433126144,DRUG,intervention,Amisulpride,amisulpride,False,False
 NCT04341467,433126145,DRUG,intervention,Olanzapine,olanzapine,False,False
-NCT02569398,433298340,DRUG,intervention,"Atabecestat, 5 mg",atabecestat,False,False
-NCT02569398,433298341,DRUG,intervention,"Atabecestat, 25 mg",atabecestat,False,False
 NCT01978327,433126362,DRUG,intervention,GSK2647544,gsk2647544,False,False
 NCT01978327,433126363,DRUG,intervention,drug-drug interaction,drug-drug interaction,False,False
-NCT04939792,433720733,DRUG,intervention,Vitamin D,vitamin d,False,False
-NCT04939792,433720735,DRUG,intervention,Vitamin D + L-cysteine,vitamin d,True,False
-NCT04939792,433720735,DRUG,intervention,Vitamin D + L-cysteine,l-cysteine,True,False
-NCT04939792,433720736,DRUG,intervention,L-cysteine,l-cysteine,False,False
 NCT00407576,433126407,DRUG,intervention,[11C]MeS-IMPY,mes-impy,False,True
 NCT00443417,433721185,DRUG,intervention,SK-PC-B70M,sk-pc-b70m,False,False
 NCT00034762,433923497,DRUG,intervention,risperidone,risperidone,False,False
 NCT00649220,433298691,DRUG,intervention,Memantine,memantine,False,False
 NCT00675090,433127259,DRUG,intervention,GSK239512,gsk239512,False,False
-NCT00040443,433723313,DRUG,intervention,CX516,cx516,False,False
 NCT06470061,433127814,DRUG,intervention,"Resveratrol, Quercetin, and Curcumin (RQC)",resveratrol quercetin and curcumin,False,False
 NCT06470061,433127814,DRUG,intervention,"Resveratrol, Quercetin, and Curcumin (RQC)",rqc,False,False
 NCT06470061,433127815,DRUG,intervention,Curcumin,curcumin,False,False
@@ -402,8 +372,6 @@ NCT03710642,433726473,DRUG,intervention,Prazosin,prazosin,False,False
 NCT00018278,433130957,DRUG,intervention,Aricept,aricept,False,False
 NCT00018278,433130958,DRUG,intervention,Exelon,exelon,False,False
 NCT00018278,433130959,DRUG,intervention,Nicoderm Patch,nicoderm,False,False
-NCT04684602,433131434,BIOLOGICAL,intervention,PrimePro™/ PrimeMSK™,primepro,True,False
-NCT04684602,433131434,BIOLOGICAL,intervention,PrimePro™/ PrimeMSK™,primemsk,True,False
 NCT02997982,433727895,DRUG,intervention,Valaciclovir 500Mg Tablet,valaciclovir,False,False
 NCT04079803,433131541,DRUG,intervention,Simufilam 100 mg tablet,simufilam,False,False
 NCT04079803,433131542,DRUG,intervention,Simufilam 50 mg oral tablet,simufilam,False,False
@@ -415,7 +383,6 @@ NCT00679627,433132178,DRUG,intervention,Galantamine,galantamine,False,False
 NCT01518374,433729290,DRUG,intervention,Florbetapir F 18,florbetapir f 18,False,True
 NCT02471833,433132332,DRUG,intervention,Telmisartan 20mg,telmisartan,False,False
 NCT02471833,433132333,DRUG,intervention,Telmisartan 40mg,telmisartan,False,False
-NCT07502560,433730423,BIOLOGICAL,intervention,Recombinant zoster vaccine,recombinant zoster vaccine,False,False
 NCT00548145,433730453,DRUG,intervention,Pitavastatin,pitavastatin,False,False
 NCT00548145,433730454,DRUG,intervention,"cholesterol-lowering medicine other than statin(e.g.,Ezetimibe,Colestimide)",cholesterol-lowering medicine other than statin,False,False
 NCT00548145,433730454,DRUG,intervention,"cholesterol-lowering medicine other than statin(e.g.,Ezetimibe,Colestimide)",e g ezetimibe colestimide,False,False
@@ -430,8 +397,6 @@ NCT00960531,433133611,BIOLOGICAL,intervention,ACC-001+QS-21 (30mcg),qs-21,True,F
 NCT03899298,433730844,BIOLOGICAL,intervention,Amniotic and Umbilical Cord Tissue Procedure,amniotic and umbilical cord tissue procedure,False,False
 NCT01137526,433134857,DRUG,intervention,ABT-384,abt-384,False,False
 NCT01137526,433134858,DRUG,intervention,donepezil,donepezil,False,False
-NCT01640275,433134878,DRUG,intervention,Propofol,propofol,False,False
-NCT01640275,433134879,DRUG,intervention,Isoflurane,isoflurane,False,False
 NCT02062099,433301236,DRUG,intervention,[18F]DPA-714 PET/ [18F]AV-45 PET/neuropsychological assessment,dpa-714 pet,True,True
 NCT02062099,433301236,DRUG,intervention,[18F]DPA-714 PET/ [18F]AV-45 PET/neuropsychological assessment,av-45 pet,True,True
 NCT02062099,433301236,DRUG,intervention,[18F]DPA-714 PET/ [18F]AV-45 PET/neuropsychological assessment,neuropsychological assessment,True,True
@@ -441,7 +406,6 @@ NCT02240693,433135039,DRUG,intervention,BI 409306,bi 409306,False,False
 NCT02240693,433135040,DRUG,intervention,BI 409306,bi 409306,False,False
 NCT00104442,433069111,DRUG,intervention,Rivastigmine,rivastigmine,False,False
 NCT02910739,433135927,DRUG,intervention,MK-8931,mk-8931,False,False
-NCT06177028,433136174,DRUG,intervention,Lenalidomide 10 mg,lenalidomide,False,False
 NCT02549196,433136567,DRUG,intervention,Donepezil,donepezil,False,False
 NCT02549196,433136568,DRUG,intervention,Solifenacin,solifenacin,False,False
 NCT01609348,433732209,DRUG,intervention,Venlafaxine,venlafaxine,False,False
@@ -454,8 +418,6 @@ NCT01948791,433302389,DRUG,intervention,ENA713,ena713,False,False
 NCT01068353,433139251,BIOLOGICAL,intervention,Etanercept,etanercept,False,False
 NCT01978548,433302415,DRUG,intervention,JNJ-54861911 10 mg,jnj-54861911,False,False
 NCT01978548,433302416,DRUG,intervention,JNJ-54861911 50 mg,jnj-54861911,False,False
-NCT03852901,433302565,DRUG,intervention,empagliflozin (Jardiance) 25 mg,empagliflozin,False,False
-NCT03852901,433302565,DRUG,intervention,empagliflozin (Jardiance) 25 mg,jardiance,False,False
 NCT07459959,433506180,DRUG,intervention,Lithium orotate,lithium orotate,False,False
 NCT07477431,433734552,DRUG,intervention,Levetiracetam (LEV),levetiracetam,False,False
 NCT07477431,433734552,DRUG,intervention,Levetiracetam (LEV),lev,False,False
@@ -465,9 +427,6 @@ NCT01940952,433734732,DRUG,intervention,Zydena (Udenafil) 50mg + Donepezil 5mg o
 NCT01940952,433734734,DRUG,intervention,Zydena (Udenafil) 100mg + Donepezil 5mg or 10mg,zydena,True,False
 NCT01940952,433734734,DRUG,intervention,Zydena (Udenafil) 100mg + Donepezil 5mg or 10mg,donepezil or,True,False
 NCT01940952,433734734,DRUG,intervention,Zydena (Udenafil) 100mg + Donepezil 5mg or 10mg,udenafil,False,False
-NCT04270175,433734982,DRUG,intervention,Daratumumab SC,daratumumab,False,False
-NCT04270175,433734983,DRUG,intervention,Pomalidomide,pomalidomide,False,False
-NCT04270175,433734984,DRUG,intervention,Dexamethasone,dexamethasone,False,False
 NCT06657768,433735180,DRUG,intervention,LY4006895,ly4006895,False,False
 NCT03316898,433303076,DRUG,intervention,AGN-242071,agn-242071,False,False
 NCT03316898,433303078,DRUG,intervention,Donepezil,donepezil,False,False
@@ -482,7 +441,6 @@ NCT00621647,433142242,DRUG,intervention,Quetiapine Fumarate,quetiapine fumarate,
 NCT02576639,433737448,DRUG,intervention,CNP520,cnp520,False,False
 NCT04248270,433143242,DRUG,intervention,18F-PM-PBB3,pm-pbb3,False,True
 NCT01862640,433143485,DRUG,intervention,"Brexpiprazole, OPC-34712",brexpiprazole opc-34712,False,False
-NCT05804279,433144157,DRUG,intervention,BPDO-1603,bpdo-1603,False,False
 NCT01890343,433738361,DRUG,intervention,florbetapir 18F,florbetapir,False,True
 NCT01890343,433738362,DRUG,intervention,18F-FDG,fdg,False,True
 NCT02537938,433145426,DRUG,intervention,NGP 555,ngp 555,False,False
@@ -491,7 +449,6 @@ NCT05834296,433145921,BIOLOGICAL,intervention,ALZN002 (autologous DCs pulsed wit
 NCT01266525,433146067,DRUG,intervention,SAR110894,sar110894,False,False
 NCT01266525,433146069,DRUG,intervention,Donepezil,donepezil,False,False
 NCT03823404,433146563,DRUG,intervention,COR388 capsule,cor388,False,False
-NCT02248636,433738801,DRUG,intervention,Cholinesterase inhibitor,cholinesterase inhibitor,False,False
 NCT02792179,433147429,DRUG,intervention,[18F]RO6958948,ro6958948,False,True
 NCT05543681,433147671,DRUG,intervention,IGC-AD1-Active,igc-ad1-active,False,False
 NCT01230853,433147831,DRUG,intervention,Active Comparator: A,active comparator a,False,False
@@ -503,9 +460,6 @@ NCT02097056,433069842,DRUG,intervention,Donepezil HCL,donepezil hcl,False,False
 NCT01315639,433149156,BIOLOGICAL,intervention,"biomarkers, MRI and CSF",biomarkers mri and csf,False,False
 NCT05641480,433739918,DRUG,intervention,Donepezil hydrochloride tablets or carpalatine bitartrate tablets,donepezil hydrochloride or carpalatine bitartrate,False,False
 NCT00366483,433149636,DRUG,intervention,Lecozotan SR,lecozotan,False,False
-NCT02005991,433149962,DRUG,intervention,PF-05212377,pf-05212377,False,False
-NCT02005991,433149963,DRUG,intervention,PF-05212377,pf-05212377,False,False
-NCT02005991,433149964,DRUG,intervention,PF-05212377,pf-05212377,False,False
 NCT07142278,433151417,BIOLOGICAL,intervention,DUVAX 200 µg,duvax,False,False
 NCT07142278,433151418,BIOLOGICAL,intervention,DUVAX 400 µg,duvax,False,False
 NCT00285077,433153203,DRUG,intervention,SR57667B,sr57667b,False,False
@@ -519,9 +473,6 @@ NCT00254033,433926597,DRUG,intervention,Methylphenidate,methylphenidate,False,Fa
 NCT01463384,433155744,DRUG,intervention,Minocycline,minocycline,False,False
 NCT00824590,433926624,DRUG,intervention,Dimebon,dimebon,False,False
 NCT00824590,433926625,DRUG,intervention,Dimebon,dimebon,False,False
-NCT02197884,433743491,DRUG,intervention,"JNJ-54861911, 25 mg",jnj-54861911,False,False
-NCT02197884,433743492,DRUG,intervention,Itraconazole 200 mg,itraconazole,False,False
-NCT02197884,433743493,DRUG,intervention,Clarithromycin 500 mg,clarithromycin,False,False
 NCT03520998,433743658,DRUG,intervention,GRF6019,grf6019,False,False
 NCT00626210,433156244,DRUG,intervention,modafinil,modafinil,False,False
 NCT02051764,433743832,DRUG,intervention,Flortaucipir F18,flortaucipir,False,True
@@ -530,21 +481,16 @@ NCT00827034,433926896,DRUG,intervention,Warfarin,warfarin,False,False
 NCT00827034,433926897,DRUG,intervention,Dimebon,dimebon,False,False
 NCT00827034,433926898,DRUG,intervention,Warfarin,warfarin,False,False
 NCT00733785,433744198,DRUG,intervention,Rosiglitazone XR,rosiglitazone,False,False
-NCT05331144,433744417,DRUG,intervention,"Angiotensin II Receptor Blockers (ARBs, losartan) and Calcium Channel Blockers (CCB, amlodipine)",angiotensin ii receptor blockers and calcium channel blockers,False,False
-NCT05331144,433744417,DRUG,intervention,"Angiotensin II Receptor Blockers (ARBs, losartan) and Calcium Channel Blockers (CCB, amlodipine)",arbs losartan,False,False
-NCT05331144,433744417,DRUG,intervention,"Angiotensin II Receptor Blockers (ARBs, losartan) and Calcium Channel Blockers (CCB, amlodipine)",ccb amlodipine,False,False
 NCT01183806,433744856,DRUG,intervention,Rivastigmine,rivastigmine,False,False
 NCT02103673,433744876,DRUG,intervention,DAOIB,daoib,False,False
 NCT04604600,433745013,DRUG,intervention,amyloid PET,amyloid pet,False,False
 NCT05468073,433745328,DRUG,intervention,Proleukin,proleukin,False,False
 NCT03901105,433157145,DRUG,intervention,flortaucipir F18,flortaucipir,False,True
-NCT04882735,433745959,DRUG,intervention,Acoramidis,acoramidis,False,False
 NCT02947893,433746060,DRUG,intervention,Nilotinib Capsule(s) Once a Day by Mouth,nilotinib by mouth,False,False
 NCT01404169,433746316,DRUG,intervention,E2020,e2020,False,False
 NCT03838185,433746405,DRUG,intervention,J147,j147,False,False
 NCT00814502,433306208,DRUG,intervention,Zolpidem CR,zolpidem cr,False,False
 NCT00097916,433306258,DRUG,intervention,memantine HCl,memantine hcl,False,False
-NCT04418024,433746852,DRUG,intervention,AG10,ag10,False,False
 NCT00657813,433158042,DRUG,intervention,MNI-330 as a brain SPECT tracer of Beta-Amyloid,mni-330 as a brain spect tracer of beta-amyloid,False,True
 NCT01928420,433928091,DRUG,intervention,Drug: NIC5-15,nic5-15,False,False
 NCT06911944,433158623,DRUG,intervention,Donanemab,donanemab,False,False
@@ -563,20 +509,16 @@ NCT01569516,433929036,DRUG,intervention,Octohydroaminoacridine succinate Tablets
 NCT04044131,433160736,DRUG,intervention,Metabolic Cofactor Supplementation,metabolic cofactor supplementation,False,False
 NCT04044131,433160737,DRUG,intervention,Sorbitol,sorbitol,False,False
 NCT03959124,433161030,DRUG,intervention,Best medical treatment for Alzheimer's disease,best medical treatment for alzheimer s disease,False,False
-NCT00620191,433306955,DRUG,intervention,Metformin,metformin,False,False
 NCT07680660,433750692,DRUG,intervention,Oral treatment with donepezil,treatment with donepezil,False,False
 NCT01245530,433751073,DRUG,intervention,Aricept,aricept,False,False
 NCT01245530,433751074,DRUG,intervention,INM-176,inm-176,False,False
 NCT05586750,433161739,DRUG,intervention,Atorvastatin 40 Mg Oral Tablet,atorvastatin,False,False
-NCT02820155,433161813,DRUG,intervention,RGN1016,rgn1016,False,False
 NCT06644573,433751388,DRUG,intervention,"Diprivan (propofol), Astra-Zeneca",diprivan astra-zeneca,False,False
 NCT06644573,433751388,DRUG,intervention,"Diprivan (propofol), Astra-Zeneca",propofol,False,False
 NCT04498650,433929313,DRUG,intervention,PQ912,pq912,False,False
 NCT07724132,433751571,DRUG,intervention,Atomoxetine,atomoxetine,False,False
 NCT07724132,433751572,DRUG,intervention,Metformin 1000 mg Oral Tablet,metformin,False,False
 NCT00785759,433752100,DRUG,intervention,AH110690 (18F) Injection,ah110690,False,True
-NCT00073658,433752145,DRUG,intervention,Citalopram,citalopram,False,False
-NCT00073658,433752146,DRUG,intervention,Risperidone,risperidone,False,False
 NCT01023867,433162325,DRUG,intervention,donepezil,donepezil,False,False
 NCT00843518,433162327,DRUG,intervention,LY451395,ly451395,False,False
 NCT00630851,433162329,DRUG,intervention,Donepezil (Aricept),donepezil,False,False
@@ -606,7 +548,6 @@ NCT05462106,433757922,BIOLOGICAL,intervention,ACI-24.060 with an additional adju
 NCT01374438,433758370,DRUG,intervention,MSDC-0160,msdc-0160,False,False
 NCT05239390,433308349,DRUG,intervention,SCI -110,sci -110,False,False
 NCT04437511,433758461,DRUG,intervention,Donanemab,donanemab,False,False
-NCT01855360,433758818,DRUG,intervention,Tauroursodeoxycholic Acid and Doxycycline,tauroursodeoxycholic acid and doxycycline,False,False
 NCT02380573,433758995,DRUG,intervention,Methylene Blue,methylene blue,False,False
 NCT02380573,433758997,DRUG,intervention,Phenazopyridine hydrochloride,phenazopyridine hydrochloride,False,False
 NCT05430867,433208930,DRUG,intervention,Memantine Oral Tablet,memantine,False,False
@@ -622,16 +563,10 @@ NCT02323217,433761974,DRUG,intervention,Idazoxan,idazoxan,False,False
 NCT02323217,433761975,DRUG,intervention,Isocarboxazid,isocarboxazid,False,False
 NCT02916056,433309420,DRUG,intervention,Azeliragon 5mg,azeliragon,False,False
 NCT00476008,433762281,DRUG,intervention,Memantine,memantine,False,False
-NCT01029132,433168461,DRUG,intervention,galantamine,galantamine,False,False
 NCT00490568,433168997,DRUG,intervention,Rosiglitazone XR,rosiglitazone,False,False
 NCT03919669,433310383,DRUG,intervention,All Subjects,all subjects,False,False
 NCT00105547,433507041,DRUG,intervention,MPC-7869,mpc-7869,False,False
 NCT00105547,433507042,DRUG,intervention,MPC-7869,mpc-7869,False,False
-NCT05169008,433764135,BIOLOGICAL,intervention,Recombinant Novel Coronavirus Vaccine (Adenovirus Type 5 Vector),recombinant novel coronavirus vaccine,False,False
-NCT05169008,433764135,BIOLOGICAL,intervention,Recombinant Novel Coronavirus Vaccine (Adenovirus Type 5 Vector),adenovirus type 5 vector,False,False
-NCT05169008,433764136,BIOLOGICAL,intervention,Recombinant COVID-19 vaccine (adenovirus type 5 vector) for Inhalation (Ad5-nCoV-IH),recombinant covid-19 vaccine for inhalation,False,False
-NCT05169008,433764136,BIOLOGICAL,intervention,Recombinant COVID-19 vaccine (adenovirus type 5 vector) for Inhalation (Ad5-nCoV-IH),adenovirus type 5 vector,False,False
-NCT05169008,433764136,BIOLOGICAL,intervention,Recombinant COVID-19 vaccine (adenovirus type 5 vector) for Inhalation (Ad5-nCoV-IH),ad5-ncov-ih,False,False
 NCT00940589,433171532,DRUG,intervention,Circadin,circadin,False,False
 NCT00704782,433171633,DRUG,intervention,dimebon,dimebon,False,False
 NCT04732182,433171854,DRUG,intervention,Standard of Care medication for early Alzheimer's Disease,standard of care medication for early alzheimer s disease,False,False
@@ -647,8 +582,6 @@ NCT03605667,433765980,DRUG,intervention,troriluzole,troriluzole,False,False
 NCT05307692,433766105,DRUG,intervention,Seltorexant,seltorexant,False,False
 NCT02664571,433766277,BIOLOGICAL,intervention,APO E genotyping,apo e genotyping,False,False
 NCT04524351,433311032,DRUG,intervention,Posiphen,posiphen,False,False
-NCT04566770,433173232,BIOLOGICAL,intervention,Recombinant Novel Coronavirus Vaccine (Adenovirus Type 5 Vector),recombinant novel coronavirus vaccine,False,False
-NCT04566770,433173232,BIOLOGICAL,intervention,Recombinant Novel Coronavirus Vaccine (Adenovirus Type 5 Vector),adenovirus type 5 vector,False,False
 NCT00939783,433173260,DRUG,intervention,Dimebon,dimebon,False,False
 NCT00018343,433311184,DRUG,intervention,estrogen,estrogen,False,False
 NCT01585272,433173342,DRUG,intervention,ENA713,ena713,False,False
@@ -661,11 +594,6 @@ NCT04388982,433932856,BIOLOGICAL,intervention,low dosage MSCs-Exos administrated
 NCT04388982,433932857,BIOLOGICAL,intervention,mild dosage MSCs-Exos administrated for nasal drip,mild dosage mscs-exos administrated for nasal drip,False,False
 NCT04388982,433932858,BIOLOGICAL,intervention,high dosage MSCs-Exos administrated for nasal drip,high dosage mscs-exos administrated for nasal drip,False,False
 NCT01636596,433311353,DRUG,intervention,Insulin LISPRO,insulin lispro,False,False
-NCT01887535,433770011,DRUG,intervention,JNJ-54861911 3 mg,jnj-54861911,False,False
-NCT01887535,433770012,DRUG,intervention,JNJ-54861911 10 mg,jnj-54861911,False,False
-NCT01887535,433770013,DRUG,intervention,JNJ-54861911 30 mg,jnj-54861911,False,False
-NCT01887535,433770014,DRUG,intervention,JNJ-54861911 80 mg,jnj-54861911,False,False
-NCT01887535,433770015,DRUG,intervention,JNJ-54861911 25 mg,jnj-54861911,False,False
 NCT00265148,433772216,DRUG,intervention,Rosiglitazone,rosiglitazone,False,False
 NCT00439010,433311599,DRUG,intervention,[123I] AV 39,123i av 39,False,False
 NCT03298672,433173477,DRUG,intervention,NDX-1017,ndx-1017,False,False
@@ -674,7 +602,6 @@ NCT06072963,433773513,DRUG,intervention,Semaglutide,semaglutide,False,False
 NCT06072963,433773514,DRUG,intervention,Intranasal insulin,insulin,False,False
 NCT00249145,433933954,DRUG,intervention,risperidone,risperidone,False,False
 NCT03790982,433934192,DRUG,intervention,AD-35 60 mg,ad-35,False,False
-NCT01092546,433774725,DRUG,intervention,[18F]Flutemetamol,flutemetamol,False,True
 NCT01992380,433934257,DRUG,intervention,Flortaucipir F18,flortaucipir,False,True
 NCT01931566,433775108,DRUG,intervention,Pioglitazone,pioglitazone,False,False
 NCT00066157,433775180,DRUG,intervention,Transdermal estradiol,estradiol,False,False
@@ -707,7 +634,6 @@ NCT03089918,433786324,DRUG,intervention,11C-JNJ-63779586,jnj-63779586,False,True
 NCT06297590,433936948,DRUG,intervention,LY3954068,ly3954068,False,False
 NCT06297590,433936950,DRUG,intervention,Flortaucipir F18,flortaucipir,False,True
 NCT04784416,433937066,DRUG,intervention,18F-MK-6240,mk-6240,False,True
-NCT04032626,433787473,DRUG,intervention,Lenalidomide 10 mg,lenalidomide,False,False
 NCT01993836,433787571,DRUG,intervention,Total intravenous anesthesia with propofol,total anesthesia with propofol,False,False
 NCT01993836,433787572,DRUG,intervention,General anesthesia with isoflurane,general anesthesia with isoflurane,False,False
 NCT05400330,433313113,BIOLOGICAL,intervention,LX1001,lx1001,False,False
@@ -715,19 +641,9 @@ NCT01565343,433788340,DRUG,intervention,florbetapir F 18,florbetapir f 18,False,
 NCT00874939,433788796,DRUG,intervention,MK-0249 7.5 mg,mk-0249,False,False
 NCT00874939,433788797,DRUG,intervention,MK-0249 25 mg,mk-0249,False,False
 NCT00874939,433788798,DRUG,intervention,Donepezil 5mg,donepezil,False,False
-NCT03860935,433788894,DRUG,intervention,acoramidis,acoramidis,False,False
-NCT00409175,433790036,DRUG,intervention,Fx-1006A,fx-1006a,False,False
 NCT00004845,433790792,DRUG,intervention,Rofecoxib,rofecoxib,False,False
 NCT00004845,433790793,DRUG,intervention,Naproxen,naproxen,False,False
-NCT03291093,433790832,DRUG,intervention,18F-Flutemetamol PET/MRI,flutemetamol pet,True,True
-NCT03291093,433790832,DRUG,intervention,18F-Flutemetamol PET/MRI,mri,True,True
 NCT05303701,433791436,DRUG,intervention,GV1001 1.12mg,gv1001,False,False
-NCT01994889,433791798,DRUG,intervention,Tafamidis,tafamidis,False,False
-NCT01994889,433791799,DRUG,intervention,Tafamidis,tafamidis,False,False
-NCT02509117,433793394,DRUG,intervention,PF-06751979 single ascending dose,pf-06751979 single ascending,False,False
-NCT02509117,433793396,DRUG,intervention,PF-06751979 multiple ascending dose,pf-06751979 multiple ascending,False,False
-NCT02509117,433793398,DRUG,intervention,PF-06751979 multiple dose,pf-06751979 multiple,False,False
-NCT02509117,433793399,DRUG,intervention,PF-06751979 multiple dose,pf-06751979 multiple,False,False
 NCT07058688,433938283,DRUG,intervention,NTRX-07,ntrx-07,False,False
 NCT07764146,433938287,DRUG,intervention,VY1706 Low dose,vy1706,False,False
 NCT07764146,433938288,DRUG,intervention,VY1706 Mid dose,vy1706 mid,False,False
@@ -759,12 +675,8 @@ NCT00998764,433796379,DRUG,intervention,Bapineuzumab 0.5 mg/kg,bapineuzumab,True
 NCT02579252,433939521,BIOLOGICAL,intervention,AADvac1,aadvac1,False,False
 NCT00000179,433939557,DRUG,intervention,Trazodone,trazodone,False,False
 NCT00000179,433939558,DRUG,intervention,Haloperidol,haloperidol,False,False
-NCT06786676,433174534,DRUG,intervention,AS-S603,as-s603,False,False
-NCT00229333,433939657,DRUG,intervention,Escitalopram,escitalopram,False,False
 NCT03373604,433939706,DRUG,intervention,18F-MK-6240,mk-6240,False,True
 NCT05552157,433313639,DRUG,intervention,Remternetug (SC),remternetug,False,False
-NCT04526990,433797566,BIOLOGICAL,intervention,Recombinant Novel Coronavirus Vaccine (Adenovirus Type 5 Vector),recombinant novel coronavirus vaccine,False,False
-NCT04526990,433797566,BIOLOGICAL,intervention,Recombinant Novel Coronavirus Vaccine (Adenovirus Type 5 Vector),adenovirus type 5 vector,False,False
 NCT06213766,433940395,BIOLOGICAL,intervention,Blood sampling,blood sampling,False,False
 NCT02880956,433799464,DRUG,intervention,ABBV-8E12,abbv-8e12,False,False
 NCT06718686,433799490,DRUG,intervention,Rifaximin SSD 40 mg IR tablet,rifaximin ssd ir,False,False
@@ -776,7 +688,6 @@ NCT01736579,433175570,DRUG,intervention,"Immune Globulin Intravenous (Human), 10
 NCT01736579,433175570,DRUG,intervention,"Immune Globulin Intravenous (Human), 10% (IGIV, 10%)",human,False,False
 NCT01736579,433175570,DRUG,intervention,"Immune Globulin Intravenous (Human), 10% (IGIV, 10%)",igiv 10,False,False
 NCT00495820,433176072,DRUG,intervention,Methylphenidate,methylphenidate,False,False
-NCT02646982,433176472,DRUG,intervention,Candesartan,candesartan,False,False
 NCT00464334,433176747,BIOLOGICAL,intervention,V950,v950,False,False
 NCT00464334,433176748,BIOLOGICAL,intervention,ISCOMATRIX™,iscomatrix,False,False
 NCT00253201,433940934,DRUG,intervention,galantamine hydrobromide,galantamine hydrobromide,False,False
@@ -793,8 +704,6 @@ NCT05269394,433313942,DRUG,intervention,E2814,e2814,False,False
 NCT05269394,433313943,DRUG,intervention,Lecanemab,lecanemab,False,False
 NCT06384573,433313945,DRUG,intervention,lecanemab,lecanemab,False,False
 NCT00930059,433179656,DRUG,intervention,PF-04447943,pf-04447943,False,False
-NCT04313127,433179708,BIOLOGICAL,intervention,Recombinant Novel Coronavirus Vaccine (Adenovirus Type 5 Vector),recombinant novel coronavirus vaccine,False,False
-NCT04313127,433179708,BIOLOGICAL,intervention,Recombinant Novel Coronavirus Vaccine (Adenovirus Type 5 Vector),adenovirus type 5 vector,False,False
 NCT01903421,433941720,DRUG,intervention,Spinal anesthesia group: bupivacaine 10-15mg,spinal anesthesia group bupivacaine 10,False,False
 NCT01903421,433941721,DRUG,intervention,"General anesthesia group: induction propofol 1.5-2mg/kg and fentanyl 1-3g/kg, maintained with isoflurane or sevoflurane",general anesthesia group induction propofol 1 5,True,False
 NCT01903421,433941721,DRUG,intervention,"General anesthesia group: induction propofol 1.5-2mg/kg and fentanyl 1-3g/kg, maintained with isoflurane or sevoflurane",kg and fentanyl 1,True,False
@@ -822,15 +731,10 @@ NCT07143331,433185406,DRUG,intervention,Part 3 KS101,part 3 ks101,False,False
 NCT02017340,433943034,DRUG,intervention,Nilvadipine,nilvadipine,False,False
 NCT05291234,433186190,DRUG,intervention,ABBV-916,abbv-916,False,False
 NCT01662882,433943094,DRUG,intervention,florbetapir (18F),florbetapir,False,True
-NCT02793232,433186927,DRUG,intervention,PF-06751979 single dose,pf-06751979 single,False,False
-NCT02793232,433186929,DRUG,intervention,PF-06751979 multiple ascending dose,pf-06751979 multiple ascending,False,False
-NCT02793232,433186931,DRUG,intervention,PF-06751979 multiple dose,pf-06751979 multiple,False,False
 NCT01537757,433187710,DRUG,intervention,MK-8931,mk-8931,False,False
 NCT01238458,433187855,DRUG,intervention,[18F]AV-45 PET amyloid binding imaging,av-45 pet amyloid binding imaging,False,True
 NCT06274528,433188106,DRUG,intervention,Lemborexant 10 mg,lemborexant,False,False
 NCT06274528,433188107,DRUG,intervention,Lemborexant 20mg,lemborexant,False,False
-NCT07695701,433315168,DRUG,intervention,Acoramidis (AG10) oral tablet,acoramidis,False,False
-NCT07695701,433315168,DRUG,intervention,Acoramidis (AG10) oral tablet,ag10,False,False
 NCT03118947,433190732,DRUG,intervention,Pimavanserin,pimavanserin,False,False
 NCT00041678,433190809,DRUG,intervention,aripiprazole,aripiprazole,False,False
 NCT06709014,433315512,DRUG,intervention,buntanetap/posiphen,buntanetap,True,False
@@ -842,7 +746,6 @@ NCT00814801,433803129,DRUG,intervention,Galantamine 16 mg/day,galantamine,True,F
 NCT00814801,433803130,DRUG,intervention,Galantamine 24 mg/day,galantamine,True,False
 NCT01217021,433192513,DRUG,intervention,[18F] MNI-558,mni-558,False,True
 NCT04601038,433192661,DRUG,intervention,CORT108297,cort108297,False,False
-NCT04642339,433194162,BIOLOGICAL,intervention,Gam-COVID-Vac,gam-covid-vac,False,False
 NCT03186989,433194365,DRUG,intervention,IONIS MAPTRx,ionis maptrx,False,False
 NCT04629547,433194405,DRUG,intervention,Suvorexant 20 mg,suvorexant,False,False
 NCT06750432,433194417,DRUG,intervention,PMN310,pmn310,False,False
@@ -912,16 +815,9 @@ NCT04920786,433319021,DRUG,intervention,TB006,tb006,False,False
 NCT05853471,433206087,DRUG,intervention,[18F]MC225,mc225,False,True
 NCT02849639,433206624,DRUG,intervention,Scopolamine patch,scopolamine,False,False
 NCT00702143,433206983,DRUG,intervention,florbetapir F 18,florbetapir f 18,False,True
-NCT00240695,433811614,DRUG,intervention,galantamine hydrobromide,galantamine hydrobromide,False,False
-NCT01053312,433207566,DRUG,intervention,[18F] Flutemetamol,flutemetamol,False,True
 NCT03806478,433319581,DRUG,intervention,APH-1105,aph-1105,False,False
 NCT02279511,433207853,DRUG,intervention,ADENOSINE TRIPHOSPHATE,adenosine triphosphate,False,False
 NCT05817643,433812291,DRUG,intervention,BMS-984923,bms-984923,False,False
-NCT03553173,433208437,DRUG,intervention,Bupropion Pill,bupropion pill,False,False
-NCT03553173,433208438,DRUG,intervention,Varenicline Pill,varenicline pill,False,False
-NCT02180269,433812420,DRUG,intervention,JNJ-54861911 (25 mg),jnj-54861911,False,False
-NCT02180269,433812421,DRUG,intervention,JNJ-54861911 (50 mg),jnj-54861911,False,False
-NCT02180269,433812422,DRUG,intervention,JNJ-54861911 (100 mg),jnj-54861911,False,False
 NCT01741194,433251838,DRUG,intervention,AC-1204,ac-1204,False,False
 NCT00036114,433210307,DRUG,intervention,aripiprazole,aripiprazole,False,False
 NCT06125951,433210374,DRUG,intervention,Xanamem,xanamem,False,False
@@ -1024,9 +920,6 @@ NCT00566501,433824496,DRUG,intervention,Donepezil,donepezil,False,False
 NCT02874820,433325633,DRUG,intervention,Idazoxan,idazoxan,False,False
 NCT00884533,433825414,DRUG,intervention,Rosi XR,rosi,False,False
 NCT00884533,433825416,DRUG,intervention,Moxifloxacin,moxifloxacin,False,False
-NCT05822362,433952615,DRUG,intervention,Cannabidiol,cannabidiol,False,False
-NCT00519298,433825695,DRUG,intervention,SAM-531,sam-531,False,False
-NCT00519298,433825697,DRUG,intervention,Donepezil,donepezil,False,False
 NCT03277573,433223607,DRUG,intervention,Salsalate,salsalate,False,False
 NCT01428362,433825771,DRUG,intervention,VI-1121,vi-1121,False,False
 NCT03131453,433825817,DRUG,intervention,CNP520 50mg,cnp520,False,False
@@ -1043,8 +936,6 @@ NCT02992132,433827462,DRUG,intervention,Pimavanserin 20 mg,pimavanserin,False,Fa
 NCT03613844,433827626,DRUG,intervention,DHA,dha,False,False
 NCT01258452,433326110,DRUG,intervention,CHF 5074,chf 5074,False,False
 NCT01258452,433326111,DRUG,intervention,CHF 5974,chf 5974,False,False
-NCT04984330,433828422,DRUG,intervention,Selinexor,selinexor,False,False
-NCT04984330,433828423,DRUG,intervention,Dexamethasone,dexamethasone,False,False
 NCT00165659,433828750,DRUG,intervention,DONEPEZIL HYDROCHLORIDE,donepezil hydrochloride,False,False
 NCT03971123,433829026,DRUG,intervention,Tricaprilin,tricaprilin,False,False
 NCT03971123,433829027,DRUG,intervention,Tricaprilin,tricaprilin,False,False
@@ -1113,10 +1004,7 @@ NCT00950430,433959388,DRUG,intervention,Tau (18-F-AV-1451),18-f-av-1451,False,Tr
 NCT00749216,433959760,DRUG,intervention,Solanezumab,solanezumab,False,False
 NCT03435861,433843184,DRUG,intervention,VX-745,vx-745,False,False
 NCT05821153,433234824,DRUG,intervention,Aldesleukin,aldesleukin,False,False
-NCT01778946,433960108,DRUG,intervention,Low Dose Nicotine (7mg),nicotine,False,False
-NCT01778946,433960109,DRUG,intervention,Moderate Dose Nicotine (14mg),moderate nicotine,False,False
 NCT01729598,433234972,DRUG,intervention,Valproic Acid,valproic acid,False,False
-NCT00325728,433844118,DRUG,intervention,Ramelteon,ramelteon,False,False
 NCT01268020,433844476,DRUG,intervention,[18F]-FMH3,fmh3,False,True
 NCT03757325,433845096,DRUG,intervention,DNL747,dnl747,False,False
 NCT02667496,433328188,DRUG,intervention,Sargramostim GZ402664,sargramostim gz402664,False,False
@@ -1143,10 +1031,6 @@ NCT01548287,433850128,DRUG,intervention,AZD5213,azd5213,False,False
 NCT01548287,433850129,DRUG,intervention,AZD5213,azd5213,False,False
 NCT01548287,433850130,DRUG,intervention,AZD5213,azd5213,False,False
 NCT01454453,433962692,DRUG,intervention,Patients- dose titration,patients- titration,False,False
-NCT02211079,433850301,DRUG,intervention,JNJ-54861911,jnj-54861911,False,False
-NCT02211079,433850302,DRUG,intervention,Caffeine,caffeine,False,False
-NCT02211079,433850303,DRUG,intervention,Midazolam,midazolam,False,False
-NCT02211079,433850304,DRUG,intervention,Tolbutamide,tolbutamide,False,False
 NCT02245568,433238392,DRUG,intervention,LMTM,lmtm,False,False
 NCT02035982,433238888,DRUG,intervention,Cholinesterase Inhibitor,cholinesterase inhibitor,False,False
 NCT00622713,433963357,DRUG,intervention,Rivastigmine transdermal patch,rivastigmine,False,False
@@ -1193,7 +1077,6 @@ NCT02036645,433965094,BIOLOGICAL,intervention,MEDI1814 for IV injection,medi1814
 NCT02036645,433965095,BIOLOGICAL,intervention,MEDI1814 for Subcutaneous Injection,medi1814 for,False,False
 NCT04838301,433246264,DRUG,intervention,Allopregnanolone,allopregnanolone,False,False
 NCT05804383,433331238,DRUG,intervention,BMS-984923,bms-984923,False,False
-NCT07544953,433858615,DRUG,intervention,Lecanemab,lecanemab,False,False
 NCT01504854,433246367,DRUG,intervention,Resveratrol,resveratrol,False,False
 NCT00692510,433246385,DRUG,intervention,AZD3480,azd3480,False,False
 NCT00692510,433246387,DRUG,intervention,"Cocktail mix (Caffeine, Bupropion, Rosiglitazone, Omeprazole, Midazolam, Bilirubin)",cocktail mix,False,False
@@ -1210,10 +1093,6 @@ NCT02782975,433861627,DRUG,intervention,aducanumab,aducanumab,False,False
 NCT00752232,433861647,BIOLOGICAL,intervention,ACC-001,acc-001,False,False
 NCT00752232,433861649,BIOLOGICAL,intervention,ACC-001,acc-001,False,False
 NCT00432081,433966325,DRUG,intervention,indomethacin,indomethacin,False,False
-NCT04840992,433250668,BIOLOGICAL,intervention,Recombinant Novel Coronavirus Vaccine (Adenovirus Type 5 Vector) for Inhalation,recombinant novel coronavirus vaccine for inhalation,False,False
-NCT04840992,433250668,BIOLOGICAL,intervention,Recombinant Novel Coronavirus Vaccine (Adenovirus Type 5 Vector) for Inhalation,adenovirus type 5 vector,False,False
-NCT04840992,433250669,BIOLOGICAL,intervention,Recombinant Novel Coronavirus Vaccine (Adenovirus Type 5 Vector),recombinant novel coronavirus vaccine,False,False
-NCT04840992,433250669,BIOLOGICAL,intervention,Recombinant Novel Coronavirus Vaccine (Adenovirus Type 5 Vector),adenovirus type 5 vector,False,False
 NCT01255046,433250718,DRUG,intervention,"Donepezil,",donepezil,False,False
 NCT01255046,433250719,DRUG,intervention,STA-1,sta-1,False,False
 NCT00301574,433862384,DRUG,intervention,galantamine,galantamine,False,False
@@ -1234,8 +1113,6 @@ NCT01482845,433863589,DRUG,intervention,ABT-126,abt-126,False,False
 NCT06185543,433863859,DRUG,intervention,PrimeC,primec,False,False
 NCT01503944,433864368,DRUG,intervention,18F-AV-133,av-133,False,True
 NCT01503944,433864369,DRUG,intervention,18F-AV-45,av-45,False,True
-NCT02844699,433966965,DRUG,intervention,Mobilan (M-VM3),mobilan,False,False
-NCT02844699,433966965,DRUG,intervention,Mobilan (M-VM3),m-vm3,False,False
 NCT04451408,433967142,DRUG,intervention,LY3372993,ly3372993,False,False
 NCT02353598,433865200,DRUG,intervention,Crenezumab dose level 1,crenezumab level 1,False,False
 NCT02353598,433865201,DRUG,intervention,Crenezumab dose level 2,crenezumab level 2,False,False
@@ -1254,11 +1131,9 @@ NCT00916617,433333474,DRUG,intervention,bapineuzumab,bapineuzumab,False,False
 NCT01624389,433868253,DRUG,intervention,F18-AV45,av45,False,True
 NCT00965588,433869068,BIOLOGICAL,intervention,UB 311,ub 311,False,False
 NCT01072812,433869102,DRUG,intervention,Posiphen® tartrate capsules,posiphen tartrate,False,False
-NCT02632786,433969018,DRUG,intervention,NEOD001,neod001,False,False
 NCT03765762,433969071,DRUG,intervention,GRF6019,grf6019,False,False
 NCT02707458,433969185,DRUG,intervention,Probucol,probucol,False,False
 NCT03234686,433870172,DRUG,intervention,Deferiprone 600mg delayed release tablets,deferiprone delayed release,False,False
-NCT01871610,433870717,DRUG,intervention,[18F]AV-45 PET amyloid binding imaging,av-45 pet amyloid binding imaging,False,True
 NCT03518073,433870779,DRUG,intervention,Zagotenemab,zagotenemab,False,False
 NCT04575727,433969572,DRUG,intervention,[11C]MPC6827,mpc6827,False,True
 NCT02586909,433334455,DRUG,intervention,RVT-101 35 mg tablets,rvt-101,False,False
@@ -1329,12 +1204,6 @@ NCT01253122,433975944,DRUG,intervention,TRx0037,trx0037,False,False
 NCT02120664,433976070,DRUG,intervention,Florbetapir (18F),florbetapir,False,True
 NCT02120664,433976071,DRUG,intervention,11C-PiB,pib,False,True
 NCT05233774,433340055,DRUG,intervention,Allogeneic MSC,allogeneic msc,False,False
-NCT02260700,433882125,DRUG,intervention,JNJ-54861911 (Treatment A),jnj-54861911,False,False
-NCT02260700,433882125,DRUG,intervention,JNJ-54861911 (Treatment A),treatment a,False,False
-NCT02260700,433882126,DRUG,intervention,JNJ-54861911 (Treatment B),jnj-54861911,False,False
-NCT02260700,433882126,DRUG,intervention,JNJ-54861911 (Treatment B),treatment b,False,False
-NCT02260700,433882127,DRUG,intervention,JNJ-54861911 (Treatment C),jnj-54861911,False,False
-NCT02260700,433882127,DRUG,intervention,JNJ-54861911 (Treatment C),treatment c,False,False
 NCT00000174,433976554,DRUG,intervention,Rivastigmine,rivastigmine,False,False
 NCT02754830,433256462,DRUG,intervention,LY3303560 - IV,ly3303560,False,False
 NCT02754830,433256463,DRUG,intervention,Saline Solution - IV,saline,False,False
@@ -1365,9 +1234,6 @@ NCT00479557,433259266,BIOLOGICAL,intervention,ACC-001,acc-001,False,False
 NCT00479557,433259267,BIOLOGICAL,intervention,QS-21,qs-21,False,False
 NCT00996918,433345406,DRUG,intervention,Bapineuzumab 0.5 mg/kg,bapineuzumab,True,False
 NCT00996918,433345407,DRUG,intervention,Bapineuzumab 1.0 m/kg,bapineuzumab 1 0 m,True,False
-NCT03325556,433259722,DRUG,intervention,Pimavanserin 34 mg,pimavanserin,False,False
-NCT03325556,433259723,DRUG,intervention,Pimavanserin 20 mg,pimavanserin,False,False
-NCT01165554,433884873,DRUG,intervention,[18F] Flutemetamol,flutemetamol,False,True
 NCT02221622,433345815,DRUG,intervention,Allopregnanolone injection (intravenous solution),allopregnanolone,False,False
 NCT01202994,433346035,DRUG,intervention,18F-Flutemetamol,flutemetamol,False,True
 NCT04023994,433346664,DRUG,intervention,RO7126209,ro7126209,False,False
@@ -1397,8 +1263,6 @@ NCT00818662,433885874,BIOLOGICAL,intervention,"Immune Globulin Intravenous (Huma
 NCT04678453,433351017,BIOLOGICAL,intervention,SNK01,snk01,False,False
 NCT02795780,433351306,DRUG,intervention,Flortaucipir F18,flortaucipir,False,True
 NCT00550420,433351467,DRUG,intervention,Rosiglitazone XR,rosiglitazone,False,False
-NCT02267057,433352358,DRUG,intervention,Paracetamol,paracetamol,False,False
-NCT02267057,433352359,DRUG,intervention,Buprenorphine,buprenorphine,False,False
 NCT00948259,433978412,DRUG,intervention,NP031112,np031112,False,False
 NCT00505167,433978425,DRUG,intervention,Memantine,memantine,False,False
 NCT00505167,433978426,DRUG,intervention,Donepezil,donepezil,False,False
@@ -1409,14 +1273,8 @@ NCT02337907,433886467,DRUG,intervention,BI 409306,bi 409306,False,False
 NCT02337907,433886468,DRUG,intervention,Donepezil,donepezil,False,False
 NCT03467477,433354190,DRUG,intervention,Flortaucipir F18,flortaucipir,False,True
 NCT00906191,433886541,DRUG,intervention,SAM-531,sam-531,False,False
-NCT04916886,433355065,BIOLOGICAL,intervention,Recombinant Novel Coronavirus Vaccine (Adenovirus Type 5 Vector) 0.5ml,recombinant novel coronavirus vaccine,False,False
-NCT04916886,433355065,BIOLOGICAL,intervention,Recombinant Novel Coronavirus Vaccine (Adenovirus Type 5 Vector) 0.5ml,adenovirus type 5 vector,False,False
-NCT04916886,433355066,BIOLOGICAL,intervention,Recombinant Novel Coronavirus Vaccine (Adenovirus Type 5 Vector) 0.3ml,recombinant novel coronavirus vaccine,False,False
-NCT04916886,433355066,BIOLOGICAL,intervention,Recombinant Novel Coronavirus Vaccine (Adenovirus Type 5 Vector) 0.3ml,adenovirus type 5 vector,False,False
 NCT00377715,433355306,DRUG,intervention,Dimebon,dimebon,False,False
 NCT02500784,433886718,DRUG,intervention,Formoterol A,formoterol a,False,False
-NCT00257712,433356694,DRUG,intervention,TH9507 human growth hormone releasing hormone (GHRH),th9507 human growth hormone releasing hormone,False,False
-NCT00257712,433356694,DRUG,intervention,TH9507 human growth hormone releasing hormone (GHRH),ghrh,False,False
 NCT04251182,433357534,DRUG,intervention,15mg T3D-959,t3d-959,False,False
 NCT04251182,433357535,DRUG,intervention,30 mg T3D-959,t3d-959,False,False
 NCT04251182,433357536,DRUG,intervention,45 mg T3D-959,t3d-959,False,False
@@ -1477,12 +1335,7 @@ NCT01193608,433365036,DRUG,intervention,AAB-003 (PF-05236812),aab-003,False,Fals
 NCT01193608,433365036,DRUG,intervention,AAB-003 (PF-05236812),pf-05236812,False,False
 NCT01193608,433365037,DRUG,intervention,AAB-003 (PF-05236812),aab-003,False,False
 NCT01193608,433365037,DRUG,intervention,AAB-003 (PF-05236812),pf-05236812,False,False
-NCT02319005,433891585,DRUG,intervention,Revusiran (ALN-TTRSC),revusiran,False,False
-NCT02319005,433891585,DRUG,intervention,Revusiran (ALN-TTRSC),aln-ttrsc,False,False
-NCT02319005,433891586,DRUG,intervention,Sterile Normal Saline (0.9% NaCl),sterile normal saline,False,False
-NCT02319005,433891586,DRUG,intervention,Sterile Normal Saline (0.9% NaCl),0 9 nacl,False,False
 NCT04797715,433366210,DRUG,intervention,AXS-05,axs-05,False,False
-NCT05551689,433516289,DRUG,intervention,Psychostimulant,psychostimulant,False,False
 NCT05068830,433892274,DRUG,intervention,ExPlas,explas,False,False
 NCT05068830,433892275,DRUG,intervention,Octaplasma,octaplasma,False,False
 NCT05068830,433892276,DRUG,intervention,Saline,saline,False,False
@@ -1516,11 +1369,7 @@ NCT00990613,433368908,DRUG,intervention,Dimebon IR,dimebon ir,False,False
 NCT00990613,433368909,DRUG,intervention,Dimebon Transdermal,dimebon,False,False
 NCT03283449,433894381,DRUG,intervention,18F-AV-1451,av-1451,False,True
 NCT02707978,433369878,DRUG,intervention,F 18 T807,f 18 t807,False,True
-NCT03958630,433983957,DRUG,intervention,11C-ER176,er176,False,True
-NCT03958630,433983958,DRUG,intervention,11C-PIB,pib,False,True
 NCT02624778,433984026,BIOLOGICAL,intervention,LY3002813,ly3002813,False,False
-NCT01845636,433984337,DRUG,intervention,Donepezil,donepezil,False,False
-NCT01845636,433984338,DRUG,intervention,Atropine,atropine,False,False
 NCT01832350,433371092,DRUG,intervention,Nuedexta (20/10),nuedexta,False,False
 NCT01513967,433984558,DRUG,intervention,"RPh201, botanical drug product",rph201 botanical drug product,False,False
 NCT01385033,433371288,DRUG,intervention,[18F]MK-3328,mk-3328,False,True
@@ -1584,7 +1433,6 @@ NCT06511570,433518563,DRUG,intervention,sabirnetug (ACU193),acu193,False,False
 NCT01163825,433381862,DRUG,intervention,Nerve Growth Factor,nerve growth factor,False,False
 NCT00706186,433381976,DRUG,intervention,Sodium Oxybate,sodium oxybate,False,False
 NCT02031198,433262891,DRUG,intervention,AADvac1,aadvac1,False,False
-NCT03031184,433383435,DRUG,intervention,Mirtazapine,mirtazapine,False,False
 NCT05164536,433990872,DRUG,intervention,Amyvid,amyvid,False,False
 NCT00481520,433384707,DRUG,intervention,SAM-531,sam-531,False,False
 NCT00000171,433384843,DRUG,intervention,Melatonin,melatonin,False,False
@@ -1598,10 +1446,6 @@ NCT00208819,433385394,DRUG,intervention,quetiapine,quetiapine,False,False
 NCT00208819,433385395,DRUG,intervention,olanzapine,olanzapine,False,False
 NCT00208819,433385396,DRUG,intervention,divalproex,divalproex,False,False
 NCT03587649,433385566,DRUG,intervention,[18F]MNI-1126,mni-1126,False,True
-NCT00959803,433991459,DRUG,intervention,PF-04447943,pf-04447943,False,False
-NCT00959803,433991460,DRUG,intervention,PF-04447943,pf-04447943,False,False
-NCT00959803,433991461,DRUG,intervention,PF-04447943,pf-04447943,False,False
-NCT00959803,433991463,DRUG,intervention,PF-04447943,pf-04447943,False,False
 NCT03393520,433992010,DRUG,intervention,AVP-786,avp-786,False,False
 NCT00800709,433386798,DRUG,intervention,Memantine,memantine,False,False
 NCT05231798,433389379,DRUG,intervention,[18F]-FEOBV Radiotracer,feobv radiotracer,False,True
@@ -1632,8 +1476,6 @@ NCT06976216,433264844,DRUG,intervention,KarXT,karxt,False,False
 NCT06976216,433264845,DRUG,intervention,KarX-EC,karx-ec,False,False
 NCT05578443,433396931,DRUG,intervention,10g Astragalus,astragalus,False,False
 NCT05578443,433396933,DRUG,intervention,20g Astragalus,astragalus,False,False
-NCT04398147,433397778,BIOLOGICAL,intervention,Recombinant Novel Coronavirus Vaccine (Adenovirus Type 5 Vector),recombinant novel coronavirus vaccine,False,False
-NCT04398147,433397778,BIOLOGICAL,intervention,Recombinant Novel Coronavirus Vaccine (Adenovirus Type 5 Vector),adenovirus type 5 vector,False,False
 NCT03902548,433398217,DRUG,intervention,[18F]P16-129,p16-129,False,True
 NCT00954590,433398419,DRUG,intervention,Dimebon (latrepirdine),dimebon,False,False
 NCT00954590,433398419,DRUG,intervention,Dimebon (latrepirdine),latrepirdine,False,False
@@ -1689,7 +1531,6 @@ NCT05016427,433406097,BIOLOGICAL,intervention,VT301,vt301,False,False
 NCT00842816,433406216,DRUG,intervention,ST101,st101,False,False
 NCT00842816,433406217,DRUG,intervention,ST101,st101,False,False
 NCT00842816,433406218,DRUG,intervention,ST101,st101,False,False
-NCT00966966,434005238,DRUG,intervention,SAM-531 and gemfibrozil,sam-531 and gemfibrozil,False,False
 NCT03486938,433407147,DRUG,intervention,AGB101 220 mg tablet,agb101,False,False
 NCT01152216,433524041,DRUG,intervention,Dimebon,dimebon,False,False
 NCT01565369,433524282,DRUG,intervention,florbetapir F 18,florbetapir f 18,False,True
@@ -1707,7 +1548,6 @@ NCT04570644,434005968,DRUG,intervention,ALZT-OP1 (cromolyn and ibuprofen) ALZT-O
 NCT04570644,434005968,DRUG,intervention,ALZT-OP1 (cromolyn and ibuprofen) ALZT-OP1a (cromolyn) and ALZT-OP1b (ibuprofen),cromolyn,False,False
 NCT04570644,434005968,DRUG,intervention,ALZT-OP1 (cromolyn and ibuprofen) ALZT-OP1a (cromolyn) and ALZT-OP1b (ibuprofen),ibuprofen,False,False
 NCT05077501,433410881,DRUG,intervention,ACD856,acd856,False,False
-NCT00937846,434006084,DRUG,intervention,GSK1034702,gsk1034702,False,False
 NCT07212062,433444720,DRUG,intervention,X/T + X-EC,x-ec,True,False
 NCT07212062,433444722,DRUG,intervention,Lecanemab 10 mg/kg,lecanemab,True,False
 NCT02788513,433411664,DRUG,intervention,BI 425809 dose 1,bi 425809 1,False,False
@@ -1731,7 +1571,6 @@ NCT07284472,433526518,DRUG,intervention,EXV-802,exv-802,False,False
 NCT07284472,433526520,DRUG,intervention,EXV-801,exv-801,False,False
 NCT07688213,433526574,DRUG,intervention,SAR448851,sar448851,False,False
 NCT07717411,433526609,DRUG,intervention,Trontinemab,trontinemab,False,False
-NCT05644262,433415367,DRUG,intervention,T2:C100,t2 c100,False,False
 NCT02336360,433526675,DRUG,intervention,Flortaucipir F18,flortaucipir,False,True
 NCT06996730,433416357,DRUG,intervention,Donanemab,donanemab,False,False
 NCT06996730,433416358,DRUG,intervention,RG6289,rg6289,False,False
@@ -1759,7 +1598,6 @@ NCT00090116,433424342,DRUG,intervention,Neramexane,neramexane,False,False
 NCT01253499,434011030,DRUG,intervention,TRx0037,trx0037,False,False
 NCT01837641,434011313,BIOLOGICAL,intervention,LY3002813-IV,ly3002813,False,False
 NCT01837641,434011314,BIOLOGICAL,intervention,LY3002813-SC,ly3002813,False,False
-NCT00267163,433425070,DRUG,intervention,donepezil,donepezil,False,False
 NCT02968719,433425079,DRUG,intervention,Donepezil TDS Version A,donepezil tds version a,False,False
 NCT02968719,433425080,DRUG,intervention,Donepezil TDS Version B,donepezil tds version b,False,False
 NCT02968719,433425081,DRUG,intervention,Aricept,aricept,False,False
@@ -1778,7 +1616,6 @@ NCT04123314,433426202,DRUG,intervention,Psilocybin,psilocybin,False,False
 NCT00009217,434013154,DRUG,intervention,Haloperidol-Haloperidol,haloperidol-haloperidol,False,False
 NCT00391833,434013265,DRUG,intervention,Panax Ginseng,panax ginseng,False,False
 NCT01482013,434013313,DRUG,intervention,HPP854,hpp854,False,False
-NCT06932809,434013753,DRUG,intervention,18F-JSS20-183A PET,jss20-183a pet,False,True
 NCT00065767,433529222,DRUG,intervention,Raloxifene,raloxifene,False,False
 NCT03058965,434014019,DRUG,intervention,[18F]MNI-958,mni-958,False,True
 NCT03058965,434014020,DRUG,intervention,[18F]Florbetapir,florbetapir,False,True
@@ -1829,7 +1666,6 @@ NCT03817684,434022232,DRUG,intervention,BPN14770,bpn14770,False,False
 NCT00006399,433431266,DRUG,intervention,Donepezil,donepezil,False,False
 NCT00006399,433431267,DRUG,intervention,Estrogen,estrogen,False,False
 NCT00006399,433431268,DRUG,intervention,Progesterone,progesterone,False,False
-NCT02791230,434023070,DRUG,intervention,Tafamidis,tafamidis,False,False
 NCT07758660,434023845,DRUG,intervention,18F-MK6240,mk6240,False,True
 NCT07758660,434023846,DRUG,intervention,18F-Florbetaben (FBB),florbetaben,False,True
 NCT07758660,434023846,DRUG,intervention,18F-Florbetaben (FBB),fbb,False,True
@@ -1844,8 +1680,6 @@ NCT03055741,433432236,DRUG,intervention,Donepezil,donepezil,False,False
 NCT03055741,433432237,DRUG,intervention,DHP1401,dhp1401,False,False
 NCT06808984,434025423,DRUG,intervention,BMS-986368,bms-986368,False,False
 NCT07741526,434026143,DRUG,intervention,NPI-001,npi-001,False,False
-NCT07116473,434026414,DRUG,intervention,Acoramidis (AG10),acoramidis,False,False
-NCT07116473,434026414,DRUG,intervention,Acoramidis (AG10),ag10,False,False
 NCT01009255,433530195,DRUG,intervention,GSK239512,gsk239512,False,False
 NCT00689559,433530296,DRUG,intervention,AZD3480,azd3480,False,False
 NCT00689559,433530298,DRUG,intervention,Aripiprazole,aripiprazole,False,False
@@ -1859,13 +1693,7 @@ NCT00710684,433531236,DRUG,intervention,donepezil 5-10mg,donepezil 5,False,False
 NCT01028911,433433280,DRUG,intervention,PF-03654746,pf-03654746,False,False
 NCT03197740,433531568,DRUG,intervention,Donepezil patch,donepezil,False,False
 NCT03197740,433531569,DRUG,intervention,aricept Tab,aricept tab,False,False
-NCT01044758,433531570,DRUG,intervention,Levetiracetam 62.5mg,levetiracetam,False,False
-NCT01044758,433531571,DRUG,intervention,Levetiracetam 125mg,levetiracetam,False,False
-NCT01044758,433531572,DRUG,intervention,Levetiracetam 250mg,levetiracetam,False,False
-NCT00791492,433531633,DRUG,intervention,Fx-1006A,fx-1006a,False,False
 NCT03860857,433532428,DRUG,intervention,Tau PET scan using MK-6240,tau pet scan using mk-6240,False,True
-NCT04507126,433434063,BIOLOGICAL,intervention,Bacillus Calmette-Guerin (BCG),bacillus calmette-guerin,False,False
-NCT04507126,433434063,BIOLOGICAL,intervention,Bacillus Calmette-Guerin (BCG),bcg,False,False
 NCT00479700,434028593,DRUG,intervention,SAM-531,sam-531,False,False
 NCT00018291,433533095,DRUG,intervention,Risperidone,risperidone,False,False
 NCT00018291,433533096,DRUG,intervention,Gabapentin,gabapentin,False,False
@@ -1888,9 +1716,6 @@ NCT01550549,434031469,DRUG,intervention,florbetapir F 18,florbetapir f 18,False,
 NCT03114657,433534948,DRUG,intervention,Crenezumab,crenezumab,False,False
 NCT07943741,433266554,DRUG,intervention,Ketamine and saline,ketamine and saline,False,False
 NCT06406348,434032050,DRUG,intervention,ALIA-1758,alia-1758,False,False
-NCT01083316,434032182,DRUG,intervention,Bortezomib,bortezomib,False,False
-NCT01083316,434032183,DRUG,intervention,Dexamethasone,dexamethasone,False,False
-NCT01083316,434032184,DRUG,intervention,Melphalan,melphalan,False,False
 NCT00153010,433535045,DRUG,intervention,NS 2330 (Tesofensine),ns 2330,False,False
 NCT00153010,433535045,DRUG,intervention,NS 2330 (Tesofensine),tesofensine,False,False
 NCT03744312,434032500,DRUG,intervention,11C-ER176,er176,False,True
@@ -1898,7 +1723,6 @@ NCT03744312,434032501,DRUG,intervention,Florbetaben,florbetaben,False,True
 NCT00866060,433266670,DRUG,intervention,Memantine,memantine,False,False
 NCT00866060,433266671,DRUG,intervention,Donepezil,donepezil,False,False
 NCT02249351,433266689,DRUG,intervention,Talsaclidine,talsaclidine,False,False
-NCT00488670,433438632,DRUG,intervention,Escitalopram,escitalopram,False,False
 NCT03810794,434033658,DRUG,intervention,Donepezil,donepezil,False,False
 NCT03809351,433535569,DRUG,intervention,[F-18]AV-1451-PET,av-1451-pet,False,True
 NCT01343966,433535604,DRUG,intervention,MABT5102A,mabt5102a,False,False
@@ -1909,7 +1733,6 @@ NCT05397639,434034391,DRUG,intervention,Masupirdine 50 mg,masupirdine,False,Fals
 NCT05397639,434034392,DRUG,intervention,Masupirdine 100 mg,masupirdine,False,False
 NCT06850597,434034490,DRUG,intervention,dimethyl fumarate,dimethyl fumarate,False,False
 NCT01093664,433439983,BIOLOGICAL,intervention,AFFITOPE AD02,affitope ad02,False,False
-NCT02720445,434035206,DRUG,intervention,Nicotine Transdermal Patch,nicotine,False,False
 NCT00164749,433440904,DRUG,intervention,Curcumin and ginkgo extract,curcumin and ginkgo extract,False,False
 NCT00164749,433440905,DRUG,intervention,Curcumin and ginkgo extract,curcumin and ginkgo extract,False,False
 NCT05161715,434035278,DRUG,intervention,Obicetrapib,obicetrapib,False,False
@@ -1922,9 +1745,6 @@ NCT00117403,433441089,DRUG,intervention,Coenzyme Q,coenzyme q,False,False
 NCT03752294,434035450,DRUG,intervention,Dabigatran,dabigatran,False,False
 NCT03919162,433441234,DRUG,intervention,PQ912,pq912,False,False
 NCT01764243,433441243,DRUG,intervention,MT-4666,mt-4666,False,False
-NCT05124561,433441385,BIOLOGICAL,intervention,Recombinant COVID-19 vaccine (adenovirus type 5 vector) for Inhalation (Ad5-nCoV-IH),recombinant covid-19 vaccine for inhalation,False,False
-NCT05124561,433441385,BIOLOGICAL,intervention,Recombinant COVID-19 vaccine (adenovirus type 5 vector) for Inhalation (Ad5-nCoV-IH),adenovirus type 5 vector,False,False
-NCT05124561,433441385,BIOLOGICAL,intervention,Recombinant COVID-19 vaccine (adenovirus type 5 vector) for Inhalation (Ad5-nCoV-IH),ad5-ncov-ih,False,False
 NCT02263235,433441723,BIOLOGICAL,intervention,administration of stable isotope-labelled leucine-,administration of stable isotope-labelled leucine,False,False
 NCT05986721,433441757,DRUG,intervention,AGB101,agb101,False,False
 NCT04663854,433536264,DRUG,intervention,Trehalose,trehalose,False,False
@@ -1939,8 +1759,6 @@ NCT01739348,433442511,DRUG,intervention,Verubecestat (Part I and Part II),verube
 NCT01739348,433442511,DRUG,intervention,Verubecestat (Part I and Part II),part i and part ii,False,False
 NCT01739348,433442513,DRUG,intervention,Verubecestat (Part II),verubecestat,False,False
 NCT01739348,433442513,DRUG,intervention,Verubecestat (Part II),part ii,False,False
-NCT03319810,433536483,BIOLOGICAL,intervention,Octagam 10%,octagam 10,False,False
-NCT06630390,434036554,DRUG,intervention,Daridorexant 50 mg,daridorexant,False,False
 NCT05783830,433443091,DRUG,intervention,ACD856,acd856,False,False
 NCT02860065,433443222,DRUG,intervention,CPC-201,cpc-201,False,False
 NCT00968097,433536763,DRUG,intervention,123-I MNI-340,123-i mni-340,False,False
@@ -1959,12 +1777,9 @@ NCT07066826,434039200,DRUG,intervention,Donepezil hydrochloride tablets,donepezi
 NCT04994483,433448369,DRUG,intervention,Simufilam,simufilam,False,False
 NCT05531656,433449595,DRUG,intervention,CT1812,ct1812,False,False
 NCT00093951,433449863,DRUG,intervention,SGS742,sgs742,False,False
-NCT02292186,433538334,DRUG,intervention,Revusiran (ALN-TTRSC),revusiran,False,False
-NCT02292186,433538334,DRUG,intervention,Revusiran (ALN-TTRSC),aln-ttrsc,False,False
 NCT02727699,434040531,DRUG,intervention,Xanamem™,xanamem,False,False
 NCT04249869,433450227,DRUG,intervention,VGH-AD1,vgh-ad1,False,False
 NCT06079190,434041029,DRUG,intervention,GSK4527226,gsk4527226,False,False
-NCT03108846,434041266,DRUG,intervention,Escitalopram,escitalopram,False,False
 NCT00911807,433450730,DRUG,intervention,Cerebrolysin + donepezil,cerebrolysin,True,False
 NCT00911807,433450730,DRUG,intervention,Cerebrolysin + donepezil,donepezil,True,False
 NCT05575076,434041732,DRUG,intervention,Simufilam,simufilam,False,False
@@ -2018,16 +1833,10 @@ NCT07351773,433463048,DRUG,intervention,Donepezil hydrochloride,donepezil hydroc
 NCT04619420,434051363,DRUG,intervention,JNJ-63733657,jnj-63733657,False,False
 NCT07787169,434051591,DRUG,intervention,LY4405094,ly4405094,False,False
 NCT07787169,434051592,DRUG,intervention,LY4405094,ly4405094,False,False
-NCT05741060,434052240,DRUG,intervention,S-equol,s-equol,False,False
 NCT06159673,434052448,DRUG,intervention,ACP-204,acp-204,False,False
 NCT07094516,434053014,BIOLOGICAL,intervention,VHB937,vhb937,False,False
 NCT07094516,434053015,BIOLOGICAL,intervention,VHB937,vhb937,False,False
-NCT07873463,434053345,DRUG,intervention,GE-287,ge-287,False,False
-NCT07873463,434053346,DRUG,intervention,Vizamyl,vizamyl,False,False
-NCT07873463,434053347,DRUG,intervention,Vizamyl,vizamyl,False,False
-NCT07873463,434053348,DRUG,intervention,GE-287,ge-287,False,False
 NCT06189963,434053828,BIOLOGICAL,intervention,SNK01,snk01,False,False
-NCT06563895,433464274,DRUG,intervention,Acoramidis,acoramidis,False,False
 NCT05374278,434055902,DRUG,intervention,[18F]RP-115 PET/MRI or PET/CT and MRI,rp-115 pet,True,True
 NCT05374278,434055902,DRUG,intervention,[18F]RP-115 PET/MRI or PET/CT and MRI,mri or pet,True,True
 NCT05374278,434055902,DRUG,intervention,[18F]RP-115 PET/MRI or PET/CT and MRI,ct and mri,True,True
@@ -2052,13 +1861,11 @@ NCT01485302,433546790,DRUG,intervention,SAR228810,sar228810,False,False
 NCT01409915,433546966,DRUG,intervention,Sagramostim,sagramostim,False,False
 NCT01005862,433547122,BIOLOGICAL,intervention,PF-04360365,pf-04360365,False,False
 NCT05423522,434058529,DRUG,intervention,NanoLithium® NP03,nanolithium np03,False,False
-NCT00441987,433547526,DRUG,intervention,GSI-953,gsi-953,False,False
 NCT01689233,433548403,DRUG,intervention,TRx0237 200 mg/day,trx0237,True,False
 NCT00455000,433548948,BIOLOGICAL,intervention,PF-04360365,pf-04360365,False,False
 NCT02080364,433549164,DRUG,intervention,Azeliragon,azeliragon,False,False
 NCT03151382,433549707,DRUG,intervention,Tandospirone Citrate,tandospirone citrate,False,False
 NCT03151382,433549708,DRUG,intervention,Donepezil Hydrochloride,donepezil hydrochloride,False,False
-NCT06682767,433550792,DRUG,intervention,Rapamycin,rapamycin,False,False
 NCT04187547,433466479,DRUG,intervention,Tricaprilin,tricaprilin,False,False
 NCT07602582,433466689,DRUG,intervention,Donanemab,donanemab,False,False
 NCT05525780,433552653,DRUG,intervention,GB-5001,gb-5001,False,False
@@ -2071,8 +1878,6 @@ NCT02361242,433468065,DRUG,intervention,PXT00864,pxt00864,False,False
 NCT01126099,433554751,DRUG,intervention,Prazosin,prazosin,False,False
 NCT00000173,433554923,DRUG,intervention,Donepezil,donepezil,False,False
 NCT00000173,433554924,DRUG,intervention,Vitamin E,vitamin e,False,False
-NCT01265394,433554976,DRUG,intervention,[18F] Flutemetamol,flutemetamol,False,True
-NCT02126514,433469196,DRUG,intervention,AZD3293,azd3293,False,False
 NCT03259958,433556324,DRUG,intervention,Donepezil TDS,donepezil tds,False,False
 NCT03259958,433556325,DRUG,intervention,Aricept,aricept,False,False
 NCT03801642,433556686,DRUG,intervention,Dapagliflozin,dapagliflozin,False,False
@@ -2083,8 +1888,6 @@ NCT02989402,433557557,DRUG,intervention,Rivastigmine,rivastigmine,False,False
 NCT05395624,433557629,DRUG,intervention,18F-OP-801,op-801,False,True
 NCT06530732,434060566,DRUG,intervention,Lecanemab,lecanemab,False,False
 NCT01447719,434060990,DRUG,intervention,florbetapir F 18,florbetapir f 18,False,True
-NCT05422885,434061000,DRUG,intervention,Dasatinib,dasatinib,False,False
-NCT05422885,434061001,DRUG,intervention,Quercetin,quercetin,False,False
 NCT05225389,433558453,DRUG,intervention,300 mg [C14] CT1812,c14 ct1812,False,False
 NCT04117178,434061656,DRUG,intervention,Donepezil,donepezil,False,False
 NCT04117178,434061657,DRUG,intervention,Memantine,memantine,False,False
@@ -2095,8 +1898,6 @@ NCT04661280,434062052,DRUG,intervention,Donepezil,donepezil,False,False
 NCT05965414,434062157,DRUG,intervention,CS6253 Solution for Injection,cs6253 for,False,False
 NCT04200911,434062211,DRUG,intervention,Rapamune,rapamune,False,False
 NCT04408755,434062478,DRUG,intervention,AVP-786,avp-786,False,False
-NCT01606488,434062950,DRUG,intervention,Florbetapir F 18 (18F-AV-45),florbetapir f 18,False,True
-NCT01606488,434062950,DRUG,intervention,Florbetapir F 18 (18F-AV-45),av-45,False,True
 NCT02051790,433561271,DRUG,intervention,florbetapir F 18,florbetapir f 18,False,True
 NCT05345509,434063313,DRUG,intervention,Aricept Tablet,aricept,False,False
 NCT05345509,434063314,DRUG,intervention,IVL3003,ivl3003,False,False
@@ -2104,12 +1905,10 @@ NCT05345509,434063315,DRUG,intervention,IVL3003,ivl3003,False,False
 NCT05058040,434063414,DRUG,intervention,Sodium Oligomannate Capsules,sodium oligomannate,False,False
 NCT01565356,433470285,DRUG,intervention,florbetapir F 18,florbetapir f 18,False,True
 NCT00857506,433562150,DRUG,intervention,florbetapir F 18,florbetapir f 18,False,True
-NCT01145482,433562241,DRUG,intervention,Insulin,insulin,False,False
 NCT02565511,433470455,BIOLOGICAL,intervention,CAD106 Immunotherapy,cad106 immunotherapy,False,False
 NCT02565511,433470457,DRUG,intervention,CNP520,cnp520,False,False
 NCT05728736,433562639,DRUG,intervention,Lemborexant 25 mg,lemborexant,False,False
 NCT02185053,433470559,DRUG,intervention,CPC-201,cpc-201,False,False
-NCT06825663,434065630,BIOLOGICAL,intervention,Blood punction,blood punction,False,False
 NCT05686044,433269411,DRUG,intervention,Buntanetap/Posiphen,buntanetap,True,False
 NCT05686044,433269411,DRUG,intervention,Buntanetap/Posiphen,posiphen,True,False
 NCT03533257,434066776,DRUG,intervention,AMX0035,amx0035,False,False
@@ -2140,11 +1939,7 @@ NCT06840054,434073178,DRUG,intervention,Sodium Pentaborate Pentahydrate,sodium p
 NCT06957418,434073836,DRUG,intervention,AADvac1,aadvac1,False,False
 NCT06957418,434073837,DRUG,intervention,Tau2,tau2,False,False
 NCT02063269,434074362,DRUG,intervention,Rivastigmine,rivastigmine,False,False
-NCT01153607,433568605,DRUG,intervention,BAY1006578,bay1006578,False,False
-NCT01153607,433568606,DRUG,intervention,BAY1006578,bay1006578,False,False
-NCT01153607,433568607,DRUG,intervention,BAY1006578,bay1006578,False,False
 NCT05511363,434074781,DRUG,intervention,KarXT,karxt,False,False
-NCT03185208,433568977,DRUG,intervention,Lithium Carbonate,lithium carbonate,False,False
 NCT01922258,433569100,DRUG,intervention,"Brexpiprazole, OPC-34712",brexpiprazole opc-34712,False,False
 NCT03022968,434075334,DRUG,intervention,[18F]T807 PET,t807 pet,False,True
 NCT01255163,433570059,DRUG,intervention,Exendin-4 SC,exendin-4,False,False
@@ -2158,14 +1953,12 @@ NCT05352763,433571277,DRUG,intervention,simufilam,simufilam,False,False
 NCT00486044,433571440,DRUG,intervention,Simvastatin,simvastatin,False,False
 NCT06976203,434079051,DRUG,intervention,KarXT,karxt,False,False
 NCT06976203,434079052,DRUG,intervention,KarX-EC,karx-ec,False,False
-NCT03536767,434079212,DRUG,intervention,Acoramidis,acoramidis,False,False
 NCT06653153,434079714,DRUG,intervention,Remternetug,remternetug,False,False
 NCT07571161,433572170,DRUG,intervention,Donanemab,donanemab,False,False
 NCT00702780,433572275,DRUG,intervention,escitalopram,escitalopram,False,False
 NCT02035553,433573138,DRUG,intervention,Pimavanserin tartrate,pimavanserin tartrate,False,False
 NCT00009204,433474124,DRUG,intervention,Citalopram [Celexa],citalopram celexa,False,False
 NCT00009204,433474125,DRUG,intervention,Perphenazine [Trilafon],perphenazine trilafon,False,False
-NCT04208152,433474305,DRUG,intervention,anle138b,anle138b,False,False
 NCT07011745,434080896,DRUG,intervention,Xanomeline/Trospium Chloride Capsule,xanomeline,True,False
 NCT07011745,434080896,DRUG,intervention,Xanomeline/Trospium Chloride Capsule,trospium chloride,True,False
 NCT07011745,434080897,DRUG,intervention,Xanomeline Enteric Capsule,xanomeline enteric,False,False
@@ -2184,8 +1977,6 @@ NCT06756828,434082812,DRUG,intervention,Melatonin,melatonin,False,False
 NCT07062198,434083084,DRUG,intervention,Combined metabolic activators,combined metabolic activators,False,False
 NCT07413744,434083319,DRUG,intervention,Probiotic,probiotic,False,False
 NCT06585787,434083713,DRUG,intervention,KarXT,karxt,False,False
-NCT06775964,434083719,BIOLOGICAL,intervention,adMSC,admsc,False,False
-NCT01747213,434083772,DRUG,intervention,BNC,bnc,False,False
 NCT07768592,434083826,DRUG,intervention,E2511,e2511,False,False
 NCT07768592,434083827,DRUG,intervention,Donepezil,donepezil,False,False
 NCT06847321,434084133,DRUG,intervention,LHP588,lhp588,False,False
@@ -2211,7 +2002,6 @@ NCT07531940,434086211,DRUG,intervention,Memantine,memantine,False,False
 NCT07221344,434086414,DRUG,intervention,ARO-MAPT-SC,aro-mapt,False,False
 NCT02681172,433475837,DRUG,intervention,Neuraceq (florbetaben 18F),neuraceq,False,True
 NCT02681172,433475837,DRUG,intervention,Neuraceq (florbetaben 18F),florbetaben,False,True
-NCT07589595,434086693,DRUG,intervention,Donanemab,donanemab,False,False
 NCT07598370,434086767,DRUG,intervention,LY3439539,ly3439539,False,False
 NCT04780399,433575551,DRUG,intervention,Yangxue Qingnao pills,yangxue qingnao pills,False,False
 NCT04780399,433575552,DRUG,intervention,Yangxue Qingnao pills,yangxue qingnao pills,False,False
@@ -2224,7 +2014,6 @@ NCT00392912,433477578,DRUG,intervention,AndroGel (Solvay Pharmaceuticals),androg
 NCT00392912,433477578,DRUG,intervention,AndroGel (Solvay Pharmaceuticals),solvay pharmaceuticals,False,False
 NCT07187141,433478032,DRUG,intervention,Protollin,protollin,False,False
 NCT05453539,433577308,DRUG,intervention,DSPE-DOTA-Gd Liposomal Injection,dspe-dota-gd liposomal,False,False
-NCT07958431,434088448,DRUG,intervention,Compound 10,compound 10,False,False
 NCT00454870,433577455,DRUG,intervention,MEM 3454,mem 3454,False,False
 NCT07213349,433577988,DRUG,intervention,Daridorexant 50 mg,daridorexant,False,False
 NCT01998841,433479016,DRUG,intervention,Crenezumab,crenezumab,False,False
@@ -2236,9 +2025,6 @@ NCT04552795,433481131,DRUG,intervention,3TC,3tc,False,False
 NCT05383183,433481294,DRUG,intervention,Choline Alfoscerate 400mg,choline alfoscerate,False,False
 NCT01142336,433580123,DRUG,intervention,Simvastatin,simvastatin,False,False
 NCT00338117,433580667,DRUG,intervention,Galantamine hydrobromide,galantamine hydrobromide,False,False
-NCT03236792,433581498,DRUG,intervention,Ixazomib,ixazomib,False,False
-NCT03236792,433581499,DRUG,intervention,Cyclophosphamide,cyclophosphamide,False,False
-NCT03236792,433581500,DRUG,intervention,Dexamethasone,dexamethasone,False,False
 NCT01035138,433581858,DRUG,intervention,semagacestat,semagacestat,False,False
 NCT03691519,433483077,DRUG,intervention,Omega-3 treatment,omega-3 treatment,False,False
 NCT04715750,433483468,DRUG,intervention,[18F]-PI2620,pi2620,False,True
@@ -2257,10 +2043,6 @@ NCT05642429,433588777,BIOLOGICAL,intervention,AV-1959D,av-1959d,False,False
 NCT06372821,433588799,DRUG,intervention,NIO752,nio752,False,False
 NCT01294540,433589423,DRUG,intervention,Drug: E2609,e2609,False,False
 NCT02029547,433589431,DRUG,intervention,Florbetapir (18F),florbetapir,False,True
-NCT00177671,433590288,DRUG,intervention,Escitalopram,escitalopram,False,False
-NCT00177671,433590289,DRUG,intervention,Donepezil,donepezil,False,False
-NCT00177671,433590290,DRUG,intervention,Venlafaxine,venlafaxine,False,False
-NCT00177671,433590292,DRUG,intervention,Duloxetine,duloxetine,False,False
 NCT00236431,433590310,DRUG,intervention,Galantamine hydrobromide,galantamine hydrobromide,False,False
 NCT02648906,433590358,DRUG,intervention,Choline alfoscerate,choline alfoscerate,False,False
 NCT07579689,433485906,DRUG,intervention,Ginkgo Biloba Extract 240 mg,ginkgo biloba extract,False,False
@@ -2276,7 +2058,6 @@ NCT00860275,433596749,DRUG,intervention,Ketoconazole,ketoconazole,False,False
 NCT00860275,433596750,DRUG,intervention,Fluconazole,fluconazole,False,False
 NCT00860275,433596751,DRUG,intervention,BMS-708163 + Fluconazole,bms-708163,True,False
 NCT00860275,433596751,DRUG,intervention,BMS-708163 + Fluconazole,fluconazole,True,False
-NCT07252310,433596931,DRUG,intervention,beta blockers,beta blockers,False,False
 NCT07758595,433597605,DRUG,intervention,DNL921,dnl921,False,False
 NCT00898807,433598671,DRUG,intervention,citalopram,citalopram,False,False
 NCT01867775,433599071,DRUG,intervention,Mirtazapine,mirtazapine,False,False
@@ -2298,7 +2079,6 @@ NCT02551809,433608862,BIOLOGICAL,intervention,UB-311,ub-311,False,False
 NCT01222351,433609916,DRUG,intervention,BAY 94-9172 (Florbetaben),bay 94-9172,False,True
 NCT01222351,433609916,DRUG,intervention,BAY 94-9172 (Florbetaben),florbetaben,False,True
 NCT07115238,433610181,DRUG,intervention,XTR006,xtr006,False,False
-NCT03461861,433610214,DRUG,intervention,AGB101 220 mg,agb101,False,False
 NCT07301502,433610947,DRUG,intervention,AK152,ak152,False,False
 NCT01249196,433612424,DRUG,intervention,SK-PC-B70M,sk-pc-b70m,False,False
 NCT05181475,433614827,DRUG,intervention,Sodium Oligomannate Capsules (GV-971),sodium oligomannate,False,False
@@ -2359,7 +2139,6 @@ NCT01466088,433636793,DRUG,intervention,Donepezil,donepezil,False,False
 NCT01466088,433636794,DRUG,intervention,AZD3480,azd3480,False,False
 NCT00633841,433637240,BIOLOGICAL,intervention,AFFITOPE AD02,affitope ad02,False,False
 NCT04118764,433637599,DRUG,intervention,Definity,definity,False,False
-NCT05686980,433638686,DRUG,intervention,ABBV-552,abbv-552,False,False
 NCT01254448,433638781,DRUG,intervention,TC-5619,tc-5619,False,False
 NCT04954534,433639040,BIOLOGICAL,intervention,human umbilical cord blood derived mesenchymal stem cells,human umbilical cord blood derived mesenchymal stem cells,False,False
 NCT02340195,433640109,DRUG,intervention,Idalopirdine (Lu AE58054) 60 mg,idalopirdine,False,False
@@ -2394,30 +2173,6 @@ NCT03856359,433646555,DRUG,intervention,Rifaximin 550 milligrams (MG),rifaximin 
 NCT04339413,433647300,DRUG,intervention,Gantenerumab,gantenerumab,False,False
 NCT00076440,433647523,DRUG,intervention,Leuprolide acetate,leuprolide acetate,False,False
 NCT00499200,433648345,DRUG,intervention,SRA-444,sra-444,False,False
-NCT05330871,433649216,BIOLOGICAL,intervention,1 Nebulized inhalation for booster groups,1 nebulized inhalation for booster groups,False,False
-NCT05330871,433649217,BIOLOGICAL,intervention,2 Nebulized inhalation for booster groups,2 nebulized inhalation for booster groups,False,False
-NCT05330871,433649218,BIOLOGICAL,intervention,3 Nebulized inhalation for booster groups,3 nebulized inhalation for booster groups,False,False
-NCT05330871,433649219,BIOLOGICAL,intervention,4 Nebulized inhalation for booster groups,4 nebulized inhalation for booster groups,False,False
-NCT05330871,433649220,BIOLOGICAL,intervention,5 Intramuscular injection for booster groups,5 for booster groups,False,False
-NCT05330871,433649221,BIOLOGICAL,intervention,6 Intramuscular injection for booster groups,6 for booster groups,False,False
-NCT05330871,433649222,BIOLOGICAL,intervention,7 Intramuscular injection for booster groups,7 for booster groups,False,False
-NCT05330871,433649223,BIOLOGICAL,intervention,8 Intramuscular injection for booster groups,8 for booster groups,False,False
-NCT05330871,433649224,BIOLOGICAL,intervention,9 Intramuscular injection for booster groups,9 for booster groups,False,False
-NCT05330871,433649225,BIOLOGICAL,intervention,10 Intramuscular injection for booster groups,10 for booster groups,False,False
-NCT05330871,433649226,BIOLOGICAL,intervention,11 Nebulized inhalation for booster groups,11 nebulized inhalation for booster groups,False,False
-NCT05330871,433649227,BIOLOGICAL,intervention,12 Nebulized inhalation for booster groups,12 nebulized inhalation for booster groups,False,False
-NCT05330871,433649228,BIOLOGICAL,intervention,13 Nebulized inhalation for booster groups,13 nebulized inhalation for booster groups,False,False
-NCT05330871,433649229,BIOLOGICAL,intervention,14 Nebulized inhalation for booster groups,14 nebulized inhalation for booster groups,False,False
-NCT05330871,433649230,BIOLOGICAL,intervention,15 Intramuscular injection for booster groups,15 for booster groups,False,False
-NCT05330871,433649231,BIOLOGICAL,intervention,16 Intramuscular injection for booster groups,16 for booster groups,False,False
-NCT05330871,433649232,BIOLOGICAL,intervention,17 Intramuscular injection for booster groups,17 for booster groups,False,False
-NCT05330871,433649233,BIOLOGICAL,intervention,18 Intramuscular injection for booster groups,18 for booster groups,False,False
-NCT05330871,433649234,BIOLOGICAL,intervention,19 Intramuscular injection for booster groups,19 for booster groups,False,False
-NCT05330871,433649235,BIOLOGICAL,intervention,20 Intramuscular injection for booster groups,20 for booster groups,False,False
-NCT05330871,433649236,BIOLOGICAL,intervention,21 Nebulized inhalation for primary groups,21 nebulized inhalation for primary groups,False,False
-NCT05330871,433649237,BIOLOGICAL,intervention,22 Nebulized inhalation for primary groups,22 nebulized inhalation for primary groups,False,False
-NCT05330871,433649238,BIOLOGICAL,intervention,23 Nebulized inhalation for primary groups,23 nebulized inhalation for primary groups,False,False
-NCT05330871,433649239,BIOLOGICAL,intervention,24 Nebulized inhalation for primary groups,24 nebulized inhalation for primary groups,False,False
 NCT04672135,433650102,DRUG,intervention,REM0046127,rem0046127,False,False
 NCT05670912,433650166,DRUG,intervention,Wei Li Bai capsules,wei li bai,False,False
 NCT01900665,433650238,DRUG,intervention,Solanezumab,solanezumab,False,False
@@ -2452,8 +2207,6 @@ NCT00063310,433272936,DRUG,intervention,Leuprolide acetate,leuprolide acetate,Fa
 NCT01117181,433273351,DRUG,intervention,Methylphenidate,methylphenidate,False,False
 NCT02562989,433273762,DRUG,intervention,"[18F]MK-6240, ~185 MBq",mk-6240 185 mbq,False,True
 NCT02562989,433273763,DRUG,intervention,"[18F]MK-6240, ~160 MBq",mk-6240 160 mbq,False,True
-NCT00959881,433274530,DRUG,intervention,Donepezil,donepezil,False,False
-NCT00959881,433274531,DRUG,intervention,Begacestat,begacestat,False,False
 NCT01224106,433275184,DRUG,intervention,Gantenerumab,gantenerumab,False,False
 NCT03639987,433275392,DRUG,intervention,Aducanumab,aducanumab,False,False
 NCT00987090,433277184,BIOLOGICAL,intervention,Clinic and neuropsychologic evaluation,clinic and neuropsychologic evaluation,False,False
@@ -2536,14 +2289,6 @@ NCT06702124,433043154,DRUG,intervention,Rotigotine 4Mg/24Hrs Patch,24hrs,True,Fa
 NCT06881836,433673727,DRUG,intervention,ONO-2020,ono-2020,False,False
 NCT05267535,433044314,DRUG,intervention,Piromelatine 20 mg,piromelatine,False,False
 NCT06391853,433044601,DRUG,intervention,Insulin,insulin,False,False
-NCT01827982,433047171,DRUG,intervention,JNJ-54861911 1mg,jnj-54861911,False,False
-NCT01827982,433047172,DRUG,intervention,JNJ-54861911 3 mg,jnj-54861911,False,False
-NCT01827982,433047173,DRUG,intervention,JNJ-54861911 9 mg,jnj-54861911,False,False
-NCT01827982,433047174,DRUG,intervention,JNJ-54861911 27 mg,jnj-54861911,False,False
-NCT01827982,433047175,DRUG,intervention,JNJ-54861911 81 mg,jnj-54861911,False,False
-NCT01827982,433047176,DRUG,intervention,JNJ-54861911 160 mg,jnj-54861911,False,False
-NCT01827982,433047177,DRUG,intervention,JNJ-54861911 tbd,jnj-54861911 tbd,False,False
-NCT01827982,433047178,DRUG,intervention,JNJ-54861911 9 mg,jnj-54861911,False,False
 NCT00099242,433673970,DRUG,intervention,rivastigmine transdermal patch,rivastigmine,False,False
 NCT01701089,433048688,DRUG,intervention,11C-L-deprenyl-D2,l-deprenyl-d2,False,True
 NCT01701089,433048689,DRUG,intervention,RO4602522,ro4602522,False,False
@@ -2564,12 +2309,6 @@ NCT02649985,433052298,DRUG,intervention,[C-11]PBR28,pbr28,False,True
 NCT04063124,433053743,DRUG,intervention,Dasatinib + Quercetin,dasatinib,True,False
 NCT04063124,433053743,DRUG,intervention,Dasatinib + Quercetin,quercetin,True,False
 NCT03998423,433055338,BIOLOGICAL,intervention,Fecal Microbiota Transplant,fecal microbiota transplant,False,False
-NCT01009359,433055539,DRUG,intervention,F-18 DPA-714 (BAY85-8102),dpa-714,False,True
-NCT01009359,433055539,DRUG,intervention,F-18 DPA-714 (BAY85-8102),bay85-8102,False,True
-NCT01009359,433055540,DRUG,intervention,F-18 DPA-714 (BAY85-8102),dpa-714,False,True
-NCT01009359,433055540,DRUG,intervention,F-18 DPA-714 (BAY85-8102),bay85-8102,False,True
-NCT01009359,433055541,DRUG,intervention,F-18 DPA-714 (BAY85-8102),dpa-714,False,True
-NCT01009359,433055541,DRUG,intervention,F-18 DPA-714 (BAY85-8102),bay85-8102,False,True
 NCT04396873,433675830,DRUG,intervention,11C-MC1,mc1,False,True
 NCT04396873,433675831,DRUG,intervention,11C-PS13,ps13,False,True
 NCT04396873,433675832,DRUG,intervention,18f-florbetaben,florbetaben,False,True
@@ -2599,14 +2338,12 @@ NCT00744978,433683665,DRUG,intervention,Varenicline,varenicline,False,False
 NCT04710550,433683723,DRUG,intervention,F18-3F4AP,3f4ap,False,True
 NCT01133405,433683803,DRUG,intervention,LY2886721,ly2886721,False,False
 NCT07191028,433695310,DRUG,intervention,MLC 901,mlc 901,False,False
-NCT06181513,433057373,DRUG,intervention,Probiotic Blend Capsule,probiotic blend,False,False
 NCT03019536,433899501,DRUG,intervention,LY3303560 - IV,ly3303560,False,False
 NCT03019536,433899503,DRUG,intervention,Florbetapir F 18,florbetapir f 18,False,True
 NCT03019536,433899504,DRUG,intervention,Flortaucipir F18,flortaucipir,False,True
 NCT02054208,433058132,BIOLOGICAL,intervention,human umbilical cord blood derived mesenchymal stem cells,human umbilical cord blood derived mesenchymal stem cells,False,False
 NCT00452504,433900349,DRUG,intervention,SRA-444,sra-444,False,False
 NCT06388551,433901293,DRUG,intervention,LY03017,ly03017,False,False
-NCT06309147,433901951,DRUG,intervention,BMS-9894923,bms-9894923,False,False
 NCT00087724,433058772,DRUG,intervention,FK962,fk962,False,False
 NCT05248672,433060167,DRUG,intervention,CT1812,ct1812,False,False
 NCT00104013,433061120,DRUG,intervention,xaliproden (SR57746A),xaliproden,False,False
@@ -2675,13 +2412,10 @@ NCT00855868,433978493,DRUG,other_name,Amyvid,amyvid,False,False
 NCT00855868,433978493,DRUG,other_name,florbetapir,florbetapir,False,True
 NCT01736579,433175570,DRUG,other_name,Gammagard Liquid,gammagard liquid,False,False
 NCT00495820,433176072,DRUG,other_name,Ritalin,ritalin,False,False
-NCT02646982,433176472,DRUG,other_name,Atacand,atacand,False,False
 NCT01723553,433982690,DRUG,other_name,Pittsburgh Compound B,pittsburgh compound b,False,True
 NCT01723826,433982811,DRUG,other_name,RO5490245,ro5490245,False,False
 NCT04623242,433178094,DRUG,other_name,RO4909832,ro4909832,False,False
 NCT04623242,433178095,DRUG,other_name,LY2062430,ly2062430,False,False
-NCT01845636,433984337,DRUG,other_name,Aricept,aricept,False,False
-NCT01845636,433984338,DRUG,other_name,Atropine sulfate ophthalmic solution 1%,atropine sulfate ophthalmic 1,False,False
 NCT04004702,433986677,DRUG,other_name,Keppra,keppra,False,False
 NCT02002819,433988554,DRUG,other_name,Keppra,keppra,False,False
 NCT01843075,433988920,DRUG,other_name,Victoza,victoza,False,False
@@ -2698,7 +2432,6 @@ NCT06274528,433188107,DRUG,other_name,DAYVIGO,dayvigo,False,False
 NCT04570644,434005968,DRUG,other_name,"Cromolyn, Intal, Cromolyn Sodium, Sodium cromoglycate",cromolyn intal cromolyn sodium sodium cromoglycate,False,False
 NCT07251023,433191169,DRUG,other_name,"Latrepirdine, Dimebon®",latrepirdine dimebon,False,False
 NCT07251023,433191170,DRUG,other_name,Akatinol Memantine®,akatinol memantine,False,False
-NCT04642339,433194162,BIOLOGICAL,other_name,Sputnik V,sputnik v,False,False
 NCT03186989,433194365,DRUG,other_name,ISIS 814907,isis 814907,False,False
 NCT04629547,433194405,DRUG,other_name,Belsomra,belsomra,False,False
 NCT01564706,433194998,DRUG,other_name,18F-AV-45,av-45,False,True
@@ -2716,17 +2449,13 @@ NCT02849639,433206624,DRUG,other_name,Scopolamine Challenge,scopolamine challeng
 NCT00702143,433206983,DRUG,other_name,18F-AV-45,av-45,False,True
 NCT00702143,433206983,DRUG,other_name,Amyvid,amyvid,False,False
 NCT00702143,433206983,DRUG,other_name,florbetapir,florbetapir,False,True
-NCT01053312,433207566,DRUG,other_name,AH110690,ah110690,False,False
 NCT02279511,433207853,DRUG,other_name,ATP,atp,False,False
-NCT03553173,433208437,DRUG,other_name,Bupropion,bupropion,False,False
-NCT03553173,433208438,DRUG,other_name,Varenicline,varenicline,False,False
 NCT05231798,433389379,DRUG,other_name,[18F]-fluoroethoxybenzovesamicol,fluoroethoxybenzovesamicol,False,True
 NCT03887455,434024222,DRUG,other_name,BAN2401,ban2401,False,False
 NCT03887455,434024224,DRUG,other_name,BAN2401,ban2401,False,False
 NCT06125951,433210374,DRUG,other_name,UE2343,ue2343,False,False
 NCT06808984,434025423,DRUG,other_name,CC-97489,cc-97489,False,False
 NCT00468897,433211954,DRUG,other_name,BRL-049653,brl-049653,False,False
-NCT07116473,434026414,DRUG,other_name,ALXN2060,alxn2060,False,False
 NCT06432166,433392817,DRUG,other_name,2-HOBA,2-hoba,False,False
 NCT00571064,433393049,DRUG,other_name,Aricept,aricept,False,False
 NCT07780383,433393581,DRUG,other_name,PRX005,prx005,False,False
@@ -2743,9 +2472,6 @@ NCT01660815,433220338,DRUG,other_name,18F-AV-45,av-45,False,True
 NCT01660815,433220338,DRUG,other_name,Amyvid,amyvid,False,False
 NCT01660815,433220338,DRUG,other_name,Florbetapir F 18,florbetapir f 18,False,True
 NCT02760602,433221098,DRUG,other_name,LY2062430,ly2062430,False,False
-NCT01083316,434032182,DRUG,other_name,Velcade,velcade,False,False
-NCT01083316,434032183,DRUG,other_name,Decadron,decadron,False,False
-NCT01083316,434032184,DRUG,other_name,Alkeran,alkeran,False,False
 NCT03744312,434032501,DRUG,other_name,NeuraCeq,neuraceq,False,False
 NCT03810794,434033658,DRUG,other_name,Donepezil Hydrochloride Tablets,donepezil hydrochloride,False,False
 NCT05397639,434034391,DRUG,other_name,SUVN-502,suvn-502,False,False
@@ -2758,7 +2484,6 @@ NCT03865017,433225135,BIOLOGICAL,other_name,GB301,gb301,False,False
 NCT04804241,434038171,DRUG,other_name,TRAM-34,tram-34,False,False
 NCT06538116,433227904,DRUG,other_name,LY3154207,ly3154207,False,False
 NCT02727699,434040531,DRUG,other_name,UE2343,ue2343,False,False
-NCT03108846,434041266,DRUG,other_name,Lexapro,lexapro,False,False
 NCT03902548,433398217,DRUG,other_name,[18F]D3FSP,d3fsp,False,True
 NCT05575076,434041732,DRUG,other_name,PTI-125,pti-125,False,False
 NCT03071224,433231105,DRUG,other_name,[18F]MK6240,mk6240,False,True
@@ -2790,9 +2515,6 @@ NCT00948909,433410260,DRUG,other_name,Aricept,aricept,False,False
 NCT05399888,433245511,DRUG,other_name,ISIS 814907,isis 814907,False,False
 NCT05399888,433245511,DRUG,other_name,BIIB080,biib080,False,False
 NCT04838301,433246264,DRUG,other_name,Allo,allo,False,False
-NCT05741060,434052240,DRUG,other_name,Equelle,equelle,False,False
-NCT05644262,433415367,DRUG,other_name,TRC/CBD oral combination,trc,True,False
-NCT05644262,433415367,DRUG,other_name,TRC/CBD oral combination,cbd combination,True,False
 NCT06937229,433820238,DRUG,other_name,"Xanomeline and Trospium Chloride capsule, BMS-986510",xanomeline and trospium chloride bms-986510,False,False
 NCT06937229,433820239,DRUG,other_name,"Xanomeline enteric capsules, BMS-986519",xanomeline enteric bms-986519,False,False
 NCT01362686,433248903,DRUG,other_name,Aricept,aricept,False,False
@@ -2801,11 +2523,8 @@ NCT01362686,433248905,DRUG,other_name,Exelon,exelon,False,False
 NCT01447719,434060990,DRUG,other_name,18F-AV-45,av-45,False,True
 NCT01447719,434060990,DRUG,other_name,Amyvid,amyvid,False,False
 NCT01447719,434060990,DRUG,other_name,florbetapir,florbetapir,False,True
-NCT05422885,434061000,DRUG,other_name,Sprycel,sprycel,False,False
 NCT04661280,434062052,DRUG,other_name,Aricept,aricept,False,False
 NCT04200911,434062211,DRUG,other_name,Sirolimus,sirolimus,False,False
-NCT01606488,434062950,DRUG,other_name,Florbetapir,florbetapir,False,True
-NCT01606488,434062950,DRUG,other_name,Amyvid 18F-AV-45,amyvid av-45,False,True
 NCT07636811,433820643,DRUG,other_name,ALN-APP,aln-app,False,False
 NCT07633470,433820717,DRUG,other_name,Benzgalantamine,benzgalantamine,False,False
 NCT02444637,433251944,DRUG,other_name,Exelon,exelon,False,False
@@ -2850,7 +2569,6 @@ NCT05880849,434077507,DRUG,other_name,VitaCholine(R),vitacholine,False,False
 NCT03634007,433035020,BIOLOGICAL,other_name,AAVrh.10hAPOE2,aavrh 10hapoe2,False,False
 NCT06976203,434079051,DRUG,other_name,BMS-986510,bms-986510,False,False
 NCT06976203,434079052,DRUG,other_name,BMS-986519,bms-986519,False,False
-NCT03536767,434079212,DRUG,other_name,AG10,ag10,False,False
 NCT06653153,434079714,DRUG,other_name,LY3372993,ly3372993,False,False
 NCT07011745,434080896,DRUG,other_name,KarXT,karxt,False,False
 NCT07011745,434080896,DRUG,other_name,BMS-986510,bms-986510,False,False
@@ -2897,7 +2615,6 @@ NCT07169578,434085872,DRUG,other_name,RO7126209,ro7126209,False,False
 NCT01547689,433050295,BIOLOGICAL,other_name,Other Name: UC-MSC,other name uc-msc,False,False
 NCT02695004,433051493,DRUG,other_name,Donepezil,donepezil,False,False
 NCT03998423,433055338,BIOLOGICAL,other_name,FMT Capsule DE,fmt de,False,False
-NCT06181513,433057373,DRUG,other_name,Ultrabiotique Equilibre 30 Vitavea,ultrabiotique equilibre 30 vitavea,False,False
 NCT02054208,433058132,BIOLOGICAL,other_name,NEUROSTEM,neurostem,False,False
 NCT03307993,433064128,DRUG,other_name,Lu AE58054,lu ae58054,False,False
 NCT00501111,433064596,DRUG,other_name,Aricept,aricept,False,False
@@ -2949,7 +2666,6 @@ NCT07531940,434086211,DRUG,other_name,Namenda,namenda,False,False
 NCT02928211,433101562,DRUG,other_name,medical imaging agent,medical imaging agent,False,False
 NCT02928211,433101562,DRUG,other_name,ointment,ointment,False,False
 NCT02288000,433102383,DRUG,other_name,Memantine Arrow,memantine arrow,False,False
-NCT07589595,434086693,DRUG,other_name,LY3002813,ly3002813,False,False
 NCT01117181,433273351,DRUG,other_name,Ritalin,ritalin,False,False
 NCT02640092,433442287,DRUG,other_name,[18F]G02941054,g02941054,False,True
 NCT02640092,433442287,DRUG,other_name,[18F]MNI-798,mni-798,False,True
@@ -2957,7 +2673,6 @@ NCT05189210,433105582,DRUG,other_name,Tertomotide 0.84mg,tertomotide,False,False
 NCT05189210,433105583,DRUG,other_name,Tertomotide 1.68mg,tertomotide,False,False
 NCT01953705,433106366,DRUG,other_name,Fish Oil,fish oil,False,False
 NCT02640092,433442287,DRUG,other_name,[18F]RO6880276,ro6880276,False,True
-NCT01825577,433107390,DRUG,other_name,Daytrana,daytrana,False,False
 NCT02884492,433109325,DRUG,other_name,[18F] THK5351,thk5351,False,True
 NCT02580305,433109774,DRUG,other_name,Masupirdine,masupirdine,False,False
 NCT02580305,433109776,DRUG,other_name,Namzaric,namzaric,False,False
@@ -2982,10 +2697,7 @@ NCT03828747,433119605,DRUG,other_name,MTAU9937A,mtau9937a,False,False
 NCT03828747,433119605,DRUG,other_name,RO7105705,ro7105705,False,False
 NCT02245737,433120541,DRUG,other_name,LY3314814,ly3314814,False,False
 NCT02245737,433120541,DRUG,other_name,AZD3293,azd3293,False,False
-NCT00959881,433274530,DRUG,other_name,Aricept,aricept,False,False
-NCT00959881,433274531,DRUG,other_name,"GSI-953, WAY-210953, PF-05212362",gsi-953 way-210953 pf-05212362,False,False
 NCT00477659,433120922,DRUG,other_name,"E2020, Aricept",e2020 aricept,False,False
-NCT02305836,433123245,DRUG,other_name,Aricept,aricept,False,False
 NCT06194552,433124293,DRUG,other_name,MDA7,mda7,False,False
 NCT02293915,433126133,DRUG,other_name,GV-971,gv-971,False,False
 NCT04341467,433126144,DRUG,other_name,Solian,solian,False,False
@@ -3000,7 +2712,6 @@ NCT04640077,433133486,DRUG,other_name,LY3002813,ly3002813,False,False
 NCT01137526,433134858,DRUG,other_name,Aricept,aricept,False,False
 NCT00161473,433824311,DRUG,other_name,Minipress,minipress,False,False
 NCT02910739,433135927,DRUG,other_name,Verubecestat,verubecestat,False,False
-NCT06177028,433136174,DRUG,other_name,Lenalid,lenalid,False,False
 NCT00566501,433824496,DRUG,other_name,Aricept,aricept,False,False
 NCT00375557,433137180,DRUG,other_name,Depakote ER,depakote,False,False
 NCT00375557,433137181,DRUG,other_name,Seroquel,seroquel,False,False
@@ -3074,38 +2785,6 @@ NCT03901092,433460386,DRUG,other_name,18F-AV-1451,av-1451,False,True
 NCT03901092,433460386,DRUG,other_name,[F-18]T807,t807,False,True
 NCT03901092,433460386,DRUG,other_name,LY3191748,ly3191748,False,False
 NCT04522739,433837090,DRUG,other_name,Aldactone,aldactone,False,False
-NCT05330871,433649216,BIOLOGICAL,other_name,Recombinant COVID-19 Vaccine for Inhalation,recombinant covid-19 vaccine for inhalation,False,False
-NCT05330871,433649217,BIOLOGICAL,other_name,Recombinant COVID-19 Vaccine for Inhalation,recombinant covid-19 vaccine for inhalation,False,False
-NCT05330871,433649218,BIOLOGICAL,other_name,Recombinant COVID-19 Vaccine for Inhalation,recombinant covid-19 vaccine for inhalation,False,False
-NCT05330871,433649219,BIOLOGICAL,other_name,Recombinant COVID-19 Vaccine for Inhalation,recombinant covid-19 vaccine for inhalation,False,False
-NCT05330871,433649220,BIOLOGICAL,other_name,Recombinant Corona Virus Vaccine (Adenovirus Type 5 Vector),recombinant corona virus vaccine,False,False
-NCT05330871,433649220,BIOLOGICAL,other_name,Recombinant Corona Virus Vaccine (Adenovirus Type 5 Vector),adenovirus type 5 vector,False,False
-NCT05330871,433649221,BIOLOGICAL,other_name,Recombinant Corona Virus Vaccine (Adenovirus Type 5 Vector),recombinant corona virus vaccine,False,False
-NCT05330871,433649221,BIOLOGICAL,other_name,Recombinant Corona Virus Vaccine (Adenovirus Type 5 Vector),adenovirus type 5 vector,False,False
-NCT05330871,433649222,BIOLOGICAL,other_name,Recombinant Corona Virus Vaccine (Adenovirus Type 5 Vector),recombinant corona virus vaccine,False,False
-NCT05330871,433649222,BIOLOGICAL,other_name,Recombinant Corona Virus Vaccine (Adenovirus Type 5 Vector),adenovirus type 5 vector,False,False
-NCT05330871,433649223,BIOLOGICAL,other_name,Inactivated COVID-19 Vaccine,inactivated covid-19 vaccine,False,False
-NCT05330871,433649224,BIOLOGICAL,other_name,Inactivated COVID-19 Vaccine,inactivated covid-19 vaccine,False,False
-NCT05330871,433649225,BIOLOGICAL,other_name,Inactivated COVID-19 Vaccine,inactivated covid-19 vaccine,False,False
-NCT05330871,433649226,BIOLOGICAL,other_name,Recombinant COVID-19 Vaccine for Inhalation,recombinant covid-19 vaccine for inhalation,False,False
-NCT05330871,433649227,BIOLOGICAL,other_name,Recombinant COVID-19 Vaccine for Inhalation,recombinant covid-19 vaccine for inhalation,False,False
-NCT05330871,433649228,BIOLOGICAL,other_name,Recombinant COVID-19 Vaccine for Inhalation,recombinant covid-19 vaccine for inhalation,False,False
-NCT05330871,433649229,BIOLOGICAL,other_name,Recombinant COVID-19 Vaccine for Inhalation,recombinant covid-19 vaccine for inhalation,False,False
-NCT05330871,433649230,BIOLOGICAL,other_name,Recombinant Corona Virus Vaccine (Adenovirus Type 5 Vector),recombinant corona virus vaccine,False,False
-NCT05330871,433649230,BIOLOGICAL,other_name,Recombinant Corona Virus Vaccine (Adenovirus Type 5 Vector),adenovirus type 5 vector,False,False
-NCT05330871,433649231,BIOLOGICAL,other_name,Recombinant Corona Virus Vaccine (Adenovirus Type 5 Vector),recombinant corona virus vaccine,False,False
-NCT05330871,433649231,BIOLOGICAL,other_name,Recombinant Corona Virus Vaccine (Adenovirus Type 5 Vector),adenovirus type 5 vector,False,False
-NCT05330871,433649232,BIOLOGICAL,other_name,Recombinant Corona Virus Vaccine (Adenovirus Type 5 Vector),recombinant corona virus vaccine,False,False
-NCT05330871,433649232,BIOLOGICAL,other_name,Recombinant Corona Virus Vaccine (Adenovirus Type 5 Vector),adenovirus type 5 vector,False,False
-NCT05330871,433649233,BIOLOGICAL,other_name,Inactivated COVID-19 Vaccine,inactivated covid-19 vaccine,False,False
-NCT05330871,433649234,BIOLOGICAL,other_name,Inactivated COVID-19 Vaccine,inactivated covid-19 vaccine,False,False
-NCT05330871,433649235,BIOLOGICAL,other_name,Inactivated COVID-19 Vaccine,inactivated covid-19 vaccine,False,False
-NCT05330871,433649236,BIOLOGICAL,other_name,Recombinant COVID-19 Vaccine for Inhalation,recombinant covid-19 vaccine for inhalation,False,False
-NCT05330871,433649237,BIOLOGICAL,other_name,Recombinant COVID-19 Vaccine for Inhalation,recombinant covid-19 vaccine for inhalation,False,False
-NCT05330871,433649238,BIOLOGICAL,other_name,Recombinant COVID-19 Vaccine for Inhalation,recombinant covid-19 vaccine for inhalation,False,False
-NCT05330871,433649239,BIOLOGICAL,other_name,Recombinant COVID-19 Vaccine for Inhalation,recombinant covid-19 vaccine for inhalation,False,False
-NCT06563895,433464274,DRUG,other_name,AG10,ag10,False,False
-NCT06563895,433464274,DRUG,other_name,ALXN2060,alxn2060,False,False
 NCT05026177,433464319,DRUG,other_name,PTI-125,pti-125,False,False
 NCT01900665,433650238,DRUG,other_name,LY2062430,ly2062430,False,False
 NCT01900665,433650238,DRUG,other_name,A Beta Antibody,a beta antibody,False,False
@@ -3184,10 +2863,7 @@ NCT06911944,433158623,DRUG,other_name,Kisunla,kisunla,False,False
 NCT00594568,433305039,DRUG,other_name,semagacestat,semagacestat,False,False
 NCT05004987,433691485,DRUG,other_name,Lexapro,lexapro,False,False
 NCT05004987,433691485,DRUG,other_name,ESC,esc,False,False
-NCT00325728,433844118,DRUG,other_name,TAK-375,tak-375,False,False
-NCT00325728,433844118,DRUG,other_name,Rozerem,rozerem,False,False
 NCT00814502,433306208,DRUG,other_name,Ambien CR,ambien cr,False,False
-NCT00620191,433306955,DRUG,other_name,Glucophage,glucophage,False,False
 NCT06052163,433692099,DRUG,other_name,Bumex,bumex,False,False
 NCT05239390,433308349,DRUG,other_name,Dronabinol and PEA,dronabinol and pea,False,False
 NCT02916056,433309420,DRUG,other_name,TTP488,ttp488,False,False
@@ -3212,11 +2888,8 @@ NCT03073876,433485337,DRUG,other_name,Aricept,aricept,False,False
 NCT03443973,433325341,DRUG,other_name,RO4909832,ro4909832,False,False
 NCT07579689,433485906,DRUG,other_name,Ginexin,ginexin,False,False
 NCT07323927,433701703,DRUG,other_name,Emgality,emgality,False,False
-NCT01522404,433702104,DRUG,other_name,Strattera,strattera,False,False
-NCT01522404,433702104,DRUG,other_name,Primary Outcome Measure,primary outcome measure,False,False
 NCT00581867,433702618,DRUG,other_name,intranasal insulin,insulin,False,False
 NCT00470418,433702928,DRUG,other_name,d-Pinitol,d-pinitol,False,False
-NCT00242593,433703858,DRUG,other_name,Avandia,avandia,False,False
 NCT00715858,433704468,DRUG,other_name,Apo-doxy,apo-doxy,False,False
 NCT00715858,433704469,DRUG,other_name,rifampicin,rifampicin,False,False
 NCT00715858,433704469,DRUG,other_name,Rofact,rofact,False,False
@@ -3249,15 +2922,7 @@ NCT03008161,433712989,DRUG,other_name,anti-Abeta,anti-abeta,False,False
 NCT03008161,433712989,DRUG,other_name,anti-Tau,anti-tau,False,False
 NCT01078168,433714157,DRUG,other_name,"Neotigason, Acicutan",neotigason acicutan,False,False
 NCT00812565,433717611,BIOLOGICAL,other_name,IVIG,ivig,False,False
-NCT05532358,433718591,DRUG,other_name,Caffeine,caffeine,False,False
-NCT05532358,433718591,DRUG,other_name,Midazolam,midazolam,False,False
-NCT05532358,433718591,DRUG,other_name,Fluvoxamine,fluvoxamine,False,False
-NCT05532358,433718592,DRUG,other_name,TEV-56286 150 mg QD for 14 days + 5 days of co-administation with fluvoxamine,tev-56286 for 14 days,True,False
-NCT05532358,433718592,DRUG,other_name,TEV-56286 150 mg QD for 14 days + 5 days of co-administation with fluvoxamine,5 days of co-administation with fluvoxamine,True,False
 NCT00982202,433719008,DRUG,other_name,Actos,actos,False,False
-NCT04939792,433720733,DRUG,other_name,cholecalciferol,cholecalciferol,False,False
-NCT04939792,433720735,DRUG,other_name,combination of vitamin D and L-cysteine,combination of vitamin d and l-cysteine,False,False
-NCT04939792,433720736,DRUG,other_name,amino acid,amino acid,False,False
 NCT00506415,433487211,DRUG,other_name,Exelon®,exelon,False,False
 NCT00506415,433487212,DRUG,other_name,Exelon®,exelon,False,False
 NCT00506415,433487213,DRUG,other_name,Exelon®,exelon,False,False
@@ -3283,12 +2948,10 @@ NCT05522387,433728950,DRUG,other_name,DN-TNF,dn-tnf,False,False
 NCT01518374,433729290,DRUG,other_name,18F-AV-45,av-45,False,True
 NCT01518374,433729290,DRUG,other_name,Amyvid,amyvid,False,False
 NCT01518374,433729290,DRUG,other_name,florbetapir,florbetapir,False,True
-NCT07502560,433730423,BIOLOGICAL,other_name,Shingrix,shingrix,False,False
 NCT03899298,433730844,BIOLOGICAL,other_name,Amniotic and Umbilical Cord Tissue Infusion,amniotic and umbilical cord tissue,False,False
 NCT03899298,433730844,BIOLOGICAL,other_name,Amniotic and Umbilical Cord Tissue Nebulizer,amniotic and umbilical cord tissue nebulizer,False,False
 NCT04388254,433732471,DRUG,other_name,PTI-125,pti-125,False,False
 NCT04388254,433732471,DRUG,other_name,Sumifilam,sumifilam,False,False
-NCT04270175,433734982,DRUG,other_name,Faspro,faspro,False,False
 NCT02576639,433737448,DRUG,other_name,"CNP520 was supplied as capsules in dose strengths of 1 mg, 10 mg, 25 mg and 75 mg.",cnp520 was supplied as in strengths of and,False,False
 NCT01890343,433738361,DRUG,other_name,Florbetapir F 18,florbetapir f 18,False,True
 NCT01890343,433738361,DRUG,other_name,18F-AV-45,av-45,False,True
@@ -3344,7 +3007,6 @@ NCT01183806,433744856,DRUG,other_name,Rivastigmine use,rivastigmine use,False,Fa
 NCT00303277,433880396,DRUG,other_name,Zocor,zocor,False,False
 NCT00303277,433880397,DRUG,other_name,Lipitor,lipitor,False,False
 NCT00979316,433499309,DRUG,other_name,Avelox,avelox,False,False
-NCT01165554,433884873,DRUG,other_name,AH110690,ah110690,False,False
 NCT05564169,433885649,DRUG,other_name,AB1010,ab1010,False,False
 NCT00818662,433885873,BIOLOGICAL,other_name,Gammagard Liquid,gammagard liquid,False,False
 NCT00818662,433885873,BIOLOGICAL,other_name,KIOVIG,kiovig,False,False
@@ -3354,8 +3016,6 @@ NCT05310071,433501784,DRUG,other_name,Aducanumab-avwa,aducanumab-avwa,False,Fals
 NCT05310071,433501784,DRUG,other_name,Aduhelm,aduhelm,False,False
 NCT01780519,433501865,DRUG,other_name,Ativan,ativan,False,False
 NCT02500784,433886718,DRUG,other_name,Performist,performist,False,False
-NCT03451591,433502552,DRUG,other_name,Isosorbide mononitrate non-XL (ISMN),isosorbide mononitrate non-xl,False,False
-NCT03451591,433502554,DRUG,other_name,isosorbide mononitrate non-XL and cilostazol,isosorbide mononitrate non-xl and cilostazol,False,False
 NCT00575055,433888659,DRUG,other_name,AAB-001,aab-001,False,False
 NCT00575055,433888661,DRUG,other_name,AAB-001,aab-001,False,False
 NCT06602258,433889361,DRUG,other_name,BAN2401,ban2401,False,False
@@ -3378,7 +3038,6 @@ NCT03019536,433899504,DRUG,other_name,AV-1451,av-1451,False,True
 NCT03019536,433899504,DRUG,other_name,[F-18]T807,t807,False,True
 NCT03019536,433899504,DRUG,other_name,LY3191748,ly3191748,False,False
 NCT06388551,433901293,DRUG,other_name,LPM526000133 Fumarate Capsules,lpm526000133 fumarate,False,False
-NCT06309147,433901951,DRUG,other_name,ALX-001,alx-001,False,False
 NCT01297218,433902753,BIOLOGICAL,other_name,NEUROSTEM®-AD,neurostem -ad,False,False
 NCT04639050,433504964,DRUG,other_name,Trontinemab,trontinemab,False,False
 NCT04639050,433504964,DRUG,other_name,RG6102,rg6102,False,False
@@ -3391,8 +3050,6 @@ NCT05468073,433745328,DRUG,other_name,Interleukin 2,interleukin 2,False,False
 NCT01565291,433904335,DRUG,other_name,18F-AV-45,av-45,False,True
 NCT01565291,433904335,DRUG,other_name,Amyvid,amyvid,False,False
 NCT01565291,433904335,DRUG,other_name,florbetapir,florbetapir,False,True
-NCT04882735,433745959,DRUG,other_name,AG10,ag10,False,False
-NCT00547560,433907820,DRUG,other_name,"Begacestat, WAY-210953, PF-05212362",begacestat way-210953 pf-05212362,False,False
 NCT03491150,433907959,DRUG,other_name,RO5490245,ro5490245,False,False
 NCT06373094,433909702,DRUG,other_name,HHT201,hht201,False,False
 NCT01409694,433913271,DRUG,other_name,Chlorhydrate de mémantine (Ebixa®),chlorhydrate de mémantine,False,False
@@ -3400,11 +3057,6 @@ NCT01409694,433913271,DRUG,other_name,Chlorhydrate de mémantine (Ebixa®),ebixa
 NCT01409694,433913272,DRUG,other_name,Colecalciferol,colecalciferol,False,False
 NCT02167256,433918605,DRUG,other_name,saracatinib,saracatinib,False,False
 NCT02167256,433918606,DRUG,other_name,saracatinib,saracatinib,False,False
-NCT00870311,433919200,DRUG,other_name,Eskalith,eskalith,False,False
-NCT00870311,433919200,DRUG,other_name,Lithonate,lithonate,False,False
-NCT00870311,433919200,DRUG,other_name,Lithane,lithane,False,False
-NCT00870311,433919200,DRUG,other_name,Lithotabs,lithotabs,False,False
-NCT00870311,433919200,DRUG,other_name,Lithobid,lithobid,False,False
 NCT03510572,433919834,DRUG,other_name,FluoroTau,fluorotau,False,False
 NCT05321498,433920418,DRUG,other_name,INB03/XPro™,inb03,True,False
 NCT05321498,433920418,DRUG,other_name,INB03/XPro™,xpro,True,False
@@ -3432,7 +3084,6 @@ NCT03959124,433161030,DRUG,other_name,"Exelon (Rivastigmine Tartrate), Witgen (M
 NCT03959124,433161030,DRUG,other_name,"Exelon (Rivastigmine Tartrate), Witgen (Memantine)",rivastigmine tartrate,False,False
 NCT03959124,433161030,DRUG,other_name,"Exelon (Rivastigmine Tartrate), Witgen (Memantine)",memantine,False,False
 NCT03706885,433511981,DRUG,other_name,Efavirenz,efavirenz,False,False
-NCT05822362,433952615,DRUG,other_name,CBD,cbd,False,False
 NCT02813070,433954289,DRUG,other_name,GE067,ge067,False,False
 NCT01782742,433955477,DRUG,other_name,Targretin,targretin,False,False
 NCT01703702,433956542,DRUG,other_name,18F-AV-45,av-45,False,True
@@ -3443,11 +3094,6 @@ NCT01057030,433958192,DRUG,other_name,(GAMMA SECRETASE inhibitor),gamma secretas
 NCT00749216,433959760,DRUG,other_name,LY2062430,ly2062430,False,False
 NCT00880412,433512819,DRUG,other_name,EHT 0202,eht 0202,False,False
 NCT00880412,433512819,DRUG,other_name,etazolate,etazolate,False,False
-NCT01778946,433960108,DRUG,other_name,Nicotine Skin Patch,nicotine skin,False,False
-NCT01778946,433960108,DRUG,other_name,Adhesive Nicotine Patch,adhesive nicotine,False,False
-NCT01778946,433960109,DRUG,other_name,Transdermal Nicotine Patch,nicotine,False,False
-NCT01778946,433960109,DRUG,other_name,Nicotine Skin Patch,nicotine skin,False,False
-NCT01778946,433960109,DRUG,other_name,Adhesive Nicotine Patch,adhesive nicotine,False,False
 NCT00622713,433963357,DRUG,other_name,"Exelon, Prometax",exelon prometax,False,False
 NCT05463731,433514249,DRUG,other_name,LY3372993,ly3372993,False,False
 NCT05463731,433514250,DRUG,other_name,LY3372993,ly3372993,False,False
@@ -3459,8 +3105,6 @@ NCT02707458,433969185,DRUG,other_name,Lorelco (trade name in Japan),trade name i
 NCT04575727,433969572,DRUG,other_name,[11C]MPC,mpc,False,True
 NCT00439166,433970832,DRUG,other_name,Rofact,rofact,False,False
 NCT00439166,433970832,DRUG,other_name,Rifadin,rifadin,False,False
-NCT05551689,433516289,DRUG,other_name,Methilphenidate,methilphenidate,False,False
-NCT05551689,433516289,DRUG,other_name,Lisdexamfetamine,lisdexamfetamine,False,False
 NCT03172117,433974063,BIOLOGICAL,other_name,NEUROSTEM®,neurostem,False,False
 NCT02120664,433976070,DRUG,other_name,Florbetapir F 18,florbetapir f 18,False,True
 NCT02120664,433976070,DRUG,other_name,Amyvid,amyvid,False,False
@@ -3490,9 +3134,6 @@ NCT02278367,433528069,DRUG,other_name,Tauvid,tauvid,False,False
 NCT01025466,433528155,DRUG,other_name,"exelon patch, ebixa",exelon ebixa,False,False
 NCT01025466,433528156,DRUG,other_name,exelon patch,exelon,False,False
 NCT00689559,433530298,DRUG,other_name,Abilify,abilify,False,False
-NCT01044758,433531570,DRUG,other_name,Keppra,keppra,False,False
-NCT01044758,433531571,DRUG,other_name,Keppra,keppra,False,False
-NCT01044758,433531572,DRUG,other_name,Keppra,keppra,False,False
 NCT03860857,433532428,DRUG,other_name,tau PET,tau pet,False,False
 NCT01245530,433751073,DRUG,other_name,Donepezil HCl,donepezil hcl,False,False
 NCT01245530,433751074,DRUG,other_name,KR-WAP-026,kr-wap-026,False,False
@@ -3514,7 +3155,6 @@ NCT02080364,433549164,DRUG,other_name,TTP488,ttp488,False,False
 NCT01951118,433553213,DRUG,other_name,Aricept,aricept,False,False
 NCT05040217,433753001,BIOLOGICAL,other_name,Growth Factor Gene Therapy,growth factor gene therapy,False,False
 NCT01126099,433554751,DRUG,other_name,minipress,minipress,False,False
-NCT01265394,433554976,DRUG,other_name,AH110690,ah110690,False,False
 NCT03801642,433556686,DRUG,other_name,Farxiga,farxiga,False,False
 NCT05395624,433557629,DRUG,other_name,18F Hydroxyl Dendrimer,hydroxyl dendrimer,False,True
 NCT02467413,433559271,DRUG,other_name,CSTC1-BAC,cstc1-bac,False,False
@@ -3525,7 +3165,6 @@ NCT02051790,433561271,DRUG,other_name,florbetapir,florbetapir,False,True
 NCT00857506,433562150,DRUG,other_name,18F-AV-45 PET,av-45 pet,False,True
 NCT00857506,433562150,DRUG,other_name,amyloid imaging,amyloid imaging,False,False
 NCT00857506,433562150,DRUG,other_name,Amyvid,amyvid,False,False
-NCT01145482,433562241,DRUG,other_name,"NovoLog, 20 IU",novolog,False,False
 NCT05728736,433562639,DRUG,other_name,Dayvigo,dayvigo,False,False
 NCT05644977,433565345,DRUG,other_name,CVL-231,cvl-231,False,False
 NCT05644977,433565345,DRUG,other_name,PF-06852231,pf-06852231,False,False
@@ -3546,7 +3185,6 @@ NCT00804271,433579787,DRUG,other_name,Axura,axura,False,False
 NCT01142336,433580123,DRUG,other_name,Zocor,zocor,False,False
 NCT01374438,433758370,DRUG,other_name,Mitoglitazone,mitoglitazone,False,False
 NCT04437511,433758461,DRUG,other_name,LY3002813,ly3002813,False,False
-NCT01855360,433758818,DRUG,other_name,"Doxycycline:Vibramycin, Monodox, Acticlate, Atridox, Avidoxy, Doxy, Doxycin, Doryx, Oracea, Periostat, Adoxa, Ocudox, and Doryx MPC.",doxycycline vibramycin monodox acticlate atridox avidoxy doxy doxycin doryx oracea periostat adoxa ocudox and doryx mpc,False,False
 NCT02380573,433758995,DRUG,other_name,"Phenothiazin-5-ium, 3, 7-bis (dimethylamino)-chloride, trihydrate",phenothiazin-5-ium 3 7-bis -chloride trihydrate,False,False
 NCT02380573,433758995,DRUG,other_name,"Phenothiazin-5-ium, 3, 7-bis (dimethylamino)-chloride, trihydrate",dimethylamino,False,False
 NCT02380573,433758997,DRUG,other_name,Azo,azo,False,False
@@ -3559,7 +3197,6 @@ NCT02547818,433768092,DRUG,other_name,Ibuprofen,ibuprofen,False,False
 NCT01035138,433581858,DRUG,other_name,LY450139,ly450139,False,False
 NCT06072963,433773513,DRUG,other_name,Rybelsus,rybelsus,False,False
 NCT06072963,433773514,DRUG,other_name,Actrapid,actrapid,False,False
-NCT01092546,433774725,DRUG,other_name,AH110690,ah110690,False,False
 NCT00066157,433775180,DRUG,other_name,17 (beta) estradiol transdermal patch,17 estradiol,False,False
 NCT00066157,433775180,DRUG,other_name,17 (beta) estradiol transdermal patch,beta,False,False
 NCT00066157,433775180,DRUG,other_name,Estrogen replacement therapy,estrogen replacement therapy,False,False
@@ -3567,18 +3204,14 @@ NCT00066157,433775181,DRUG,other_name,progesterone,progesterone,False,False
 NCT03239561,433780877,DRUG,other_name,[18F]JNJ-64326067,jnj-64326067,False,True
 NCT00438568,433785244,DRUG,other_name,Novolin U-100,novolin u-100,False,False
 NCT01584440,433785430,DRUG,other_name,Nuedexta,nuedexta,False,False
-NCT04032626,433787473,DRUG,other_name,Lenalid,lenalid,False,False
 NCT01565343,433788340,DRUG,other_name,18F-AV-45,av-45,False,True
 NCT01565343,433788340,DRUG,other_name,Amyvid,amyvid,False,False
 NCT01565343,433788340,DRUG,other_name,florbetapir,florbetapir,False,True
 NCT00874939,433788798,DRUG,other_name,Aricept,aricept,False,False
-NCT03860935,433788894,DRUG,other_name,AG10,ag10,False,False
-NCT03860935,433788894,DRUG,other_name,ALXN2060,alxn2060,False,False
 NCT05303701,433791436,DRUG,other_name,Tertomotide 1.68mg,tertomotide,False,False
 NCT00998764,433796379,DRUG,other_name,AAB-001,aab-001,False,False
 NCT02880956,433799464,DRUG,other_name,Tilavonemab,tilavonemab,False,False
 NCT05122598,433800133,DRUG,other_name,COT with olfactory stimulants,cot with olfactory stimulants,False,False
-NCT01029132,433168461,DRUG,other_name,galantamine-reminyl,galantamine-reminyl,False,False
 NCT01399125,433338557,DRUG,other_name,"ENA713, Exelon",ena713 exelon,False,False
 NCT01399125,433338558,DRUG,other_name,"ENA713, Exelon",ena713 exelon,False,False
 NCT02787746,433342353,DRUG,other_name,Aricept,aricept,False,False
@@ -3598,10 +3231,6 @@ NCT03322462,433348312,DRUG,other_name,18F-AV-1451,av-1451,False,True
 NCT03322462,433348312,DRUG,other_name,[F-18]T807,t807,False,True
 NCT02795780,433351306,DRUG,other_name,T807,t807,False,False
 NCT02795780,433351306,DRUG,other_name,18F-AV-1451,av-1451,False,True
-NCT02267057,433352358,DRUG,other_name,Paracet (Weifa),paracet,False,False
-NCT02267057,433352358,DRUG,other_name,Paracet (Weifa),weifa,False,False
-NCT02267057,433352359,DRUG,other_name,Norspan (Mundipharma),norspan,False,False
-NCT02267057,433352359,DRUG,other_name,Norspan (Mundipharma),mundipharma,False,False
 NCT03467477,433354190,DRUG,other_name,18F-AV-1451,av-1451,False,True
 NCT03467477,433354190,DRUG,other_name,[F-18]T807,t807,False,True
 NCT03467477,433354190,DRUG,other_name,LY3191748,ly3191748,False,False
@@ -3642,10 +3271,6 @@ NCT06556966,433808284,DRUG,other_name,LPM787000048 Maleate sustained-release tab
 NCT02029547,433589431,DRUG,other_name,Florbetapir F 18,florbetapir f 18,False,True
 NCT02029547,433589431,DRUG,other_name,Amyvid,amyvid,False,False
 NCT02029547,433589431,DRUG,other_name,18F-AV-45,av-45,False,True
-NCT00177671,433590288,DRUG,other_name,Lexapro,lexapro,False,False
-NCT00177671,433590289,DRUG,other_name,aricept,aricept,False,False
-NCT00177671,433590290,DRUG,other_name,effexor XR,effexor,False,False
-NCT00177671,433590292,DRUG,other_name,cymbalta,cymbalta,False,False
 NCT00857415,433812844,DRUG,other_name,18F-AV-45,av-45,False,True
 NCT00857415,433812844,DRUG,other_name,Amyvid,amyvid,False,False
 NCT00322153,433812894,DRUG,other_name,Namenda XR,namenda,False,False
