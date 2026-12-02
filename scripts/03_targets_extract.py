@@ -8,8 +8,8 @@ Run from the repo root:  python scripts/03_targets_extract.py
 Outputs (in data/processed/):
   chembl_alz_indications.csv      drugs ChEMBL links to Alzheimer's, with max phase
   chembl_targets.csv              one row per target (loads into the target table)
-  chembl_mechanisms_suggested.csv mechanisms with an auto-suggested class
-                                  -> review by hand, save as chembl_mechanisms.csv
+  chembl_mechanisms.csv           mechanisms with their class (keyword rules +
+                                  MANUAL_CLASS overrides); loads into drug_mechanism
 """
 import os
 import pandas as pd
@@ -65,6 +65,23 @@ CLASS_RULES = [
         "bacterial", "reverse transcriptase", "lanosterol", "cytochrome p450 51",
         "envelope glycoprotein"]),
 ]
+# Riana's hand-review decisions, keyed by molecule ChEMBL ID. These override the
+# keyword suggestion, so a rerun never loses them. Anything not listed here
+# keeps its keyword suggestion (or "Other").
+MANUAL_CLASS = {
+    "CHEMBL1201599": "Anti-inflammatory / immune",        # immunoglobulin replacement
+    "CHEMBL5314888": "Anti-inflammatory / immune",        # enhanced NK cells
+    "CHEMBL4650397": "Anti-inflammatory / immune",        # GV-971 (sodium oligomannate)
+    "CHEMBL4650230": "Anti-amyloid",                      # filamin-A modulator (simufilam)
+    "CHEMBL3989929": "Anti-amyloid",                      # RAGE antagonist (azeliragon)
+    "CHEMBL3707328": "Other neurotransmitter / synaptic", # CGRP inhibitor
+    "CHEMBL141":     "Anti-infective",                    # lamivudine
+    "CHEMBL2109219": "Anti-infective",                    # pertussis vaccine
+    "CHEMBL2108875": "Anti-infective",                    # tetanus toxoid
+    "CHEMBL542541":  "Vascular",                          # hydralazine
+    "CHEMBL1200711": "Metabolic",                         # omega-3 acid ethyl esters
+    "CHEMBL2095209": "Metabolic",                         # icosapent ethyl
+}
 DEFAULT_CLASS = "Other"
 
 
@@ -102,10 +119,14 @@ for path, column in SAMANTHA_MATCHES:
 ids = sorted(ids)
 
 # 3. Mechanisms of action
-mech = fetch_in(new_client.mechanism, "molecule_chembl_id", ids)
-mech = mech[["molecule_chembl_id", "mechanism_of_action",
-             "action_type", "target_chembl_id"]].drop_duplicates()
-print(f"{len(mech)} mechanism rows for {mech['molecule_chembl_id'].nunique()} drugs")
+# ChEMBL sometimes records a mechanism on a salt form (e.g. donepezil
+# hydrochloride) instead of the parent drug, so look up by both IDs.
+MECH_COLS = ["molecule_chembl_id", "parent_molecule_chembl_id",
+             "mechanism_of_action", "action_type", "target_chembl_id"]
+frames = [fetch_in(new_client.mechanism, "molecule_chembl_id", ids),
+          fetch_in(new_client.mechanism, "parent_molecule_chembl_id", ids)]
+mech = pd.concat([f for f in frames if not f.empty], ignore_index=True)
+mech = mech.reindex(columns=MECH_COLS).drop_duplicates()
 
 # 4. Targets
 target_ids = sorted(mech["target_chembl_id"].dropna().unique())
@@ -115,13 +136,34 @@ targets = targets[["target_chembl_id", "pref_name",
 targets.to_csv(f"{OUT_DIR}/chembl_targets.csv", index=False)
 print(f"{len(targets)} targets")
 
-# 5. Suggest a mechanism class for each row, for hand review
+# 5. Classify: keyword suggestion, then Riana's manual decisions on top
 out = mech.merge(
     targets[["target_chembl_id", "pref_name"]].rename(columns={"pref_name": "target_name"}),
     on="target_chembl_id", how="left",
 ).fillna("")
 out["suggested_class"] = out.apply(suggest_class, axis=1)
-out["mechanism_class"] = out["suggested_class"]  # edit this column by hand
-out.to_csv(f"{OUT_DIR}/chembl_mechanisms_suggested.csv", index=False)
-print(out["suggested_class"].value_counts().to_string())
-print("\nReview mechanism_class by hand, then save as chembl_mechanisms.csv")
+
+
+def final_class(row):
+    for key in (row["molecule_chembl_id"], row["parent_molecule_chembl_id"]):
+        if key in MANUAL_CLASS:
+            return MANUAL_CLASS[key]
+    return row["suggested_class"]
+
+
+out["mechanism_class"] = out.apply(final_class, axis=1)
+
+# 6. List every mechanism under both the molecule's own ID and its parent's ID,
+# so it joins to the drug table whichever form Samantha matched.
+keep = ["molecule_chembl_id", "mechanism_of_action", "action_type",
+        "target_chembl_id", "target_name", "suggested_class", "mechanism_class"]
+as_parent = out.assign(molecule_chembl_id=out["parent_molecule_chembl_id"])
+final = pd.concat([out[keep], as_parent[keep]], ignore_index=True)
+final = final[final["molecule_chembl_id"] != ""].drop_duplicates()
+
+final.to_csv(f"{OUT_DIR}/chembl_mechanisms.csv", index=False)
+print(f"{len(final)} mechanism rows for {final['molecule_chembl_id'].nunique()} drug IDs")
+print(final.drop_duplicates(subset=["molecule_chembl_id", "mechanism_of_action"])
+      ["mechanism_class"].value_counts().to_string())
+print(f"\nWrote {OUT_DIR}/chembl_mechanisms.csv (no hand editing needed;"
+      " change MANUAL_CLASS to adjust categories)")
