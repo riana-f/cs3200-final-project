@@ -1,49 +1,49 @@
 nct_id,overall_status,why_stopped,suggested_category,manual_category
 NCT00667810,TERMINATED,"The study was terminated on August 6, 2012, because 2 large Phase 3 studies showed no clinical benefit. This decision was not based on any new safety concerns.",Safety,
 NCT01125683,TERMINATED,Poor recruitment.,Low enrollment,
-NCT01211782,WITHDRAWN,Study never started. Study was redesgined.,Other/unclear,
+NCT01211782,WITHDRAWN,Study never started. Study was redesgined.,Other/unclear,Study redesigned/replaced
 NCT03919162,TERMINATED,It has been made the strategic decision to terminate the study. This decision to terminate the study early is not being made for safety reasons.,Safety,
-NCT02263235,TERMINATED,end of the inclusion period,Other/unclear,
+NCT02263235,TERMINATED,end of the inclusion period,Other/unclear,Low enrollment
 NCT05986721,WITHDRAWN,Sponsor decision,Sponsor/business decision,
-NCT01815112,TERMINATED,Administrative re-organization of the department. Referent physician left the hospital.,Other/unclear,
+NCT01815112,TERMINATED,Administrative re-organization of the department. Referent physician left the hospital.,Other/unclear,Investigator/site issue
 NCT02912169,WITHDRAWN,company dissolved,Sponsor/business decision,
 NCT01970150,TERMINATED,1. New data from a published trial requires substantial change in study protocol~2. no funding available to carry the study further,Funding,
 NCT04339413,TERMINATED,Decision to terminate development of Gantenerumab for treatment of prodromal/mild/early stage Alzheimer's disease following results of a pre-planned analysis of the safety and efficacy of Gant in Graduate I/&II (WN29922/WN39658).,Safety,
 NCT05670912,TERMINATED,"Due to the inability to complete subject enrollment and follow-up as originally scheduled, coupled with funding shortages and overall strategic adjustments from the sponsor, the study was terminated on November 12, 2024.",Low enrollment,
 NCT01900665,TERMINATED,Solanezumab did not meet the study's primary endpoint.,Lack of efficacy,
-NCT02245568,TERMINATED,This study has been terminated for administrative reasons only.,Other/unclear,
+NCT02245568,TERMINATED,This study has been terminated for administrative reasons only.,Other/unclear,Administrative/regulatory
 NCT03056495,TERMINATED,Insufficient Recruitment,Low enrollment,
 NCT02284906,TERMINATED,Lack of efficacy of the drug; no safety concern,Safety,
 NCT01887899,WITHDRAWN,Not funded,Funding,
-NCT02864303,TERMINATED,end of the inclusion period,Other/unclear,
+NCT02864303,TERMINATED,end of the inclusion period,Other/unclear,Low enrollment
 NCT01561430,TERMINATED,Study terminated due to abnormal liver biochemical tests in some participants.,Low enrollment,
-NCT03047694,TERMINATED,Lack of inclusion,Other/unclear,
+NCT03047694,TERMINATED,Lack of inclusion,Other/unclear,Low enrollment
 NCT06622135,TERMINATED,Lack of Funding,Funding,
 NCT03484143,SUSPENDED,Recruitment has been too slow. We are considering some changes to the protocol.,Low enrollment,
 NCT01362686,TERMINATED,Low study accrual caused the study to be ended early.,Low enrollment,
-NCT02221947,TERMINATED,"Part 2 of study replaced by NTRP-101-202, assessing 3 doses of bryostatin.",Other/unclear,
+NCT02221947,TERMINATED,"Part 2 of study replaced by NTRP-101-202, assessing 3 doses of bryostatin.",Other/unclear,Study redesigned/replaced
 NCT03444870,TERMINATED,Decision to terminate development of Gantenerumab for treatment of prodromal/mild/early-stage Alzheimer's disease following results of a pre-planned analysis of the safety and efficacy of Gant in Graduate I/&II (WN29922/WN39658).,Safety,
-NCT02791191,TERMINATED,Low likelihood of identifying a statistically significant treatment effect.,Other/unclear,
+NCT02791191,TERMINATED,Low likelihood of identifying a statistically significant treatment effect.,Other/unclear,Lack of efficacy
 NCT06185543,TERMINATED,Company will improve study desig,Sponsor/business decision,
 NCT02263287,TERMINATED,recruitment problems,Low enrollment,
 NCT02741505,WITHDRAWN,Funding was not obtained,Funding,
 NCT05026177,TERMINATED,Sponsor decision,Sponsor/business decision,
 NCT01127633,TERMINATED,Solanezumab did not meet the primary endpoint in study H8A-MC-LZAX.,Lack of efficacy,
-NCT00380276,TERMINATED,Myriad has discontinued the development of Flurizan.,Other/unclear,
+NCT00380276,TERMINATED,Myriad has discontinued the development of Flurizan.,Other/unclear,Sponsor/business decision
 NCT04812769,WITHDRAWN,Principal Investigator is taking a leave of absence. Study terminated.,Investigator/site issue,
-NCT02246075,WITHDRAWN,Forum has decided not to proceed with this study at this time.,Other/unclear,
-NCT04187547,WITHDRAWN,Study replaced with a new study,Other/unclear,
-NCT03204604,WITHDRAWN,Unable to obtain intervention materials,Other/unclear,
-NCT03991624,TERMINATED,Challenges in inclusion,Other/unclear,
+NCT02246075,WITHDRAWN,Forum has decided not to proceed with this study at this time.,Other/unclear,Sponsor/business decision
+NCT04187547,WITHDRAWN,Study replaced with a new study,Other/unclear,Study redesigned/replaced
+NCT03204604,WITHDRAWN,Unable to obtain intervention materials,Other/unclear,Drug/material supply
+NCT03991624,TERMINATED,Challenges in inclusion,Other/unclear,Low enrollment
 NCT03790774,TERMINATED,"Due to COVID-19 concerns and restrictions in our at-risk population, interactions were halted.",COVID-19,
 NCT05256134,TERMINATED,Decision to terminate development of gantenerumab for treatment of people at risk for or at earliest stages of Alzheimer disease (AD) following results of a pre-planned analysis of safety /& efficacy of gantenerumab in Graduate I/&II (WN29922/WN39658).,Safety,
-NCT00544453,TERMINATED,Preliminary data showed /[123I/] MNI-308 not a useful tool in detection of AD.,Other/unclear,
+NCT00544453,TERMINATED,Preliminary data showed /[123I/] MNI-308 not a useful tool in detection of AD.,Other/unclear,Lack of efficacy
 NCT03639987,TERMINATED,Study was discontinued based on futility analysis conducted on Phase 3 trials (NCT02477800 and NCT02484547) and not based on safety concerns.,Safety,
 NCT02063269,TERMINATED,The study drug could not be reliably supplied and can no longer be prescribed; the study was terminated early with 33 participants completed.,Low enrollment,
 NCT04019665,WITHDRAWN,no participants enrolled,Low enrollment,
 NCT03814382,TERMINATED,Termination of study funding,Funding,
-NCT03531710,TERMINATED,United Neuroscience has decided to terminate V203-AD-EXT study based on a treatment assignment error,Other/unclear,
-NCT06135051,TERMINATED,IRB administrative closure,Other/unclear,
+NCT03531710,TERMINATED,United Neuroscience has decided to terminate V203-AD-EXT study based on a treatment assignment error,Other/unclear,Administrative/regulatory
+NCT06135051,TERMINATED,IRB administrative closure,Other/unclear,Administrative/regulatory
 NCT01072812,TERMINATED,Business decision based on funding,Funding,
 NCT03472183,WITHDRAWN,no patients included,Low enrollment,
 NCT03641768,WITHDRAWN,Funding not received,Funding,
@@ -60,14 +60,14 @@ NCT00165750,TERMINATED,Lack of patients to enroll.,Low enrollment,
 NCT04759365,TERMINATED,"Delays with sites, identifying/enrolling patients, impact of COVID, staffing, and duration",COVID-19,
 NCT04311515,TERMINATED,Samus Therapeutics company closure,Sponsor/business decision,
 NCT01066546,TERMINATED,See termination reason in detailed description.,Other/unclear,
-NCT02327182,TERMINATED,This study was terminated due to the benefit-risk balance of MT-4666.,Other/unclear,
-NCT05476783,TERMINATED,Resource Constraints,Other/unclear,
+NCT02327182,TERMINATED,This study was terminated due to the benefit-risk balance of MT-4666.,Other/unclear,Lack of efficacy
+NCT05476783,TERMINATED,Resource Constraints,Other/unclear,Funding
 NCT00649220,TERMINATED,Study terminated due to too slow enrollment,Low enrollment,
 NCT03393546,TERMINATED,PI resigned,Investigator/site issue,
 NCT03316898,WITHDRAWN,Business decision to stop the study.,Sponsor/business decision,
-NCT03024944,WITHDRAWN,18F-THK5351 was reported non-specific binding of MAO receptors.,Other/unclear,
+NCT03024944,WITHDRAWN,18F-THK5351 was reported non-specific binding of MAO receptors.,Other/unclear,Lack of efficacy
 NCT04255329,WITHDRAWN,health context of covid-19,COVID-19,
-NCT02503501,TERMINATED,Study will not have power to show a difference between groups.,Other/unclear,
+NCT02503501,TERMINATED,Study will not have power to show a difference between groups.,Other/unclear,Lack of efficacy
 NCT02670083,TERMINATED,"This study was discontinued due to an interim analysis in this study, which indicated that Crenezumab was unlikely to meet its primary endpoint.",Lack of efficacy,
 NCT06721156,TERMINATED,Termination Notes: Business reason,Sponsor/business decision,
 NCT01883648,TERMINATED,Funding limitations and enrollment was too low.,Low enrollment,
@@ -75,10 +75,10 @@ NCT02500784,WITHDRAWN,"Funding ran out before study started, prior PI left insti
 NCT01082965,TERMINATED,The study was terminated because of slow enrollment. The decision to terminate the trial was not based on any safety or efficacy concerns.,Safety,
 NCT03668405,TERMINATED,New data: The study was terminated based on new efficacy data from another study,Lack of efficacy,
 NCT00160147,TERMINATED,The study was discontinued prematurely on 25 February 2008 due to slow enrollment,Low enrollment,
-NCT02149017,TERMINATED,SNUH-NM-333 ligand effect was judged to be insufficient.,Other/unclear,
+NCT02149017,TERMINATED,SNUH-NM-333 ligand effect was judged to be insufficient.,Other/unclear,Lack of efficacy
 NCT07214194,WITHDRAWN,Funding for this study was not received and so the study was not initiated.,Funding,
 NCT03748303,TERMINATED,Study interrupted by COVID-19 pandemic and could not be restarted at current location. Study investigators determined that relocating and continuing the study under its original scope was not feasible given preliminary results from IM injections.,COVID-19,
-NCT05006599,WITHDRAWN,protocol being rewritten and submitted as new study,Other/unclear,
+NCT05006599,WITHDRAWN,protocol being rewritten and submitted as new study,Other/unclear,Study redesigned/replaced
 NCT03491150,TERMINATED,"This study was discontinued due to an interim analysis in the BN29552 study, which indicated that Crenezumab was unlikely to meet its primary endpoint.",Lack of efficacy,
 NCT00605046,TERMINATED,Scans showed no visual difference between affected subjects /& healthy volunteers,Low enrollment,
 NCT06677203,TERMINATED,Strategic decision,Sponsor/business decision,
@@ -86,7 +86,7 @@ NCT03712787,TERMINATED,Discontinued because of lack of efficacy in the parent st
 NCT05267535,TERMINATED,Treatment with 20 mg piromelatine did not demonstrate efficacy over treatment with placebo based on analysis with the ADAS-Cog 14 subscale and with other cognitive and neuropsychiatric parameters.,Lack of efficacy,
 NCT06391853,WITHDRAWN,Not realisable on time planned and with the academic funds,Funding,
 NCT01181921,TERMINATED,The recruitment rate was very low (one screening failure and one early withdrawal patient),Low enrollment,
-NCT02166827,TERMINATED,Administrative decision,Other/unclear,
+NCT02166827,TERMINATED,Administrative decision,Other/unclear,Administrative/regulatory
 NCT03443973,TERMINATED,Decision to terminate development of Gantenerumab for treatment of prodromal/mild/early stage Alzheimer's disease following results of a pre-planned analysis of the safety and efficacy of Gant in Graduate I/&II (WN29922/WN39658).,Safety,
 NCT02874820,TERMINATED,Patient recruitment issues.,Low enrollment,
 NCT06257563,WITHDRAWN,We are withdrawing our study due to regulatory requirements from our funding source.,Funding,
@@ -101,29 +101,29 @@ NCT02586909,TERMINATED,Intepirdine did't meet primary efficacy endpoints in lead
 NCT03342326,TERMINATED,failure to recruit,Low enrollment,
 NCT04514328,WITHDRAWN,the study never opened for pandemic reasons,COVID-19,
 NCT03179501,TERMINATED,Poor recruitment,Low enrollment,
-NCT05921929,WITHDRAWN,a new trial should be designed,Other/unclear,
+NCT05921929,WITHDRAWN,a new trial should be designed,Other/unclear,Study redesigned/replaced
 NCT00996918,TERMINATED,"The study was terminated on August 6, 2012, because 2 large Phase 3 studies showed no clinical benefit. This decision was not based on any new safety concerns.",Safety,
 NCT02260141,TERMINATED,unable to get adequate enrollment,Low enrollment,
 NCT03371420,TERMINATED,Company has ceased operations,Sponsor/business decision,
 NCT03307993,TERMINATED,The study was terminated for strategic reasons.,Sponsor/business decision,
-NCT04678453,TERMINATED,The study was terminated after completing the dose escalation portion of the study. The expansion cohort was not initiated to conduct a global trial based on the approved US IND using a new manufacturing process.,Other/unclear,
-NCT00550420,TERMINATED,Based on preliminary parent study results,Other/unclear,
+NCT04678453,TERMINATED,The study was terminated after completing the dose escalation portion of the study. The expansion cohort was not initiated to conduct a global trial based on the approved US IND using a new manufacturing process.,Other/unclear,Sponsor/business decision
+NCT00550420,TERMINATED,Based on preliminary parent study results,Other/unclear,Lack of efficacy
 NCT02319681,WITHDRAWN,PI relocated to UNCP; Study is not being transferred,Investigator/site issue,
 NCT00334568,TERMINATED,Slow recruitment,Low enrollment,
 NCT02769000,TERMINATED,"The study was suspended in March of 2020 due to COVID. Rather than reopen the study, the decision was made to terminate it in July of 2021.",COVID-19,
 NCT04795466,TERMINATED,Terminated by Sponsor,Sponsor/business decision,
-NCT00602680,TERMINATED,Insufficient expected benefit risk,Other/unclear,
-NCT02769065,TERMINATED,Terminated prematurely as data from cohort no longer needed due to indication change.,Other/unclear,
-NCT06220292,WITHDRAWN,ethical issues,Other/unclear,
-NCT01001637,TERMINATED,lack of support,Other/unclear,
-NCT01676935,TERMINATED,Data obtained from the M11-427 study is not critical to the continued evaluation of ABT-126.,Other/unclear,
+NCT00602680,TERMINATED,Insufficient expected benefit risk,Other/unclear,Lack of efficacy
+NCT02769065,TERMINATED,Terminated prematurely as data from cohort no longer needed due to indication change.,Other/unclear,Sponsor/business decision
+NCT06220292,WITHDRAWN,ethical issues,Other/unclear,Administrative/regulatory
+NCT01001637,TERMINATED,lack of support,Other/unclear,Funding
+NCT01676935,TERMINATED,Data obtained from the M11-427 study is not critical to the continued evaluation of ABT-126.,Other/unclear,Sponsor/business decision
 NCT01454453,TERMINATED,Failure to recruit people with very late onset schizophrenia like psychosis,Low enrollment,
-NCT01924858,TERMINATED,Study objectives met so study concluded earlier than planned hence we terminated the study.,Other/unclear,
+NCT01924858,TERMINATED,Study objectives met so study concluded earlier than planned hence we terminated the study.,Other/unclear,Objectives met early
 NCT01524887,TERMINATED,The study was terminated because the first Phase 3 did not demonstrate efficacy on the co-primary endpoints. The known safety profile remained unchanged.,Safety,
 NCT02446132,TERMINATED,"The AVP-786 program was discontinued, the recruitment was stopped and all participants are no longer being examined or receiving intervention.",Low enrollment,
 NCT03324711,TERMINATED,Departure of the Principal Investigator,Investigator/site issue,
 NCT05522387,TERMINATED,Sponsor resource allocation,Sponsor/business decision,
-NCT02707978,WITHDRAWN,Problems with contracts .,Other/unclear,
+NCT02707978,WITHDRAWN,Problems with contracts .,Other/unclear,Administrative/regulatory
 NCT01832350,TERMINATED,Sponsor decided to stop study early,Sponsor/business decision,
 NCT05032482,WITHDRAWN,funding purposes,Funding,
 NCT00912288,TERMINATED,See termination reason in detailed description.,Other/unclear,
@@ -131,11 +131,11 @@ NCT03514875,WITHDRAWN,discontinued due to change in operating plans prior to stu
 NCT05310071,TERMINATED,Sponsor's Decision,Sponsor/business decision,
 NCT00369603,TERMINATED,Reduced access to AchEI medication-naive mild AD patients.,Low enrollment,
 NCT00596024,TERMINATED,Lack of enrollment,Low enrollment,
-NCT01000870,TERMINATED,Results did not show reason to continue with study,Other/unclear,
+NCT01000870,TERMINATED,Results did not show reason to continue with study,Other/unclear,Lack of efficacy
 NCT02351388,TERMINATED,failure to recruit enough number of participants,Low enrollment,
 NCT02168920,TERMINATED,It was difficult to secure enrollment of the targeted number of subjects.,Low enrollment,
 NCT01677572,TERMINATED,Study was discontinued based on futility analysis conducted on Phase 3 trials (NCT02477800 and NCT02484547) and not based on safety concerns.,Safety,
-NCT00811122,TERMINATED,A Fluorine-18 labeled version of the radiopharmaceutical (Flutemetamol) became available. This version is far superior to the Carbon-11 PiB. There is no need to make this compound available any longer.,Other/unclear,
+NCT00811122,TERMINATED,A Fluorine-18 labeled version of the radiopharmaceutical (Flutemetamol) became available. This version is far superior to the Carbon-11 PiB. There is no need to make this compound available any longer.,Other/unclear,Sponsor/business decision
 NCT00743743,WITHDRAWN,PI has left institution,Investigator/site issue,
 NCT04010175,TERMINATED,Recruitment stopped for thesis defense. It was not possible to extend the period of inclusion to achieve the patient objective,Low enrollment,
 NCT00706186,TERMINATED,"Withdrawn by Investigator, protocol in revision",Investigator/site issue,
@@ -149,38 +149,38 @@ NCT04798989,TERMINATED,Due to enrollment challenges,Low enrollment,
 NCT03052712,TERMINATED,not enough patients,Low enrollment,
 NCT00500500,TERMINATED,Inability to recruit sufficient number of patients,Low enrollment,
 NCT01137799,TERMINATED,Efficacy signals were insufficiently strong to justify recruitment of additional patients.,Lack of efficacy,
-NCT02573740,TERMINATED,Insufficient target engagement of ABT-957 (preclinical data),Other/unclear,
-NCT03062449,TERMINATED,Stability of investigational product could not be established.,Other/unclear,
+NCT02573740,TERMINATED,Insufficient target engagement of ABT-957 (preclinical data),Other/unclear,Lack of efficacy
+NCT03062449,TERMINATED,Stability of investigational product could not be established.,Other/unclear,Drug/material supply
 NCT02484547,TERMINATED,Study was discontinued based on futility analysis done and not based on safety concerns. Follow-up visits and closing out study activities are completed,Safety,
 NCT02783573,TERMINATED,"An independent assessment concluded the trial was not likely to meet the primary endpoint upon completion and therefore, trial stopped for futility.",Lack of efficacy,
 NCT04294888,TERMINATED,The study principle investigator left the institution.,Investigator/site issue,
-NCT05602727,TERMINATED,Voluntarily terminated due to benefit/risk assessment,Other/unclear,
+NCT05602727,TERMINATED,Voluntarily terminated due to benefit/risk assessment,Other/unclear,Lack of efficacy
 NCT02388152,TERMINATED,New data: The study was terminated based on new efficacy data from another study,Lack of efficacy,
 NCT00857233,TERMINATED,Please see explanation in the Detailed Description field.,Other/unclear,
 NCT01560585,TERMINATED,Adverse events in 2/3 participants; study was halted but not restarted after this due to insufficnet funds as well,Safety,
 NCT05332678,WITHDRAWN,Sponsor Decision,Sponsor/business decision,
 NCT00886951,TERMINATED,There seemed to be no uptake of the ligand in the areas of the brain expected for subjects with amyloid.,Low enrollment,
 NCT06833281,TERMINATED,patients treated on compassionate use program,Low enrollment,
-NCT03352024,WITHDRAWN,internal organizational problem and dysfunction of study material,Other/unclear,
+NCT03352024,WITHDRAWN,internal organizational problem and dysfunction of study material,Other/unclear,Administrative/regulatory
 NCT05389644,TERMINATED,Unable to fulfill recruitment goals,Low enrollment,
-NCT05478031,TERMINATED,Due to the event of repeated elevated transaminase levels in one subject - elevated ALT/AST up to 6x ULN in the absence of any other potential underlying cause - we have decided to terminate the study.,Other/unclear,
-NCT07529912,TERMINATED,This study has been transferred to the Human Research Ethics Committee of St Vincent's Hospital Melbourne.,Other/unclear,
-NCT06736509,TERMINATED,Study AXS-05-AD-305 was terminated due to completion of overall program objectives.,Other/unclear,
+NCT05478031,TERMINATED,Due to the event of repeated elevated transaminase levels in one subject - elevated ALT/AST up to 6x ULN in the absence of any other potential underlying cause - we have decided to terminate the study.,Other/unclear,Safety
+NCT07529912,TERMINATED,This study has been transferred to the Human Research Ethics Committee of St Vincent's Hospital Melbourne.,Other/unclear,Administrative/regulatory
+NCT06736509,TERMINATED,Study AXS-05-AD-305 was terminated due to completion of overall program objectives.,Other/unclear,Objectives met early
 NCT05139290,WITHDRAWN,"No participants were enrolled in the clinical trial portion. The community-engaged nature of the project required more time than anticipated, and funding was insufficient to support the implementation of the proposed intervention.",Low enrollment,
 NCT04942184,WITHDRAWN,Study was never started due to the Covid 19 pandemic.,COVID-19,
 NCT04263519,WITHDRAWN,Covid restrictions,COVID-19,
 NCT03939780,WITHDRAWN,PI moving to another institution with NIH grant relinquished.,Funding,
 NCT06673069,TERMINATED,Sponsor decision to terminate study early. Decision not based on safety concerns.,Safety,
 NCT03980730,TERMINATED,for business reasons,Sponsor/business decision,
-NCT01969123,TERMINATED,Study has been suspended due to clinical hold.,Other/unclear,
+NCT01969123,TERMINATED,Study has been suspended due to clinical hold.,Other/unclear,Administrative/regulatory
 NCT02220738,TERMINATED,Slow subject enrollment,Low enrollment,
 NCT00895895,TERMINATED,See termination reason in detailed description.,Other/unclear,
-NCT01969136,TERMINATED,Study has been suspended due to clinical hold.,Other/unclear,
+NCT01969136,TERMINATED,Study has been suspended due to clinical hold.,Other/unclear,Administrative/regulatory
 NCT02288000,TERMINATED,sponsor decision,Sponsor/business decision,
 NCT02899403,TERMINATED,sponsor decision COVID,COVID-19,
 NCT04886063,TERMINATED,"ATH-1017-AD-0203 was terminated after the Ph2/3 parent trial (LIFT-AD; NCT04488419) did not meet its primary endpoint, the GST score.",Lack of efficacy,
 NCT03721042,TERMINATED,no PI to continue the study,Investigator/site issue,
-NCT01690195,TERMINATED,Data obtained from the M11-428 study is not critical to the continued evaluation of ABT-126.,Other/unclear,
+NCT01690195,TERMINATED,Data obtained from the M11-428 study is not critical to the continued evaluation of ABT-126.,Other/unclear,Sponsor/business decision
 NCT06304883,TERMINATED,Sponsor business decision,Sponsor/business decision,
 NCT06619795,TERMINATED,The study was interrupted before reaching the planned sample size due to the SARS-CoV-2 pandemic.,COVID-19,
 NCT02638519,TERMINATED,Unable to reach the target enrollment of 40 participants with Alzheimer's disease.,Low enrollment,
@@ -191,100 +191,100 @@ NCT02614131,TERMINATED,New data suggests that insufficient target engagement wou
 NCT04205539,WITHDRAWN,Pending COVID-19 pandemic,COVID-19,
 NCT02343757,TERMINATED,Not enough patient enrollment,Low enrollment,
 NCT04064021,WITHDRAWN,due to covid19 pandemic,COVID-19,
-NCT02884492,TERMINATED,Stopped due to published data regarding THK-5351 non-specificity in Tau imaging,Other/unclear,
+NCT02884492,TERMINATED,Stopped due to published data regarding THK-5351 non-specificity in Tau imaging,Other/unclear,Lack of efficacy
 NCT02359864,TERMINATED,Staffing and budget limitations. Administrative decision to halt enrollment due to coronavirus-19 (COVID) pandemic,COVID-19,
 NCT04482036,TERMINATED,"The Principle Investigator changed careers and relinquished their NIA funded career development award, which funded the MOMENT Study. Career development awards are not transferable. Thus, the study was terminated prematurely.",Funding,
 NCT03672474,TERMINATED,Covid19 sanitary crisis,COVID-19,
 NCT02521558,TERMINATED,Enrollment was halted early because of low adherence to the intervention.,Low enrollment,
 NCT05028114,TERMINATED,"Part 1 was completed, Part 2 and Part 3 of the study were not conducted under this study protocol due to subject recruitment difficulty.",Low enrollment,
-NCT02664571,WITHDRAWN,experimental drug prohibited by the ANSM (French competent authority),Other/unclear,
+NCT02664571,WITHDRAWN,experimental drug prohibited by the ANSM (French competent authority),Other/unclear,Administrative/regulatory
 NCT06524817,WITHDRAWN,The study was terminated due to funding constraints and resource limitations that made further recruitment and continuation unfeasible.,Low enrollment,
 NCT02245737,TERMINATED,"An independent assessment concluded the trial was not likely to meet the primary endpoint upon completion and therefore, trial stopped for futility",Lack of efficacy,
-NCT00612872,TERMINATED,Results did not show reason to continue with study.,Other/unclear,
+NCT00612872,TERMINATED,Results did not show reason to continue with study.,Other/unclear,Lack of efficacy
 NCT03114657,TERMINATED,"This study was discontinued due to an interim analysis in the BN29552 study, which indicated that Crenezumab was unlikely to meet its primary endpoint.",Lack of efficacy,
 NCT03752294,WITHDRAWN,Investigator left institution,Investigator/site issue,
-NCT01978327,TERMINATED,"Given the strength of CYP3A4 inhibition observed in Cohort 1, there is no rationale to investigate higher doses of GSK2647544 in the following two cohorts",Other/unclear,
+NCT01978327,TERMINATED,"Given the strength of CYP3A4 inhibition observed in Cohort 1, there is no rationale to investigate higher doses of GSK2647544 in the following two cohorts",Other/unclear,Safety
 NCT06169826,WITHDRAWN,withdrawn by the PI,Investigator/site issue,
-NCT00968097,TERMINATED,Early Phase I study of /[123I/]MNI-340 did not evidence as marker of disease,Other/unclear,
-NCT00679627,TERMINATED,"Due to a pre-specified imbalance of deaths between treatment groups, the DSMB recommended early termination of the trial",Other/unclear,
-NCT01669876,TERMINATED,Administrative status of active ingredient anatabine,Other/unclear,
+NCT00968097,TERMINATED,Early Phase I study of /[123I/]MNI-340 did not evidence as marker of disease,Other/unclear,Lack of efficacy
+NCT00679627,TERMINATED,"Due to a pre-specified imbalance of deaths between treatment groups, the DSMB recommended early termination of the trial",Other/unclear,Safety
+NCT01669876,TERMINATED,Administrative status of active ingredient anatabine,Other/unclear,Administrative/regulatory
 NCT04440891,WITHDRAWN,Difficulty with recruitment due to Covid. 3 subjects consented but did not start any study procedures or participate in the study.,COVID-19,
 NCT02085265,TERMINATED,Lack of recruitment.,Low enrollment,
 NCT03858283,TERMINATED,"Due to the COVID pandemic, the lockdown in Spain began on 14 March 2020 and after two years we continue with contagion prevention measures that have not made it possible to implement face-to-face mindfulness courses or to evaluate participants.",COVID-19,
-NCT05497817,WITHDRAWN,Study withdrawn and being modified under another protocol,Other/unclear,
+NCT05497817,WITHDRAWN,Study withdrawn and being modified under another protocol,Other/unclear,Study redesigned/replaced
 NCT01931566,TERMINATED,Lack of efficacy of the drug; no safety concern,Safety,
 NCT02080364,TERMINATED,Not due to safety but due to a lack of efficacy at the 5 mg azeliragon dose.,Safety,
 NCT03935568,TERMINATED,Company ceased operations,Sponsor/business decision,
 NCT02467413,WITHDRAWN,The study was withdrawn before participants were enrolled.,Low enrollment,
 NCT03387267,TERMINATED,Study terminated due to futility,Lack of efficacy,
-NCT00870519,TERMINATED,"Assessment of data shows inadequate brain uptake, suggesting the tracer is inadequate as an imaging biomarker of brain amyloid.",Other/unclear,
-NCT04701957,TERMINATED,lake of inclusions,Other/unclear,
+NCT00870519,TERMINATED,"Assessment of data shows inadequate brain uptake, suggesting the tracer is inadequate as an imaging biomarker of brain amyloid.",Other/unclear,Lack of efficacy
+NCT04701957,TERMINATED,lake of inclusions,Other/unclear,Low enrollment
 NCT05728736,WITHDRAWN,"Study was terminated due to enrollment difficulties and the inability to obtain necessary study supplies. Five participants signed consent; however, no one was randomized. The study was officially terminated with the funding source on 10/04/2023.",Low enrollment,
 NCT06523296,TERMINATED,recruitment challenges,Low enrollment,
-NCT01255163,TERMINATED,AstraZeneca withdrew support for the study.,Other/unclear,
+NCT01255163,TERMINATED,AstraZeneca withdrew support for the study.,Other/unclear,Funding
 NCT01028911,TERMINATED,This study terminated 27Apr2010 due to slow recruitment and the need to use the existing information to determine dosing for another study.,Low enrollment,
 NCT05352763,TERMINATED,Sponsor Decision,Sponsor/business decision,
 NCT00676143,TERMINATED,"The study was terminated on August 6, 2012, because 2 large Phase 3 studies showed no clinical benefit. This decision was not based on any new safety concerns.",Safety,
 NCT05453539,TERMINATED,"A temperature excursion occurred at the drug supplier's storage facility, which led to the loss of a significant portion of the IMP stock. Consequently, there is not enough IMP available to support continued recruitment",Low enrollment,
-NCT00322036,TERMINATED,Myriad has discontinued the development of Flurizan.,Other/unclear,
+NCT00322036,TERMINATED,Myriad has discontinued the development of Flurizan.,Other/unclear,Sponsor/business decision
 NCT03274817,TERMINATED,Insufficient Enrollment,Low enrollment,
 NCT06079190,TERMINATED,The study was terminated early due to meeting pre-specified efficacy futility criteria at planned interim analysis.,Lack of efficacy,
 NCT05575076,TERMINATED,sponsor decision,Sponsor/business decision,
 NCT00939783,TERMINATED,See termination reason in detailed description.,Other/unclear,
-NCT06217146,TERMINATED,Part I: Open-label was completed.,Other/unclear,
+NCT06217146,TERMINATED,Part I: Open-label was completed.,Other/unclear,Objectives met early
 NCT06804837,TERMINATED,Insufficient funding,Funding,
 NCT03132272,TERMINATED,"slow recruiting, difficulties in finding eligible patients",Low enrollment,
 NCT04241068,TERMINATED,Sponsor's Decision,Sponsor/business decision,
-NCT00657813,TERMINATED,Data did not evidence /[123I/]MNI-330 as a useful tool in the detection of AD.,Other/unclear,
+NCT00657813,TERMINATED,Data did not evidence /[123I/]MNI-330 as a useful tool in the detection of AD.,Other/unclear,Lack of efficacy
 NCT00998764,TERMINATED,"The study was terminated on August 6, 2012, because 2 large Phase 3 studies showed no clinical benefit. This decision was not based on any new safety concerns.",Safety,
 NCT03149380,WITHDRAWN,PI withdrawn,Investigator/site issue,
 NCT01712074,TERMINATED,"The study was terminated October 23, 2015 as pre-specified, interim analysis futility criteria were met. The termination was not due to safety concerns.",Safety,
 NCT03044249,TERMINATED,Statistical futility; totality of evidence suggests study unlikely to meet endpoint,Lack of efficacy,
 NCT04571502,TERMINATED,low enrollment,Low enrollment,
-NCT00490568,TERMINATED,Based on preliminary parent study results,Other/unclear,
+NCT00490568,TERMINATED,Based on preliminary parent study results,Other/unclear,Lack of efficacy
 NCT00704782,TERMINATED,The study was halted after a Phase 3 study of dimebon failed to show efficacy.,Lack of efficacy,
 NCT06424236,TERMINATED,DIAN-TU announced the discontinuation of the DIAN-TU-001 OLE based on the status of the drug program and findings from an interim efficacy analysis and.,Lack of efficacy,
-NCT04327778,WITHDRAWN,Impossible d'inclure un premier patient,Other/unclear,
-NCT02004392,TERMINATED,Study has been suspended due to clinical hold.,Other/unclear,
+NCT04327778,WITHDRAWN,Impossible d'inclure un premier patient,Other/unclear,Low enrollment
+NCT02004392,TERMINATED,Study has been suspended due to clinical hold.,Other/unclear,Administrative/regulatory
 NCT04282798,WITHDRAWN,COVID delay and subsequent unavailability of staff.,COVID-19,
 NCT06856681,WITHDRAWN,sponsor decision to cancel project before enrollment.,Low enrollment,
 NCT01736579,TERMINATED,The study was terminated because the first Phase 3 did not demonstrate efficacy on the co-primary endpoints. The known safety profile remained unchanged.,Safety,
-NCT05402423,WITHDRAWN,It was not possible to acquire the medical device,Other/unclear,
+NCT05402423,WITHDRAWN,It was not possible to acquire the medical device,Other/unclear,Drug/material supply
 NCT02322021,TERMINATED,This study was terminated early by the sponsor on the recommendation of an independent data safety monitoring board following review of unblinded data from the Phase 3 studies E2609-G000-301 (NCT02956486) and E2609-G000-302 (NCT03036280).,Safety,
 NCT01689948,TERMINATED,difficulties of recruitment,Low enrollment,
 NCT00711204,WITHDRAWN,No patients were enrolled in the study.,Low enrollment,
 NCT03819699,TERMINATED,New data: The study was terminated based on new efficacy data from another study,Lack of efficacy,
 NCT03289143,TERMINATED,Study was terminated during Open Label Extension period because analyses of placebo-controlled Blinded portion of study did not show any evidence of clinical efficacy or modulation of accumulation of tau PET signal at any of the doses studied.,Lack of efficacy,
-NCT04619420,TERMINATED,Posdinemab did not achieve statistical significance in slowing clinical decline,Other/unclear,
-NCT07429591,SUSPENDED,Study paused per IRB request.,Other/unclear,
+NCT04619420,TERMINATED,Posdinemab did not achieve statistical significance in slowing clinical decline,Other/unclear,Lack of efficacy
+NCT07429591,SUSPENDED,Study paused per IRB request.,Other/unclear,Administrative/regulatory
 NCT03757910,TERMINATED,Difficulty recruiting due to the COVID-19 pandemic and end of funding,COVID-19,
 NCT01782248,TERMINATED,recruitment difficulties,Low enrollment,
 NCT00605059,TERMINATED,Scans showed no visual difference between affected subjects /& healthy volunteers,Low enrollment,
 NCT00884533,WITHDRAWN,The whole project was terminated,Other/unclear,
 NCT03131453,TERMINATED,The study was terminated due to safety issues.,Safety,
-NCT01723488,TERMINATED,Study was terminated in anticipation of transfer of ownership to Avid Radiopharmaceuticals.,Other/unclear,
-NCT03635879,WITHDRAWN,Study redesign,Other/unclear,
+NCT01723488,TERMINATED,Study was terminated in anticipation of transfer of ownership to Avid Radiopharmaceuticals.,Other/unclear,Sponsor/business decision
+NCT03635879,WITHDRAWN,Study redesign,Other/unclear,Study redesigned/replaced
 NCT04614532,TERMINATED,Reduced recruitment potential for study participants.,Low enrollment,
 NCT03227185,TERMINATED,No patients populations included ==/> could not be recruited in meaningful numbers to allow conclusions.,Low enrollment,
 NCT02844855,TERMINATED,failure to recruit 83/99,Low enrollment,
 NCT02817906,TERMINATED,Pre-specified Interim Analysis Indicated Futility,Lack of efficacy,
 NCT04592341,TERMINATED,Decision to terminate development of Gantenerumab for treatment of prodromal/mild/early-stage Alzheimer's disease following results of a pre-planned analysis of the safety and efficacy of Gant in Graduate I/&II (WN29922/WN39658).,Safety,
-NCT04094129,WITHDRAWN,Couldn't sign the contract,Other/unclear,
+NCT04094129,WITHDRAWN,Couldn't sign the contract,Other/unclear,Administrative/regulatory
 NCT00287742,TERMINATED,A decision was made to discontinue the study due to a change in the strategic direction of the company.,Sponsor/business decision,
-NCT03256539,TERMINATED,"Unexpected closure of study components -- the digital intervention (CBT-I) was no longer accessible, and alternatives were not feasible.",Other/unclear,
+NCT03256539,TERMINATED,"Unexpected closure of study components -- the digital intervention (CBT-I) was no longer accessible, and alternatives were not feasible.",Other/unclear,Drug/material supply
 NCT03656107,TERMINATED,Covid-19 pandemic,COVID-19,
 NCT06199037,TERMINATED,"Based on the adjustment of the sponsor's R/&D strategy, it is decided to terminate this study in advance.",Sponsor/business decision,
 NCT04464564,TERMINATED,"The AVP-786 program was discontinued, the recruitment was stopped and all participants are no longer being examined or receiving intervention.",Low enrollment,
 NCT04408755,TERMINATED,"The AVP-786 program was discontinued, the recruitment was stopped and all participants are no longer being examined or receiving intervention.",Low enrollment,
 NCT05220150,TERMINATED,Poor recruitment and poor scan image quality,Low enrollment,
-NCT02626377,TERMINATED,inclusions problems,Other/unclear,
-NCT01733355,TERMINATED,Study was terminated in anticipation of transfer of ownership to Avid Radiopharmaceuticals.,Other/unclear,
+NCT02626377,TERMINATED,inclusions problems,Other/unclear,Low enrollment
+NCT01733355,TERMINATED,Study was terminated in anticipation of transfer of ownership to Avid Radiopharmaceuticals.,Other/unclear,Sponsor/business decision
 NCT06247345,TERMINATED,Study discontinued due to sponsor transition and strategic decision not to continue the protocol.,Sponsor/business decision,
 NCT02353949,TERMINATED,Insufficient Recruitment,Low enrollment,
 NCT02033941,TERMINATED,difficulty with enrollment due to pandemic.,COVID-19,
-NCT03959553,WITHDRAWN,The study was stopped due to protocol amendment and project name change.,Other/unclear,
+NCT03959553,WITHDRAWN,The study was stopped due to protocol amendment and project name change.,Other/unclear,Study redesigned/replaced
 NCT01117948,TERMINATED,Lack of Efficacy,Lack of efficacy,
 NCT01852110,TERMINATED,Stage 1 interim analysis of efficacy met the criteria for early trial termination (futility). The trial was terminated at Stage 1; did not proceed to Stage 2.,Lack of efficacy,
 NCT02760602,TERMINATED,Insufficient scientific evidence that solanezumab would likely demonstrate a meaningful benefit to participants with prodromal AD as defined by study protocol.,Low enrollment,
 NCT04520412,SUSPENDED,"The quality of study was seriously affected by the COVID-19, so it was decided to suspend the trial and restart it at the right time.",COVID-19,
-NCT01626391,TERMINATED,This study has been terminated for administrative reasons only.,Other/unclear,
+NCT01626391,TERMINATED,This study has been terminated for administrative reasons only.,Other/unclear,Administrative/regulatory

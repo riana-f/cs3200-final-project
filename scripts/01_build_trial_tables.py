@@ -114,6 +114,10 @@ CATEGORIES = [
     (7, "Investigator/site issue", ["investigator", "pi ", "site", "staff", "relocat",
                                     "left the institution"]),
     (8, "Other/unclear",           []),
+    (9,  "Administrative/regulatory", []),
+    (10, "Study redesigned/replaced", []),
+    (11, "Drug/material supply",      []),
+    (12, "Objectives met early",      []),
 ]
 NAME_TO_ID = {name: cid for cid, name, _ in CATEGORIES}
 

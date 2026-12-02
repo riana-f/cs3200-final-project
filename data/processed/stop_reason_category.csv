@@ -7,3 +7,7 @@ category_id,category_name
 6,Sponsor/business decision
 7,Investigator/site issue
 8,Other/unclear
+9,Administrative/regulatory
+10,Study redesigned/replaced
+11,Drug/material supply
+12,Objectives met early
