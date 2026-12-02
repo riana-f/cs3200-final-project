@@ -1,0 +1,299 @@
+condition_id,condition_name
+1,aberrant motor behavior in dementia
+2,acute kidney injury
+3,aggression
+4,aids dementia complex
+5,alzheimer disease
+6,alzheimer disease 10
+7,alzheimer disease 11
+8,alzheimer disease 12
+9,alzheimer disease 13
+10,alzheimer disease 14
+11,alzheimer disease 15
+12,alzheimer disease 16
+13,alzheimer disease 5
+14,alzheimer disease 6
+15,alzheimer disease 7
+16,alzheimer disease 8
+17,alzheimer disease 9
+18,alzheimer disease type 1
+19,alzheimer disease type 2
+20,alzheimer disease type 4
+21,"alzheimer disease, familial, type 3"
+22,amnesia
+23,amyloidosis
+24,amyotrophic lateral sclerosis
+25,anomia
+26,anosmia
+27,anxiety disorders
+28,"aortic aneurysm, thoracic"
+29,aphasia
+30,"aphasia, primary progressive"
+31,"apolipoprotein e, deficiency or defect of"
+32,apraxias
+33,"arrhythmias, cardiac"
+34,arthritis
+35,"arthritis, rheumatoid"
+36,asperger syndrome
+37,asthenia
+38,asthma
+39,asymptomatic diseases
+40,atherosclerosis
+41,atrophy
+42,autism spectrum disorder
+43,autistic disorder
+44,autoimmune diseases
+45,behavior
+46,behavioral symptoms
+47,bilateral vestibulopathy
+48,bipolar disorder
+49,body weight
+50,brain concussion
+51,brain diseases
+52,"brain diseases, metabolic"
+53,brain injuries
+54,"brain injuries, traumatic"
+55,brain ischemia
+56,brain neoplasms
+57,breast neoplasms
+58,"bronchitis, chronic"
+59,butyrylcholinesterase deficiency
+60,cadasil
+61,cancer pain
+62,cardiomyopathies
+63,cardiovascular diseases
+64,caregiver burden
+65,carotid stenosis
+66,cataract
+67,central nervous system diseases
+68,cerebral amyloid angiopathy
+69,cerebral hemorrhage
+70,cerebral infarction
+71,cerebrovascular disorders
+72,"child development disorders, pervasive"
+73,chronic disease
+74,chronic pain
+75,chronic traumatic encephalopathy
+76,chronobiology disorders
+77,cognition disorders
+78,cognitive dysfunction
+79,coitus
+80,"colitis, ulcerative"
+81,colorectal neoplasms
+82,combat disorders
+83,communication
+84,communication disorders
+85,confusion
+86,constipation
+87,coronary artery disease
+88,corticobasal degeneration
+89,covid-19
+90,craniocerebral trauma
+91,creutzfeldt-jakob syndrome
+92,critical illness
+93,crohn disease
+94,cyclopia sequence
+95,deafness
+96,death
+97,deglutition disorders
+98,delirium
+99,delusions
+100,dementia
+101,"dementia, multi-infarct"
+102,"dementia, vascular"
+103,"demyelinating autoimmune diseases, cns"
+104,demyelinating diseases
+105,depression
+106,depressive disorder
+107,"depressive disorder, major"
+108,"depressive disorder, treatment-resistant"
+109,diabetes mellitus
+110,"diabetes mellitus, type 2"
+111,diabetic neuropathies
+112,disease
+113,disease susceptibility
+114,disorders of excessive somnolence
+115,diverticulum
+116,down syndrome
+117,drug resistant epilepsy
+118,dysarthria
+119,dyslipidemias
+120,dyssomnias
+121,emergence delirium
+122,emergencies
+123,epilepsy
+124,"epilepsy, tonic-clonic"
+125,erectile dysfunction
+126,fatigue
+127,fibrosis
+128,financial stress
+129,fragile x syndrome
+130,frailty
+131,frontotemporal dementia
+132,frontotemporal dementia with motor neuron disease
+133,frontotemporal lobar degeneration
+134,gastroesophageal reflux
+135,genetic predisposition to disease
+136,glucose intolerance
+137,hallucinations
+138,head and neck neoplasms
+139,health behavior
+140,health education
+141,hearing loss
+142,"hearing loss, sensorineural"
+143,heart diseases
+144,heart failure
+145,hemorrhagic stroke
+146,"hepatitis, chronic"
+147,hereditary sensory and autonomic neuropathies
+148,herpes simplex
+149,huntington disease
+150,hydrocephalus
+151,hypercholesterolemia
+152,hyperglycemia
+153,hyperlipidemias
+154,hyperphagia
+155,hypertension
+156,hypoglycemia
+157,hypogonadism
+158,"hypotension, orthostatic"
+159,idiopathic hypersomnia
+160,infections
+161,inflammation
+162,insulin resistance
+163,intellectual disability
+164,intermittent fasting
+165,intracranial arteriosclerosis
+166,intracranial hemorrhages
+167,irritable bowel syndrome
+168,"ischemic attack, transient"
+169,ischemic stroke
+170,ketosis
+171,kidney diseases
+172,"kidney failure, chronic"
+173,korsakoff syndrome
+174,lacerations
+175,language
+176,language disorders
+177,lethargy
+178,lewy body disease
+179,lewy body variant of alzheimer disease
+180,limbic-predominant age-related tdp-43 encephalopathy
+181,literacy
+182,lung diseases
+183,lymphoma
+184,"lymphoma, follicular"
+185,macular degeneration
+186,malnutrition
+187,marijuana abuse
+188,medication adherence
+189,memory disorders
+190,mental disorders
+191,metabolic diseases
+192,metabolic syndrome
+193,mixed dementias
+194,mobility limitation
+195,mood disorders
+196,motor activity
+197,movement disorders
+198,multiple sclerosis
+199,multiple system atrophy
+200,musculoskeletal diseases
+201,musculoskeletal pain
+202,myocarditis
+203,narration
+204,negotiating
+205,neoplasms
+206,"neoplasms, plasma cell"
+207,nerve degeneration
+208,nervous system diseases
+209,neuritis
+210,neurobehavioral manifestations
+211,neuroblastoma
+212,neurocognitive disorders
+213,neurodegenerative diseases
+214,neuroinflammatory diseases
+215,neurologic manifestations
+216,niemann-pick diseases
+217,nonverbal communication
+218,obesity
+219,"obesity, abdominal"
+220,olfaction disorders
+221,osteoporosis
+222,overweight
+223,pain
+224,paraganglioma
+225,parasomnias
+226,parathyroid neoplasms
+227,parkinson disease
+228,parkinsonian disorders
+229,patient acceptance of health care
+230,patient participation
+231,patient preference
+232,patient satisfaction
+233,periodontitis
+234,peripheral vascular diseases
+235,personality disorders
+236,pheochromocytoma
+237,pick disease of the brain
+238,pituitary neoplasms
+239,"plaque, amyloid"
+240,polyneuropathies
+241,presbycusis
+242,primary dysautonomias
+243,primary progressive nonfluent aphasia
+244,problem behavior
+245,prodromal symptoms
+246,progressive supranuclear palsy atypical
+247,prostatic neoplasms
+248,psychological well-being
+249,psychomotor agitation
+250,psychotic disorders
+251,"pulmonary disease, chronic obstructive"
+252,rem sleep behavior disorder
+253,renal insufficiency
+254,"renal insufficiency, chronic"
+255,risk reduction behavior
+256,sarcopenia
+257,schizophrenia
+258,schizophrenia spectrum and other psychotic disorders
+259,sedentary behavior
+260,seizures
+261,shy-drager syndrome
+262,sign language
+263,sleep apnea syndromes
+264,"sleep apnea, obstructive"
+265,sleep deprivation
+266,"sleep disorders, circadian rhythm"
+267,"sleep disorders, intrinsic"
+268,sleep initiation and maintenance disorders
+269,sleep wake disorders
+270,sleepiness
+271,social behavior
+272,social isolation
+273,social stigma
+274,spatial navigation
+275,speech disorders
+276,spinal cord injuries
+277,"spondylocostal dysostosis 4, autosomal dominant"
+278,sprains and strains
+279,stomach neoplasms
+280,"stress disorders, post-traumatic"
+281,"stress, psychological"
+282,stroke
+283,suicide
+284,"supranuclear palsy, progressive"
+285,"syncope, vasovagal"
+286,syndrome
+287,synucleinopathies
+288,tauopathies
+289,tdp-43 proteinopathies
+290,thyroid diseases
+291,ulcer
+292,urologic diseases
+293,urologic neoplasms
+294,vascular diseases
+295,vascular system injuries
+296,vestibular diseases
+297,vision disorders
+298,weight loss
