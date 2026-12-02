@@ -8,6 +8,35 @@ DELIMITER //
 
 -- ===== Michelle: phase/status validation trigger =====
 
+-- validate_trial_insert: checks every new trial before it's added. Rejects
+-- statuses that aren't real ClinicalTrials.gov statuses and phases that
+-- phase_num() can't read (NULL and 'NA' are allowed).
+--   INSERT INTO trial (nct_id, brief_title, phase, overall_status)
+--   VALUES ('NCT99999999', 'Test trial', 'PHASE7', 'COMPLETED');  -- fails
+
+DROP TRIGGER IF EXISTS validate_trial_insert //
+CREATE TRIGGER validate_trial_insert
+BEFORE INSERT ON trial
+FOR EACH ROW
+BEGIN
+    SET NEW.overall_status = UPPER(TRIM(NEW.overall_status));
+
+    IF NEW.overall_status NOT IN (
+        'COMPLETED', 'TERMINATED', 'WITHDRAWN', 'SUSPENDED',
+        'RECRUITING', 'ACTIVE_NOT_RECRUITING', 'NOT_YET_RECRUITING',
+        'ENROLLING_BY_INVITATION', 'UNKNOWN'
+    ) THEN
+        SIGNAL SQLSTATE '45000'
+            SET MESSAGE_TEXT = 'Invalid status: must be a ClinicalTrials.gov status such as COMPLETED or TERMINATED';
+    END IF;
+
+    IF NEW.phase IS NOT NULL
+       AND UPPER(NEW.phase) <> 'NA'
+       AND phase_num(NEW.phase) IS NULL THEN
+        SIGNAL SQLSTATE '45000'
+            SET MESSAGE_TEXT = 'Invalid phase: use a label like PHASE1, PHASE1/PHASE2, or NA';
+    END IF;
+END //
 
 -- ===== Samantha: get_drug_history(alias) procedure =====
 
