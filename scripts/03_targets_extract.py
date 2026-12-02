@@ -18,10 +18,12 @@ from chembl_webresource_client.new_client import new_client
 OUT_DIR = "data/processed"
 ALZ_MESH_ID = "D000544"  # MeSH ID for Alzheimer Disease
 
-# Samantha's matched drugs, once she commits them. Adjust the file and column
-# name to whatever she actually uses.
-SAMANTHA_MATCHES = os.path.join(OUT_DIR, "drug_chembl_matches.csv")
-SAMANTHA_ID_COLUMN = "chembl_id"
+# Samantha's matched drugs: (file, column holding the ChEMBL ID).
+# The manual file fills in as Samantha and Sara resolve names, so rerun later.
+SAMANTHA_MATCHES = [
+    (os.path.join(OUT_DIR, "drug_matches_auto.csv"), "chembl_id"),
+    (os.path.join(OUT_DIR, "drug_matches_manual.csv"), "manual_chembl_id"),
+]
 
 # First matching rule wins, so more specific classes come first.
 # Text searched = mechanism of action + target name, lowercased.
@@ -34,27 +36,34 @@ CLASS_RULES = [
     ("NMDA antagonist", ["nmda", "glutamate receptor ionotropic"]),
     ("Serotonergic", ["serotonin", "5-ht"]),
     ("Vascular", ["angiotensin", "l-type calcium", "guanylate cyclase",
-                  "plasminogen", "chloride cotransporter"]),
+                  "plasminogen", "chloride cotransporter", "thrombin",
+                  "sodium/potassium-transporting"]),
     ("Other neurotransmitter / synaptic", [
         "dopamine", "adrenergic", "noradrenaline", "norepinephrine", "monoamine",
         "histamine", "gaba", "succinate semialdehyde", "orexin", "cannabinoid",
         "adenosine", "melatonin", "phosphodiesterase", "synaptic vesicle",
-        "sodium channel", "n-type calcium"]),
+        "sodium channel", "n-type calcium", "voltage-gated calcium channel",
+        "potassium channel", "glycine receptor", "metabotropic glutamate",
+        "opioid", "vesicular amine", "translocator protein", "anandamide",
+        "vanilloid"]),
     ("Hormone / nuclear receptor", [
-        "estrogen", "progesterone", "glucocorticoid", "gonadotropin",
-        "vitamin d", "retinoi", "11-beta-hydroxysteroid"]),
+        "estrogen", "progesterone", "glucocorticoid", "mineralocorticoid",
+        "androgen", "gonadotropin", "vitamin d", "retinoi",
+        "11-beta-hydroxysteroid"]),
     ("Metabolic", [
         "insulin", "glucagon", "ppar", "peroxisome proliferator", "dipeptidyl",
-        "hmg-coa", "cholesterol", "cholesteryl", "sodium/glucose"]),
+        "hmg-coa", "cholesterol", "cholesteryl", "sodium/glucose", "sulfonylurea"]),
     ("Kinase / growth factor", [
         "kinase", "growth factor receptor", "src inhibitor", "bcr/abl", "ephrin"]),
     ("Anti-inflammatory / immune", [
         "inflammat", "cyclooxygenase", "tnf", "interleukin", "complement",
         "colony-stimulating", "colony stimulating", "interferon", "cd38",
         "matrix metalloproteinase", "phospholipase a2", "semaphorin",
-        "fk506", "crl4"]),
+        "fk506", "crl4", "sphingosine 1-phosphate", "toll-like", "chemokine",
+        "kelch-like"]),
     ("Anti-infective", [
-        "bacterial", "reverse transcriptase", "lanosterol", "cytochrome p450 51"]),
+        "bacterial", "reverse transcriptase", "lanosterol", "cytochrome p450 51",
+        "envelope glycoprotein"]),
 ]
 DEFAULT_CLASS = "Other"
 
@@ -82,10 +91,13 @@ ind.to_csv(f"{OUT_DIR}/chembl_alz_indications.csv", index=False)
 ids = set(ind["molecule_chembl_id"])
 print(f"{len(ids)} drugs with an Alzheimer's indication in ChEMBL")
 
-# 2. Add Samantha's matched drugs, if her file exists yet
-if os.path.exists(SAMANTHA_MATCHES):
-    matched = set(pd.read_csv(SAMANTHA_MATCHES)[SAMANTHA_ID_COLUMN].dropna())
-    print(f"{len(matched - ids)} extra drugs added from Samantha's matches")
+# 2. Add Samantha's matched drugs (auto + manual), if the files exist yet
+for path, column in SAMANTHA_MATCHES:
+    if not os.path.exists(path):
+        print(f"Not found, skipping: {path}")
+        continue
+    matched = set(pd.read_csv(path)[column].dropna().astype(str).str.strip()) - {""}
+    print(f"{len(matched - ids)} extra drugs added from {os.path.basename(path)}")
     ids |= matched
 ids = sorted(ids)
 
