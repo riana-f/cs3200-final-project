@@ -109,5 +109,38 @@ END //
 
 -- ===== Riana: termination_rate(mechanism_class) function =====
 
+-- termination_rate(class_name): of the finished trials (completed or
+-- terminated) that tested drugs in that mechanism class, the percent that were
+-- terminated early. Same rules as Query 5: imaging agents excluded, each trial
+-- counted once. Returns NULL for a class that doesn't exist or has no
+-- finished trials.
+--   SELECT termination_rate('Anti-amyloid');
+--   SELECT class_name, termination_rate(class_name) FROM mechanism_class;
+DROP FUNCTION IF EXISTS termination_rate //
+CREATE FUNCTION termination_rate(p_class VARCHAR(50))
+RETURNS DECIMAL(5,1)
+READS SQL DATA
+BEGIN
+    DECLARE v_finished INT;
+    DECLARE v_terminated INT;
+
+    SELECT COUNT(DISTINCT t.nct_id),
+           COUNT(DISTINCT CASE WHEN t.overall_status = 'TERMINATED'
+                               THEN t.nct_id END)
+      INTO v_finished, v_terminated
+    FROM trial t
+    JOIN trial_drug td      ON td.nct_id = t.nct_id
+    JOIN drug d             ON d.drug_id = td.drug_id
+    JOIN drug_mechanism dm  ON dm.drug_id = d.drug_id
+    JOIN mechanism_class mc ON mc.class_id = dm.class_id
+    WHERE mc.class_name = p_class
+      AND t.overall_status IN ('COMPLETED', 'TERMINATED')
+      AND d.is_diagnostic = FALSE;
+
+    IF v_finished = 0 THEN
+        RETURN NULL;
+    END IF;
+    RETURN ROUND(100 * v_terminated / v_finished, 1);
+END //
 
 DELIMITER ;
