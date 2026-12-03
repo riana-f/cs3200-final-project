@@ -40,6 +40,34 @@ CREATE TABLE trial_site (
 
 
 -- ============ LOAD ============
+LOAD DATA LOCAL INFILE 'data/processed/sponsor.csv'
+INTO TABLE sponsor
+FIELDS TERMINATED BY ',' OPTIONALLY ENCLOSED BY '"'
+LINES TERMINATED BY '\n'
+IGNORE 1 LINES
+(sponsor_id, sponsor_name, agency_class);
+
+LOAD DATA LOCAL INFILE 'data/processed/site.csv'
+INTO TABLE site
+FIELDS TERMINATED BY ',' OPTIONALLY ENCLOSED BY '"'
+LINES TERMINATED BY '\n'
+IGNORE 1 LINES
+(site_id, site_name, city, state, country);
+
+LOAD DATA LOCAL INFILE 'data/processed/trial_sponsor.csv'
+INTO TABLE trial_sponsor
+FIELDS TERMINATED BY ',' OPTIONALLY ENCLOSED BY '"'
+LINES TERMINATED BY '\n'
+IGNORE 1 LINES
+(trial_sponsor_id, nct_id, sponsor_id, lead_or_collaborator);
+
+LOAD DATA LOCAL INFILE 'data/processed/trial_site.csv'
+INTO TABLE trial_site
+FIELDS TERMINATED BY ',' OPTIONALLY ENCLOSED BY '"'
+LINES TERMINATED BY '\n'
+IGNORE 1 LINES
+(trial_site_id, nct_id, site_id);
+
 -- LOAD DATA LOCAL INFILE 'data/processed/...csv'
 --   INTO TABLE ...
 --   FIELDS TERMINATED BY ',' ENCLOSED BY '"'
