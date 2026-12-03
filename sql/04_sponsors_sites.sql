@@ -2,7 +2,8 @@
 -- Owner: Sara
 -- Tables: sponsor, trial_sponsor, site, trial_site
 -- Depends on: 01_trials (trial.nct_id)
--- Loads from: data/processed/sponsors_clean.csv, data/processed/sites_dedup.csv
+-- Loads from: data/processed/sponsor.csv, data/processed/site.csv,
+--             data/processed/trial_sponsor.csv, data/processed/trial_site.csv
 
 USE trial_and_error;
 
@@ -67,9 +68,3 @@ FIELDS TERMINATED BY ',' OPTIONALLY ENCLOSED BY '"'
 LINES TERMINATED BY '\n'
 IGNORE 1 LINES
 (trial_site_id, nct_id, site_id);
-
--- LOAD DATA LOCAL INFILE 'data/processed/...csv'
---   INTO TABLE ...
---   FIELDS TERMINATED BY ',' ENCLOSED BY '"'
---   LINES TERMINATED BY '\n'
---   IGNORE 1 LINES;
