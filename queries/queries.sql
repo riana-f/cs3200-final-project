@@ -3,9 +3,9 @@
 -- For each query: a comment with (1) the question in plain English,
 -- (2) whose tables it uses, (3) what the result shows.
 --
--- DRAFT: holds every candidate query. The group picks the final 5-6;
--- delete the rest and renumber. Imaging/diagnostic agents are excluded
--- everywhere with drug.is_diagnostic. Requires 05_stored_programs.sql
+-- Imaging/diagnostic agents are excluded from the 
+-- drug and mechanism queries (2–5) with drug.is_diagnostic. 
+-- Requires 05_stored_programs.sql
 -- (phase_num function, get_drug_history procedure).
 
 USE trial_and_error;
@@ -68,33 +68,12 @@ WHERE d.is_diagnostic = FALSE
 GROUP BY d.drug_id, d.drug_name, d.chembl_id
 HAVING MIN(phase_num(t.phase)) <= 1.5
    AND MAX(phase_num(t.phase)) >= 3
+   AND MIN(CASE WHEN phase_num(t.phase) >= 3   THEN YEAR(t.start_date) END)
+    >= MIN(CASE WHEN phase_num(t.phase) <= 1.5 THEN YEAR(t.start_date) END)
 ORDER BY first_phase1_year, d.drug_name;
 
 
--- Q4: Which drugs were tested repeatedly but never got past Phase 2?
---     Drugs in 3+ trials whose highest phase is 2: the "stalled" candidates.
---     (Overlaps with Q2; the group may keep only one.)
--- Tables: drug, trial_drug (Samantha); trial (Michelle); phase_num() function
--- Shows: one row per drug with its trial count, terminations, and first and
---        latest trial years, most-tested first.
-SELECT d.drug_name,
-       d.chembl_id,
-       COUNT(DISTINCT td.nct_id)               AS n_trials,
-       MAX(phase_num(t.phase))                 AS highest_phase,
-       SUM(UPPER(t.overall_status) = 'TERMINATED') AS n_terminated,
-       MIN(YEAR(t.start_date))                 AS first_trial_year,
-       MAX(YEAR(t.start_date))                 AS latest_trial_year
-FROM drug d
-JOIN trial_drug td ON td.drug_id = d.drug_id
-JOIN trial t       ON t.nct_id   = td.nct_id
-WHERE d.is_diagnostic = FALSE
-GROUP BY d.drug_id, d.drug_name, d.chembl_id
-HAVING COUNT(DISTINCT td.nct_id) >= 3
-   AND MAX(phase_num(t.phase)) <= 2
-ORDER BY n_trials DESC, d.drug_name;
-
-
--- Q5: Which kinds of Alzheimer's drugs fail most often?
+-- Q4: Which kinds of Alzheimer's drugs fail most often?
 --     Among finished trials (completed or terminated), the percent terminated
 --     early for each mechanism class. Running trials are left out, since they
 --     can't have been terminated yet. A trial testing drugs from two classes
@@ -127,7 +106,7 @@ HAVING COUNT(DISTINCT t.nct_id) >= 5
 ORDER BY pct_terminated DESC;
 
 
--- Q6: Which biological targets have been tested the most?
+-- Q5: Which biological targets have been tested the most?
 --     The 10 targets with the most Alzheimer's trials. Combined phases like
 --     "Phase 2/Phase 3" count as the higher one; trials with no phase are
 --     ignored for highest_phase.
@@ -155,36 +134,31 @@ ORDER BY trials DESC
 LIMIT 10;
 
 
-
--- Q7: Which organizations lead the most Alzheimer's clinical trials?
--- Tables: sponsor, trial_sponsor (Sara)
--- Shows: Lead sponsors ranked by number of distinct trials.
+-- Q6: Which organizations lead the most Alzheimer's trials, and how often
+--     are their trials terminated early?
+--     The 10 lead sponsors with the most trials. As in Q4, the termination
+--     rate counts only finished trials (completed or terminated), since
+--     trials still running can't have been terminated yet.
+-- Tables: sponsor, trial_sponsor (Sara); trial (Michelle)
+-- Shows: one row per lead sponsor with its agency class, total trials,
+--        terminated trials, and percent terminated, most trials first.
 
 SELECT s.sponsor_name,
        s.agency_class,
-       COUNT(DISTINCT ts.nct_id) AS total_trials
+       COUNT(DISTINCT ts.nct_id) AS total_trials,
+       COUNT(DISTINCT CASE WHEN t.overall_status = 'TERMINATED'
+                           THEN t.nct_id END) AS terminated_trials,
+       ROUND(100 * COUNT(DISTINCT CASE WHEN t.overall_status = 'TERMINATED'
+                                       THEN t.nct_id END)
+             / NULLIF(COUNT(DISTINCT CASE WHEN t.overall_status IN ('COMPLETED', 'TERMINATED')
+                                          THEN t.nct_id END), 0), 1) AS pct_terminated
 FROM sponsor s
-JOIN trial_sponsor ts
-    ON s.sponsor_id = ts.sponsor_id
+JOIN trial_sponsor ts ON ts.sponsor_id = s.sponsor_id
+JOIN trial t          ON t.nct_id = ts.nct_id
 WHERE UPPER(ts.lead_or_collaborator) = 'LEAD'
 GROUP BY s.sponsor_id, s.sponsor_name, s.agency_class
-ORDER BY total_trials DESC;
-
-
--- Q8: Which countries host the most Alzheimer's clinical trials?
--- Tables: site, trial_site (Sara)
--- Shows: Countries ranked by distinct trials and research sites.
-
-SELECT s.country,
-       COUNT(DISTINCT ts.nct_id) AS total_trials,
-       COUNT(DISTINCT s.site_id) AS total_sites
-FROM site s
-JOIN trial_site ts
-    ON s.site_id = ts.site_id
-WHERE s.country IS NOT NULL
-GROUP BY s.country
-ORDER BY total_trials DESC;
-
+ORDER BY total_trials DESC
+LIMIT 10;
 
 
 -- Stored procedure demo: one drug, many names, same history.
@@ -195,6 +169,9 @@ CALL get_drug_history('LY3002813');   -- company code
 CALL get_drug_history('donanemab');   -- generic name
 
 -- Function demo: termination rate for every mechanism class.
+-- Unlike Query 4, this lists every class, including small ones.
+-- Imaging agents are excluded, so Diagnostic / imaging holds only choline,
+-- which these trials test as a supplement rather than a scan agent.
 SELECT class_name, termination_rate(class_name) AS pct_terminated
 FROM mechanism_class
 ORDER BY pct_terminated DESC;

@@ -68,3 +68,10 @@ FIELDS TERMINATED BY ',' OPTIONALLY ENCLOSED BY '"'
 LINES TERMINATED BY '\n'
 IGNORE 1 LINES
 (trial_site_id, nct_id, site_id);
+
+-- AACT gives notes instead of names for a few sponsors; shorten them
+UPDATE sponsor SET sponsor_name = 'Wyeth (now Pfizer)'
+WHERE sponsor_name LIKE 'Wyeth%';
+
+UPDATE sponsor SET sponsor_name = 'Baxalta (now Shire)'
+WHERE sponsor_name LIKE 'Baxalta%';

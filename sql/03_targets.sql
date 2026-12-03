@@ -84,3 +84,12 @@ LEFT JOIN target t      ON t.target_chembl_id = s.target_chembl_id
 JOIN mechanism_class mc ON mc.class_name = s.mechanism_class;
 
 DROP TEMPORARY TABLE stage_mechanism;
+
+-- Flag drugs that ChEMBL classifies as diagnostic, in case name matching missed them.
+-- Choline is skipped: ChEMBL lists its PET-scan use, but in these trials it's a supplement.
+UPDATE drug d
+JOIN drug_mechanism dm  ON dm.drug_id = d.drug_id
+JOIN mechanism_class mc ON mc.class_id = dm.class_id
+SET d.is_diagnostic = TRUE
+WHERE mc.class_name = 'Diagnostic / imaging'
+  AND d.drug_name <> 'choline';
