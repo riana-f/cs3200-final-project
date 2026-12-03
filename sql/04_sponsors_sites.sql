@@ -7,7 +7,36 @@
 USE trial_and_error;
 
 -- ============ DDL ============
--- CREATE TABLE ... (nct_id VARCHAR(11) wherever it appears)
+CREATE TABLE sponsor (
+    sponsor_id INT AUTO_INCREMENT PRIMARY KEY,
+    sponsor_name VARCHAR(255) NOT NULL,
+    agency_class VARCHAR(100)
+);
+
+CREATE TABLE trial_sponsor (
+    trial_sponsor_id INT AUTO_INCREMENT PRIMARY KEY,
+    nct_id VARCHAR(11) NOT NULL,
+    sponsor_id INT NOT NULL,
+    lead_or_collaborator VARCHAR(20),
+    FOREIGN KEY (nct_id) REFERENCES trial(nct_id),
+    FOREIGN KEY (sponsor_id) REFERENCES sponsor(sponsor_id)
+);
+
+CREATE TABLE site (
+    site_id INT AUTO_INCREMENT PRIMARY KEY,
+    site_name VARCHAR(255),
+    city VARCHAR(100),
+    state VARCHAR(100),
+    country VARCHAR(100)
+);
+
+CREATE TABLE trial_site (
+    trial_site_id INT AUTO_INCREMENT PRIMARY KEY,
+    nct_id VARCHAR(11) NOT NULL,
+    site_id INT NOT NULL,
+    FOREIGN KEY (nct_id) REFERENCES trial(nct_id),
+    FOREIGN KEY (site_id) REFERENCES site(site_id)
+);
 
 
 -- ============ LOAD ============
