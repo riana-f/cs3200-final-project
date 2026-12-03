@@ -1,0 +1,1832 @@
+sponsor_id,sponsor_name,agency_class
+1,National Institute on Aging (NIA),NIH
+2,"Janssen, LP",INDUSTRY
+3,Alzheimer's Disease Cooperative Study (ADCS),OTHER
+4,Novartis,INDUSTRY
+5,National Institute of Neurological Disorders and Stroke (NINDS),NIH
+6,Merck Sharp & Dohme LLC,INDUSTRY
+7,National Center for Research Resources (NCRR),NIH
+8,Alzheimer's Association,OTHER
+9,Pfizer,INDUSTRY
+10,Eisai Inc.,INDUSTRY
+11,Seattle Institute for Biomedical and Clinical Research,OTHER
+12,VA Puget Sound Health Care System,FED
+13,University of Washington,OTHER
+14,Johns Hopkins University,OTHER
+15,National Institute of Mental Health (NIMH),NIH
+16,Bruce Pollock,OTHER
+17,New York State Psychiatric Institute,OTHER
+18,National Center for Complementary and Integrative Health (NCCIH),NIH
+19,Office of Dietary Supplements (ODS),NIH
+20,"National Heart, Lung, and Blood Institute (NHLBI)",NIH
+21,US Department of Veterans Affairs,FED
+22,Central Arkansas Veterans Healthcare System,FED
+23,University of Arkansas,OTHER
+24,Burke Medical Research Institute,OTHER
+25,The Shiley Family Trust,OTHER
+26,Institute for the Study of Aging (ISOA),OTHER
+27,"University of California, San Diego",OTHER
+28,"JANSSEN Alzheimer Immunotherapy Research & Development, LLC",INDUSTRY
+29,Wyeth is now a wholly owned subsidiary of Pfizer,INDUSTRY
+30,"Johnson & Johnson Pharmaceutical Research & Development, L.L.C.",INDUSTRY
+31,"Ortho-McNeil Neurologics, Inc.",INDUSTRY
+32,"Otsuka Pharmaceutical Development & Commercialization, Inc.",INDUSTRY
+33,University of Iowa,OTHER
+34,Eli Lilly and Company,INDUSTRY
+35,New York State Institute for Basic Research,OTHER_GOV
+36,Eunice Kennedy Shriver National Institute of Child Health and Human Development (NICHD),NIH
+37,Avanir Pharmaceuticals,INDUSTRY
+38,Eunoe,INDUSTRY
+39,National Institute of Nursing Research (NINR),NIH
+40,Voyager Pharmaceutical Corporation,INDUSTRY
+41,"University of California, Los Angeles",OTHER
+42,"University of Wisconsin, Madison",OTHER
+43,Abbott,INDUSTRY
+44,Ono Pharma USA Inc,INDUSTRY
+45,Neuro-Hitech,INDUSTRY
+46,Astellas Pharma Inc,INDUSTRY
+47,"Astellas Pharma US, Inc.",INDUSTRY
+48,Sangamo Therapeutics,INDUSTRY
+49,Ceregene,INDUSTRY
+50,Bellus Health Inc. - a GSK company,INDUSTRY
+51,Forest Laboratories,INDUSTRY
+52,Oregon Health and Science University,OTHER
+53,Saegis Pharmaceuticals,INDUSTRY
+54,Otsuka America Pharmaceutical,INDUSTRY
+55,Novartis Pharmaceuticals,INDUSTRY
+56,John Douglas French Foundation,OTHER
+57,PRAECIS Pharmaceuticals Inc.,INDUSTRY
+58,Sanofi,INDUSTRY
+59,"Teva Branded Pharmaceutical Products R&D, Inc.",INDUSTRY
+60,Corcept Therapeutics,INDUSTRY
+61,Myrexis Inc.,INDUSTRY
+62,NYU Langone Health,OTHER
+63,Fisher Center for Alzheimer's Research Foundation,OTHER
+64,Phytopharm,INDUSTRY
+65,Trans Tech Pharmaceuticals,UNKNOWN
+66,"Institute of Psychiatry, London",OTHER
+67,Medical Research Council,OTHER_GOV
+68,Alzheimer's Society,OTHER
+69,Cerecin,INDUSTRY
+70,Radboud University Medical Center,OTHER
+71,ZonMw: The Netherlands Organisation for Health Research and Development,OTHER
+72,Pfizer's Upjohn has merged with Mylan to form Viatris Inc.,INDUSTRY
+73,Boehringer Ingelheim,INDUSTRY
+74,National Taiwan University Hospital,OTHER
+75,"Development Center for Biotechnology, Taiwan",OTHER_GOV
+76,"Taipei Veterans General Hospital, Taiwan",OTHER_GOV
+77,"Program Office, National Science & Technology, Biotechnology & Pharmaceuticals",UNKNOWN
+78,Solvay Pharmaceuticals,INDUSTRY
+79,Chinese University of Hong Kong,OTHER
+80,Bupa Chile,INDUSTRY
+81,Kwong Wah Hospital,OTHER
+82,Eisai Limited,INDUSTRY
+83,Eisai Korea Inc.,INDUSTRY
+84,Pharmacology Research Institute,OTHER
+85,University of Pittsburgh,OTHER
+86,Beersheva Mental Health Center,OTHER_GOV
+87,Assistance Publique - Hôpitaux de Paris,OTHER
+88,Queen's University,OTHER
+89,"Tobinick, Edward Lewis, M.D.",OTHER
+90,National Institutes of Health (NIH),NIH
+91,"Amsterdam UMC, location VUmc",OTHER
+92,Emory University,OTHER
+93,GE Healthcare,INDUSTRY
+94,Karolinska University Hospital,OTHER
+95,Janssen-Cilag S.p.A.,INDUSTRY
+96,"Janssen Korea, Ltd., Korea",INDUSTRY
+97,"Janssen Pharmaceutica N.V., Belgium",INDUSTRY
+98,GlaxoSmithKline,INDUSTRY
+99,University of Vermont,OTHER
+100,AstraZeneca,INDUSTRY
+101,dsm-firmenich Switzerland AG,INDUSTRY
+102,Veterans Medical Research Foundation,OTHER
+103,Agency for Healthcare Research and Quality (AHRQ),FED
+104,Janssen-Cilag Pty Ltd,INDUSTRY
+105,Sunnybrook Health Sciences Centre,OTHER
+106,American Health Assistance Foundation,OTHER
+107,Stanford University,OTHER
+108,Palo Alto Veterans Institute for Research,OTHER
+109,Memory Pharmaceuticals,INDUSTRY
+110,Thomas Jefferson University,OTHER
+111,Pennsylvania Department of Health,OTHER_GOV
+112,University of Rochester,OTHER
+113,Maimonides Medical Center,OTHER
+114,Institute for Neurodegenerative Disorders,OTHER
+115,Molecular NeuroImaging,OTHER
+116,Janssen Pharmaceutical K.K.,INDUSTRY
+117,VA Office of Research and Development,FED
+118,Benjamin Rose Institute,OTHER
+119,Weill Medical College of Cornell University,OTHER
+120,Baxter BioScience,INDUSTRY
+121,University Hospital Muenster,OTHER
+122,Posit Science Corporation,INDUSTRY
+123,"University of California, San Francisco",OTHER
+124,Shire,INDUSTRY
+125,Hunter-Fleming Ltd,INDUSTRY
+126,"Sumitomo Pharma America, Inc.",INDUSTRY
+127,Kaiser Permanente,OTHER
+128,Indiana University,OTHER
+129,Southern Illinois University,OTHER
+130,Duke University,OTHER
+131,University of Cincinnati,OTHER
+132,"Medivation, Inc.",INDUSTRY
+133,"Epix Pharmaceuticals, Inc.",INDUSTRY
+134,Penn State University,OTHER
+135,Seoul National University Hospital,OTHER
+136,Michael E. DeBakey VA Medical Center,FED
+137,Lundbeck Canada Inc.,INDUSTRY
+138,"Intermountain Health Care, Inc.",OTHER
+139,Deseret Foundation,OTHER
+140,Vanderbilt University,OTHER
+141,The Jacob and Valeria Langeloth Foundation,OTHER
+142,"University Hospital, Strasbourg, France",OTHER
+143,CoMentis,INDUSTRY
+144,Columbia University,OTHER
+145,"Ono Pharmaceutical Co., Ltd.",INDUSTRY
+146,Debiopharm International SA,INDUSTRY
+147,Netherlands Brain Foundation,OTHER
+148,Netherlands Alzheimer Foundation,OTHER
+149,Hamilton Health Sciences Corporation,OTHER
+150,The Physicians' Services Incorporated Foundation,OTHER
+151,University Hospital of North Norway,OTHER
+152,"County Officer of Nordland, Moloveien 2, 8006 Bodø, Norway",UNKNOWN
+153,Norwegian Foundation for Health and Rehabilitation,OTHER
+154,Norwegian Department of Health and Social Affairs,OTHER_GOV
+155,"SK Chemicals Co., Ltd.",INDUSTRY
+156,"National Ageing Research Institute, Australia",OTHER
+157,Boston Medical Center,OTHER
+158,Brigham and Women's Hospital,OTHER
+159,National Human Genome Research Institute (NHGRI),NIH
+160,Humanetics Corporation,INDUSTRY
+161,Prana Biotechnology Limited,INDUSTRY
+162,Florida Atlantic University,OTHER
+163,"Janssen Alzheimer Immunotherapy (JAI) Research and Development, LLC",UNKNOWN
+164,Société des Produits Nestlé (SPN),INDUSTRY
+165,"Institut Català de l'envelliment, Barcelona, Spain",UNKNOWN
+166,Hospital Purpan,OTHER
+167,"NESTEC R&D, Switzerland",UNKNOWN
+168,"Group MAPI-NAXIS, CRO, Lyon, France",UNKNOWN
+169,"University Hospital, Toulouse",OTHER
+170,Associacao Fundo de Incentivo a Psicofarmcologia,OTHER
+171,Fundação de Amparo à Pesquisa do Estado de São Paulo,OTHER_GOV
+172,Paul Beeson Faculty Scholars Program,OTHER
+173,The John A. Hartford Foundation,OTHER
+174,The Atlantic Philanthropies,OTHER
+175,Starr Foundation,OTHER
+176,American Federation for Aging Research,OTHER
+177,Hospices Civils de Lyon,OTHER
+178,Affiris AG,INDUSTRY
+179,Ipsen,INDUSTRY
+180,Hospital Miguel Servet,OTHER
+181,Clinica Quiron de Zaragoza,UNKNOWN
+182,Universidad de Zaragoza,OTHER
+183,Hospital de Barbastro,UNKNOWN
+184,Hospital Universitario Royo Villanova,OTHER
+185,TauRx Therapeutics Ltd,INDUSTRY
+186,Ludwig-Maximilians - University of Munich,OTHER
+187,Hoffmann-La Roche,INDUSTRY
+188,Osaka University,OTHER
+189,"Kowa Company, Ltd.",INDUSTRY
+190,Northwell Health,OTHER
+191,"OPKO Health, Inc.",INDUSTRY
+192,"University of California, Irvine",OTHER
+193,"Jeff Burns, MD",OTHER
+194,Mayo Clinic,OTHER
+195,Oregon Partnership for Alzheimer's Research,UNKNOWN
+196,GAAD Medical Research Institute Inc.,OTHER
+197,Blanchette Rockefeller Neurosciences Insitute,OTHER
+198,"University Hospital, Saarland",OTHER
+199,"University of Goettingen, Section Neurobiology (Head: Prof. Dr. T. Bayer), Germany",OTHER
+200,University of Kansas,OTHER
+201,Merz Pharmaceuticals GmbH,INDUSTRY
+202,VA Palo Alto Health Care System,FED
+203,Jinan Mental Hospital,OTHER_GOV
+204,Johnson & Johnson,INDUSTRY
+205,"Mathematica Policy Research, Inc.",OTHER
+206,Centers for Medicare and Medicaid Services,FED
+207,Kuopio University Hospital,OTHER
+208,"Taipei City Psychiatric Center, Taiwan",OTHER
+209,"Department of Health, Executive Yuan, R.O.C. (Taiwan)",OTHER_GOV
+210,"University Hospital, Bonn",OTHER
+211,"Federal Ministry of Health, Germany",OTHER_GOV
+212,Xian-Janssen Pharmaceutical Ltd.,INDUSTRY
+213,"University Hospital, Bordeaux",OTHER
+214,Caisse Nationale de Solidarité pour l'Autonomie,OTHER
+215,National Health Insurance Fund for Unemployed Workers,OTHER
+216,"Direction Générale de la Santé, France",OTHER
+217,"Institut National de la Santé Et de la Recherche Médicale, France",OTHER_GOV
+218,Université Victor Segalen Bordeaux 2,OTHER
+219,"University Health Network, Toronto",OTHER
+220,"FUJIFILM Toyama Chemical Co., Ltd.",INDUSTRY
+221,Icahn School of Medicine at Mount Sinai,OTHER
+222,"Janssen Research & Development, LLC",INDUSTRY
+223,Assistance Publique Hopitaux De Marseille,OTHER
+224,Avid Radiopharmaceuticals,INDUSTRY
+225,H. Lundbeck A/S,INDUSTRY
+226,Peking University,OTHER
+227,Clayton Sleep Insititute,INDUSTRY
+228,St. Louis University,OTHER
+229,McMaster University,OTHER
+230,Rush University Medical Center,OTHER
+231,Bristol-Myers Squibb,INDUSTRY
+232,"Genentech, Inc.",INDUSTRY
+233,"Instituto Grifols, S.A.",INDUSTRY
+234,"Grifols Biologicals, LLC",INDUSTRY
+235,Medical College of Wisconsin,OTHER
+236,Lantheus Biosciences Ltd.,INDUSTRY
+237,"University Hospital, Clermont-Ferrand",OTHER
+238,Janssen-Cilag Farmaceutica Ltda.,INDUSTRY
+239,Tel-Aviv Sourasky Medical Center,OTHER_GOV
+240,Brainsway,INDUSTRY
+241,"Photozig, Inc.",INDUSTRY
+242,FORUM Pharmaceuticals Inc,INDUSTRY
+243,Syneos Health,OTHER
+244,i3 Statprobe,INDUSTRY
+245,"Medpace, Inc.",INDUSTRY
+246,Hvidovre University Hospital,OTHER
+247,University of Nebraska,OTHER
+248,Shanghai Mental Health Center,OTHER
+249,University of Utah,OTHER
+250,Octapharma,INDUSTRY
+251,Massachusetts General Hospital,OTHER
+252,The New York Memory Services,OTHER
+253,Baxalta now part of Shire,INDUSTRY
+254,Centre Hospitalier Universitaire de Nice,OTHER
+255,"Sonexa Therapeutics, Inc.",INDUSTRY
+256,American College of Radiology Imaging Network,NETWORK
+257,General Electric,INDUSTRY
+258,King's College London,OTHER
+259,NeuroBioPharm Inc.,INDUSTRY
+260,Neptune Technologies and Bioressources Inc.,INDUSTRY
+261,Exonhit,INDUSTRY
+262,JHSPH Center for Clinical Trials,OTHER
+263,Alzheimer Society of Canada,OTHER
+264,Assaf-Harofeh Medical Center,OTHER_GOV
+265,Ever Neuro Pharma GmbH,INDUSTRY
+266,acromion GmbH,INDUSTRY
+267,University Hospitals Cleveland Medical Center,OTHER
+268,Case Western Reserve University,OTHER
+269,MetroHealth Medical Center,OTHER
+270,Department of Medical Services Ministry of Public Health of Thailand,OTHER_GOV
+271,Rajavithi Biomolecular Research Center,OTHER
+272,Neurim Pharmaceuticals Ltd.,INDUSTRY
+273,Noscira SA,INDUSTRY
+274,"AbbVie (prior sponsor, Abbott)",INDUSTRY
+275,"Charite University, Berlin, Germany",OTHER
+276,CERESPIR,INDUSTRY
+277,Siemens Molecular Imaging,INDUSTRY
+278,United Biomedical,INDUSTRY
+279,AB Science,INDUSTRY
+280,HealthPartners Institute,OTHER
+281,"Takeda Pharmaceuticals North America, Inc.",INDUSTRY
+282,Jaslok Hospital and Research Centre,OTHER
+283,Pharmanza Herbal Pvt Ltd,UNKNOWN
+284,Verdure Sciences,INDUSTRY
+285,PRA Health Sciences,INDUSTRY
+286,Link Medicine Corporation,INDUSTRY
+287,Howard University,OTHER
+288,Samsung Medical Center,OTHER
+289,Inha University Hospital,OTHER
+290,i3 Research,INDUSTRY
+291,"Quintiles, Inc.",INDUSTRY
+292,Bayer,INDUSTRY
+293,The Cleveland Clinic,OTHER
+294,University of Sao Paulo,OTHER
+295,Chengdu University of Traditional Chinese Medicine,OTHER
+296,University of Konstanz,OTHER
+297,University of Ulm,OTHER
+298,University of Southampton,OTHER
+299,Hampshire Hospitals NHS Foundation Trust,OTHER
+300,Annovis Bio Inc.,INDUSTRY
+301,INC Research Limited,INDUSTRY
+302,"Merck KGaA, Darmstadt, Germany",INDUSTRY
+303,"Merck Serono S.P.A., Italy",INDUSTRY
+304,K. Lieb,OTHER
+305,Alzheimer Forschungsinitiative e.V. (AFI),UNKNOWN
+306,"Institut de Sante Publique, d'Epidemiologie et de Developpement",OTHER
+307,University of Cologne,OTHER
+308,Banner Health,OTHER
+309,Department of Clinical Research and Innovation,OTHER
+310,Fondation Mederic Alzheimer,OTHER
+311,Adeona Pharmaceuticals,INDUSTRY
+312,Johns Hopkins Bloomberg School of Public Health,OTHER
+313,Medical University of South Carolina,OTHER
+314,University of Toronto,OTHER
+315,JSW Lifesciences,OTHER
+316,Abarbanel Mental Health Center,OTHER_GOV
+317,Osaka City University,OTHER
+318,Brasilia University Hospital,OTHER
+319,Universidade Federal do Paraná,OTHER
+320,NsGene A/S,INDUSTRY
+321,Karolinska Institutet,OTHER
+322,Region Stockholm,OTHER_GOV
+323,Neuronix Ltd,INDUSTRY
+324,Brown University,OTHER
+325,Cephalon,INDUSTRY
+326,"Janssen-Cilag, S.A.",INDUSTRY
+327,Federal University of Bahia,OTHER
+328,"Vegenat, S.A.",INDUSTRY
+329,University Medical Center Nijmegen,OTHER
+330,"pico-tesla Magnetic Therapies, LLC",INDUSTRY
+331,Sykehuset Innlandet HF,OTHER
+332,Helse Sor-Ost,OTHER_GOV
+333,Chang Gung Memorial Hospital,OTHER
+334,Whanin Pharmaceutical Company,INDUSTRY
+335,Quotient Clinical,OTHER
+336,Targacept Inc.,INDUSTRY
+337,"Sinphar Pharmaceutical Co., Ltd",OTHER
+338,"Union College, New York",OTHER
+339,University of Zurich,OTHER
+340,"Psychiatric University Hospital, Zurich",OTHER
+341,"Shandong Luye Pharmaceutical Co., Ltd.",INDUSTRY
+342,Universidad Nacional de Rosario,OTHER
+343,Korea University Anam Hospital,OTHER
+344,Chong Kun Dang Pharmaceutical Corp.,INDUSTRY
+345,Medipost Co Ltd.,INDUSTRY
+346,Pennington Biomedical Research Center,OTHER
+347,Association Recherche Méthodologie Evaluation Psychiatrique,OTHER
+348,"Regenstrief Institute, Inc.",OTHER
+349,URC-CIC Paris Descartes Necker Cochin,OTHER
+350,"University of Massachusetts, Worcester",OTHER
+351,"University of Massachusetts, Lowell",OTHER
+352,"Orion Corporation, Orion Pharma",INDUSTRY
+353,"University Hospital, Tours",OTHER
+354,Shaare Zedek Medical Center,OTHER
+355,University of Rostock,OTHER
+356,"DZNE, German Center for Neurodegenerative Disorders, Germany",UNKNOWN
+357,Hadassah Medical Organization,OTHER
+358,"Centre Hospitalier Universitaire, Amiens",OTHER
+359,ICON Clinical Research,INDUSTRY
+360,Poitiers University Hospital,OTHER
+361,Avraham Pharmaceuticals Ltd,INDUSTRY
+362,Metabolic Solutions Development Company,INDUSTRY
+363,Dong-A University,OTHER
+364,Novartis Korea Ltd.,INDUSTRY
+365,Virginia Commonwealth University,OTHER
+366,Alzheimer's Drug Discovery Foundation,OTHER
+367,Biogen,INDUSTRY
+368,Korea OIAA,UNKNOWN
+369,"University Hospital, Angers",OTHER_GOV
+370,"University of Colorado, Denver",OTHER
+371,The Dana Foundation,OTHER
+372,Chiesi Farmaceutici S.p.A.,INDUSTRY
+373,"University Hospital, Lille",OTHER
+374,"Ministry of Health, France",OTHER_GOV
+375,VIVUS LLC,INDUSTRY
+376,Direction de l'Hospitalisation et de l'Organisation des Soins (PREQHOS),UNKNOWN
+377,Centre Hospitalier Universitaire de Besancon,OTHER
+378,Laboratoire de psychologie EA 3188,UNKNOWN
+379,Centre Hospitalier Universitaire Dijon,OTHER
+380,Centre Hospitalier de Novillars,UNKNOWN
+381,The Glass Foundation,UNKNOWN
+382,"Shanghai Greenvalley Pharmaceutical Co., Ltd.",INDUSTRY
+383,Huntington Medical Research Institutes,OTHER
+384,Alfasigma S.p.A.,INDUSTRY
+385,Theravance Biopharma,INDUSTRY
+386,University of Aarhus,OTHER
+387,"Pierre Vandel, MD PhD",OTHER
+388,"Neurology department of CHU Besancon (Dr Rumbach L, Dr Berger E, Dr Galmiche J)",UNKNOWN
+389,Memory Center of Research and Resources (MCRR) of Besancon (Dr Magnin E),UNKNOWN
+390,Rapid-fr network (Dr Galmiche J),UNKNOWN
+391,Clinical Investigation Centre for Innovative Technology Network,NETWORK
+392,Funding by French Internal Project Call for Clinical Research(2010-A00659-30),UNKNOWN
+393,"High Point Pharmaceuticals, LLC.",INDUSTRY
+394,Innovative Medicines Initiative,OTHER
+395,Beth Israel Deaconess Medical Center,OTHER
+396,Regenera Pharma Ltd,INDUSTRY
+397,Universidade Federal do Rio de Janeiro,OTHER
+398,Rio de Janeiro State Research Supporting Foundation (FAPERJ),OTHER_GOV
+399,Conselho Nacional de Desenvolvimento Científico e Tecnológico,OTHER_GOV
+400,"Eisai Co., Ltd.",INDUSTRY
+401,Affiliated Hospital to Academy of Military Medical Sciences,OTHER
+402,Peking University Third Hospital,OTHER
+403,Canadian Institutes of Health Research (CIHR),OTHER_GOV
+404,vTv Therapeutics,INDUSTRY
+405,"University Hospital, Caen",OTHER
+406,"Ali Rezai, MD",OTHER
+407,CHU de Reims,OTHER
+408,"Changchun Huayang High-tech Co., Ltd",INDUSTRY
+409,"Beijing Bionovo Medicine Development Co., Ltd.",OTHER
+410,"Bronx Veterans Medical Research Foundation, Inc",OTHER
+411,Wake Forest University Health Sciences,OTHER
+412,Functional Neuromodulation Ltd,INDUSTRY
+413,"Health Valley, Netherlands",NETWORK
+414,University of South Florida,OTHER
+415,"University Hospital, Rouen",OTHER
+416,Louisiana State University Health Sciences Center Shreveport,OTHER
+417,Acuity Center,UNKNOWN
+418,"Barcelonabeta Brain Research Center, Pasqual Maragall Foundation",OTHER
+419,Fundacion SARquavitae,INDUSTRY
+420,Chugai Pharmaceutical,INDUSTRY
+421,Parexel,INDUSTRY
+422,Duke-NUS Graduate Medical School,OTHER
+423,"Agency for Science, Technology and Research",OTHER
+424,National University of Singapore,OTHER
+425,Singapore Clinical Research Institute,OTHER
+426,Singapore General Hospital,OTHER
+427,"Rock Creek Pharmaceuticals, Inc.",INDUSTRY
+428,Roskamp Institute Inc.,OTHER
+429,Navidea Biopharmaceuticals,INDUSTRY
+430,"Copenhagen University Hospital, Rigshospitalet",OTHER
+431,Nantes University Hospital,OTHER
+432,"Central Hospital, Nancy, France",OTHER
+433,Fudan University,OTHER
+434,Shahid Beheshti University of Medical Sciences,OTHER
+435,Istituto Nazionale di Ricovero e Cura per Anziani,OTHER
+436,Regione Marche,OTHER
+437,"REGIONAL HEALTH UNIT - MARCHE REGION - AREA 5 (ASUR Marche, Area Vasta 5, Distretto Sanitario San Benedetto), Italy",UNKNOWN
+438,Rockefeller University,OTHER
+439,VTBIO Co. LTD,INDUSTRY
+440,ADM Korea Inc,INDUSTRY
+441,Life Extension Foundation Inc.,OTHER
+442,"Gregory Jicha, 323-5550",OTHER
+443,University of Kentucky,OTHER
+444,Kentucky Alzheimer's Center,UNKNOWN
+445,Elan Pharmaceuticals,INDUSTRY
+446,Assiut University,OTHER
+447,Washington University School of Medicine,OTHER
+448,Accelerating Medicines Partnership (AMP),OTHER
+449,Tanabe Pharma Corporation,INDUSTRY
+450,University of Southern California,OTHER
+451,Alzheimer's Therapeutic Research Institute,OTHER
+452,Centre Hospitalier Universitaire de Nīmes,OTHER
+453,company: K The Power,UNKNOWN
+454,Chungnam National University Hospital,OTHER
+455,"St. Joseph's Hospital and Medical Center, Phoenix",OTHER
+456,"National Research Agency, France",OTHER
+457,Konkuk University Medical Center,OTHER
+458,Imperial College London,OTHER
+459,King's College Hospital NHS Trust,OTHER
+460,University of Oxford,OTHER
+461,Avon and Wiltshire Mental Health Partnership NHS Trust,OTHER_GOV
+462,Centre for Addiction and Mental Health,OTHER
+463,Axon Neuroscience SE,INDUSTRY
+464,Icure Pharmaceutical Inc.,INDUSTRY
+465,Stephen M. Strittmatter,OTHER
+466,Federal University of Minas Gerais,OTHER
+467,Fondazione Don Carlo Gnocchi ETS,OTHER
+468,Dr. Zahra Kazem-Moussavi,OTHER
+469,AbbVie,INDUSTRY
+470,German Federal Ministry of Education and Research,OTHER_GOV
+471,James J. Peters Veterans Affairs Medical Center,FED
+472,Takeda,INDUSTRY
+473,Zinfandel Pharmaceuticals Inc.,INDUSTRY
+474,"Dong-A Pharmaceutical Co., Ltd.",INDUSTRY
+475,University of Minnesota,OTHER
+476,University of St Thomas,UNKNOWN
+477,"Otsuka Pharmaceutical Co., Ltd.",INDUSTRY
+478,University of Pennsylvania,OTHER
+479,London Health Sciences Centre Research Institute OR Lawson Research Institute of St. Joseph's,OTHER
+480,"Mirai Iryo Research Center, Inc.",OTHER
+481,Fundación para la Investigación del Hospital Clínico de Valencia,OTHER
+482,University of Valencia,OTHER
+483,Bayside Health,OTHER_GOV
+484,Banner Alzheimer's Institute,OTHER
+485,University of Kansas Medical Center,OTHER
+486,Oslo University Hospital,OTHER
+487,Sykehuset i Vestfold HF,OTHER
+488,Prof Brian Lawlor,OTHER
+489,"University of Dublin, Trinity College",OTHER
+490,Molecular Medicine Ireland LBG,UNKNOWN
+491,Alzheimer Europe,OTHER
+492,"Archer Pharmaceuticals, Inc.",INDUSTRY
+493,E-Search Limited,UNKNOWN
+494,University College Dublin,OTHER
+495,Istituto Di Ricerche Farmacologiche Mario Negri,OTHER
+496,Szeged University,OTHER
+497,Göteborg University,OTHER
+498,University College Cork,OTHER
+499,Aristotle University Of Thessaloniki,OTHER
+500,Stichting Katholieke Universiteit,OTHER
+501,Hillel Grossman,OTHER
+502,ACADIA Pharmaceuticals Inc.,INDUSTRY
+503,"ReXceptor, Inc.",INDUSTRY
+504,"Russell Swerdlow, MD",OTHER
+505,"Intra-Cellular Therapies, Inc.",INDUSTRY
+506,Weston Brain Institute,OTHER
+507,"Kyowa Kirin Co., Ltd.",INDUSTRY
+508,"Kyowa Hakko Kirin Pharma, Inc.",INDUSTRY
+509,"Ausio Pharmaceuticals, LLC",INDUSTRY
+510,Fondation Plan Alzheimer,OTHER
+511,Yale University,OTHER
+512,Daniela Moga,OTHER
+513,"Chase Pharmaceuticals Corporation, an affiliate of Allergan plc",INDUSTRY
+514,Basque Health Service,OTHER_GOV
+515,American Society Of Thermalism And Climatology Inc,OTHER
+516,Bruyère Health Research Institute.,OTHER
+517,University of Ottawa,OTHER
+518,"Magceutics, Inc.",INDUSTRY
+519,"Neurotrope Bioscience, Inc.",INDUSTRY
+520,Universidade Estadual Paulista Júlio de Mesquita Filho,OTHER
+521,Coordenação de Aperfeiçoamento de Pessoal de Nível Superior.,OTHER_GOV
+522,Ybrain Inc.,INDUSTRY
+523,Tan Tock Seng Hospital,OTHER
+524,Anavex Life Sciences Corp.,INDUSTRY
+525,German Center for Neurodegenerative Diseases (DZNE),OTHER
+526,"Beijing Pins Medical Co., Ltd",INDUSTRY
+527,Beijing Tiantan Hospital,OTHER
+528,Slovak Academy of Sciences,OTHER_GOV
+529,University Hospital Bratislava,OTHER
+530,Northwestern University,OTHER
+531,Patient-Centered Outcomes Research Institute,OTHER
+532,"Alkahest, Inc.",INDUSTRY
+533,Practitioners Alliance Network,OTHER
+534,"University Hospital, Montpellier",OTHER
+535,International Atomic Energy Agency,OTHER_GOV
+536,"Ministry for Health and Solidarity, France",OTHER_GOV
+537,Carnegie Mellon University,OTHER
+538,Sara Varea,OTHER
+539,Utah State University,OTHER
+540,Nxera Pharma UK Limited,INDUSTRY
+541,Burke Rehabilitation Hospital,OTHER
+542,Montefiore Medical Center,OTHER
+543,France Alzheimer,OTHER
+544,"Laboratoire APEMAC :Maladies chroniques, santé perçue, processus d adaptation, France",UNKNOWN
+545,Tufts Medical Center,OTHER
+546,"Bariatric Medicine Institute, Salt Lake City, UT",OTHER
+547,LifeLong Marin Adult Day Health Center,OTHER
+548,"Institute on Aging, San Francisco, CA",OTHER
+549,Catholic Charities,OTHER
+550,Alzheimer's Services of the East Bay,OTHER
+551,Bayview Hunters Point Adult Day Health Center,OTHER
+552,"Primrose Alzheimer's Living, Inc",OTHER
+553,"National Center of Neurology and Psychiatry, Japan",OTHER
+554,ETH Zurich,OTHER
+555,University of Oklahoma,OTHER
+556,OU Medical Center,UNKNOWN
+557,Oklahoma Shared Clinical and Translational Resources,OTHER
+558,Corewell Health East,OTHER
+559,Pharnext S.C.A.,OTHER
+560,Ascopharm Groupe Novasco,OTHER
+561,Judit Pich Martínez,OTHER
+562,UConn Health,OTHER
+563,Roche Pharma AG,INDUSTRY
+564,The University of Texas Health Science Center at San Antonio,OTHER
+565,Texas Alzheimer's Research and Care Consortium,OTHER
+566,Baylor College of Medicine,OTHER
+567,"GliaCure, Inc.",INDUSTRY
+568,Vivoryon Therapeutics N.V.,INDUSTRY
+569,Julius Clinical,INDUSTRY
+570,Ewha Womans University Mokdong Hospital,OTHER
+571,EIP Pharma Inc,INDUSTRY
+572,York University,OTHER
+573,"Central Institute of Mental Health, Mannheim",OTHER
+574,National Neuroscience Institute,OTHER
+575,Universita di Verona,OTHER
+576,"Mons. Mazzali Foundation (Mantua, Italy)",UNKNOWN
+577,"Botanicure Co., Ltd.",INDUSTRY
+578,A2 Healthcare Taiwan Corporation,INDUSTRY
+579,Janssen Pharmaceuticals,INDUSTRY
+580,Rennes University Hospital,OTHER
+581,Mylan Inc.,INDUSTRY
+582,University of Tromso,OTHER
+583,"Centre National de la Recherche Scientifique, France",OTHER
+584,University of Poitiers,OTHER
+585,University of Bordeaux,OTHER
+586,Boston University,OTHER
+587,Wallace H. Coulter Foundation,OTHER
+588,Chippewa Valley Eye Clinic,OTHER
+589,TA-Sciences,UNKNOWN
+590,NeuroGenetic Pharmaceuticals Inc,INDUSTRY
+591,Brain & Behavior Research Foundation,OTHER
+592,Erchonia Corporation,INDUSTRY
+593,WCCT Global,INDUSTRY
+594,P1vital Limited,INDUSTRY
+595,"AZTherapies, Inc.",INDUSTRY
+596,PharmaConsulting Group,UNKNOWN
+597,KCAS Bio,UNKNOWN
+598,APCER Life Sciences,UNKNOWN
+599,Asan Medical Center,OTHER
+600,Myongji Hospital,OTHER
+601,Seoul National University Bundang Hospital,OTHER
+602,Seoul St. Mary's Hospital,OTHER
+603,Chung-Ang University,OTHER
+604,United Neuroscience Ltd.,INDUSTRY
+605,"T3D Therapeutics, Inc.",INDUSTRY
+606,Amgen,INDUSTRY
+607,Central Hospital Saint Quentin,OTHER_GOV
+608,Suven Life Sciences Limited,INDUSTRY
+609,Axovant Sciences Ltd.,INDUSTRY
+610,Russell Swerdlow,OTHER
+611,Longeveron Inc.,INDUSTRY
+612,Hebrew SeniorLife,OTHER
+613,Genesis HealthCare,OTHER
+614,PruittHealth,OTHER
+615,Methodological and quality of life unit in oncology (CHRU de Besançon),UNKNOWN
+616,University of Franche-Comté,OTHER
+617,University of Burgundy,OTHER
+618,Pôle de Gérontologie Interrégional Bourgogne et Franche-Comté,UNKNOWN
+619,CARSAT Bourgogne et Franche-Comté,UNKNOWN
+620,CCAS of Dijon,UNKNOWN
+621,CCAS of Besançon,UNKNOWN
+622,CCAS of Montbéliard,UNKNOWN
+623,Burgundy Regional Council,UNKNOWN
+624,Franche-Comté Regional Council,UNKNOWN
+625,The Municipality of Besançon,UNKNOWN
+626,The Municipality of Dijon,UNKNOWN
+627,General Council of the Doubs,UNKNOWN
+628,General Council of the Territoire de Belfort,UNKNOWN
+629,Collectif Inter Associatif Sur la Sante Bourgogne,UNKNOWN
+630,Union Régionale Interfédérale des Œuvres et Organismes Privés Sanitaires Bourgogne,UNKNOWN
+631,Association Gérontopôle Pierre Pfitzenmeyer,UNKNOWN
+632,Pôle de compétitivité Vitagora Goût-Nutrition-Santé,UNKNOWN
+633,National Old Age Insurance Fund for Employees (CNAVTS),OTHER
+634,Sheerbrooke Gérontopôle,UNKNOWN
+635,Institut Régional de Vieillissement (IRV),UNKNOWN
+636,Roche Foundation,UNKNOWN
+637,"Ligue contre le cancer, France",OTHER
+638,"National Cancer Institute, France",OTHER_GOV
+639,Quality of life and cancer clinical research platform,UNKNOWN
+640,Institut de Recherches Internationales Servier,OTHER
+641,Thunder Bay Regional Health Research Institute,OTHER
+642,Lakehead University,OTHER
+643,Thunder Bay Regional Health Sciences Centre,OTHER
+644,Tetra Discovery Partners,INDUSTRY
+645,Daewoong Pharmaceutical Co. LTD.,INDUSTRY
+646,Jae Seung Kim,OTHER
+647,Korea Health Industry Development Institute,OTHER_GOV
+648,Medical University of Vienna,OTHER
+649,Centre Hospitalier Universitaire de Saint Etienne,OTHER
+650,South China Research Center for Stem Cell and Regenerative Medicine,OTHER
+651,Guangzhou General Hospital of Guangzhou Military Command,OTHER
+652,"Third Affiliated Hospital, Sun Yat-Sen University",OTHER
+653,Georgetown University,OTHER
+654,National Institute on Deafness and Other Communication Disorders (NIDCD),NIH
+655,Azienda Sanitaria Locale N.1 dell'Umbria,OTHER
+656,Azienda Ospedaliera di Perugia,OTHER
+657,"S. Maria Hospital, Terni",OTHER
+658,Azienda Unità Sanitaria Locale Umbria n. 2,UNKNOWN
+659,University of Central Florida,OTHER
+660,Alzheimer's and Dementia Resource Center,UNKNOWN
+661,"Dongkook Pharmaceutical Co., Ltd.",INDUSTRY
+662,Florida State University,OTHER
+663,Florida Department of Health,OTHER_GOV
+664,Douglas Mental Health University Institute,OTHER
+665,McGill University,OTHER
+666,"Tammie L. S. Benzinger, MD, PhD",OTHER
+667,Université de Sherbrooke,OTHER
+668,Fondation Vitae,OTHER
+669,"University of North Carolina, Chapel Hill",OTHER
+670,Actinogen Medical,INDUSTRY
+671,"Western University, Canada",OTHER
+672,Unity Health Toronto,OTHER
+673,Michael Garron Hospital,OTHER
+674,Providence Healthcare,OTHER
+675,"Mount Sinai Hospital, Canada",OTHER
+676,Toronto Central Community Care Access Centre,OTHER
+677,Women's College Hospital,OTHER
+678,University of Milano Bicocca,OTHER
+679,"Brown, Theodore R., M.D., MPH",INDIV
+680,"Xuanwu Hospital, Beijing",OTHER
+681,"Banner Alzheimer's Institute, Phoenix",UNKNOWN
+682,"Translational Genomics Research Institute (TGEN), Phoenix",UNKNOWN
+683,Loma Linda University,OTHER
+684,Federal University of Paraíba,OTHER
+685,Team Foods Colombia S.A.,INDUSTRY
+686,Biopolis S.L.,INDUSTRY
+687,Beijing Friendship Hospital,OTHER
+688,Eisai China Inc.,INDUSTRY
+689,Agence de la Sante et des Services Sociaux du Saguenay-Lac-Saint-Jean,OTHER
+690,Mclean Hospital,OTHER
+691,Miami Jewish Health,UNKNOWN
+692,MD Stem Cells,INDUSTRY
+693,Harvard School of Public Health (HSPH),OTHER
+694,Patrick Lao,OTHER
+695,Sheba Medical Center,OTHER_GOV
+696,"Stemedica Cell Technologies, Inc.",INDUSTRY
+697,Stemedica International SA,UNKNOWN
+698,"University Hospital, Grenoble",OTHER
+699,Altoida,INDUSTRY
+700,Greek Alzheimer's Association and Related Disorders,OTHER
+701,University of Roma La Sapienza,OTHER
+702,IRCCS Centro San Giovanni di Dio Fatebenefratelli,OTHER
+703,Neuromed IRCCS,OTHER
+704,Scripps Health,OTHER
+705,Global Brain Health Institute (GBHI),OTHER
+706,"Takeda Pharmaceuticals International, Inc.",INDUSTRY
+707,Research Center on Computational BioMarkers,OTHER
+708,Bioinformatics and Human Electrophysiology Laboratory,OTHER
+709,Fundacion Clinic per a la Recerca Biomédica,OTHER
+710,University of Barcelona,OTHER
+711,EIT Health,OTHER
+712,"Klinik Hirslanden, Zurich",OTHER
+713,The University of Texas at Dallas,OTHER
+714,"University Hospital, Marseille",OTHER
+715,Versailles Hospital,OTHER
+716,Reims University hospital,OTHER
+717,Centre Hospitalier Princesse Grace,OTHER
+718,The Hong Kong Polytechnic University,OTHER
+719,Seoul National University,OTHER
+720,"Ministry of Science and ICT, Republic of Korea",OTHER_GOV
+721,William Charles Kreisl,OTHER
+722,Charsire Biotechnology Corp.,INDUSTRY
+723,"CHABiotech CO., Ltd",INDUSTRY
+724,Cognition Therapeutics,INDUSTRY
+725,University of Manitoba,OTHER
+726,Ageless Regenerative Institute,INDUSTRY
+727,University of British Columbia,OTHER
+728,University of Texas Southwestern Medical Center,OTHER
+729,Texas Health Resources,OTHER
+730,Michigan State University,OTHER
+731,"Cognoptix, Inc.",INDUSTRY
+732,"University of Turin, Italy",OTHER
+733,"Dong-A ST Co., Ltd.",INDUSTRY
+734,Swiss Federal Institute of Technology,OTHER
+735,"NeuroEM Therapeutics, Inc.",INDUSTRY
+736,"University Diagnostic Institute, Tampa",UNKNOWN
+737,"Invicro, Boston",UNKNOWN
+738,"Left Coast Engineering, Escondido",UNKNOWN
+739,University of Michigan,OTHER
+740,CAMH Foundation,OTHER
+741,"Corium, Inc.",INDUSTRY
+742,University Hospital Center of Martinique,OTHER
+743,InSightec,INDUSTRY
+744,Bioiberica,INDUSTRY
+745,Hugo Lovheim,OTHER
+746,"Proclara Biosciences, Inc.",INDUSTRY
+747,University of Bergen,OTHER
+748,NKS Olaviken Alderspsykiatriske sykehus,UNKNOWN
+749,Bryan Alzheimer's Disease Research Center,UNKNOWN
+750,Duke University Center for the Study of Aging and Human Development,UNKNOWN
+751,University of Calgary,OTHER
+752,"National University Hospital, Singapore",OTHER
+753,Metabolic Therapy Inc.,OTHER
+754,Mediti Pharma Inc.,OTHER
+755,University of Miami,OTHER
+756,"Daehwa Pharmaceutical Co., Ltd.",INDUSTRY
+757,University of Göttingen,OTHER
+758,Aleksandra Stark,OTHER
+759,Brain Chemistry Labs,OTHER
+760,PharmatrophiX Inc.,INDUSTRY
+761,1st Playable Productions,OTHER
+762,Albany Medical College,OTHER
+763,Skidmore College,OTHER
+764,University of Illinois at Urbana-Champaign,OTHER
+765,"University Hospital, Aachen",OTHER
+766,Alzheimer Forschung Initiative e.V.,UNKNOWN
+767,Invicro,OTHER
+768,"Queens College, The City University of New York",OTHER
+769,University of Texas at Austin,OTHER
+770,The First Affiliated Hospital with Nanjing Medical University,OTHER
+771,"University of California, Davis",OTHER
+772,University of South Carolina,OTHER
+773,Asan Foundation,OTHER
+774,Araclon Biotech S.L.,INDUSTRY
+775,Nature Cell Co. Ltd.,INDUSTRY
+776,CarThera,INDUSTRY
+777,BPIfrance,OTHER
+778,Universitat Oberta de Catalunya,OTHER
+779,Consorci Sanitari de Terrassa,OTHER
+780,United States Department of Defense,FED
+781,University Medicine Greifswald,OTHER
+782,Arizona State University,OTHER
+783,Zhejiang Provincial People's Hospital,OTHER
+784,Wei Cuibai,OTHER
+785,Skane University Hospital,OTHER
+786,Lund University,OTHER
+787,Beau Nakamoto,OTHER
+788,"Neuraltus Pharmaceuticals, Inc.",INDUSTRY
+789,GemVax & Kael,INDUSTRY
+790,"Ionis Pharmaceuticals, Inc.",INDUSTRY
+791,"Axsome Therapeutics, Inc.",INDUSTRY
+792,University of Bern,OTHER
+793,Florey Trials,OTHER
+794,The Florey Institute of Neuroscience and Mental Health,OTHER
+795,University of Eastern Finland,OTHER
+796,Universität des Saarlandes,OTHER
+797,I.R.C.C.S. Fondazione Santa Lucia,OTHER
+798,Instituto Nacional de Psiquiatría Dr. Ramón de la Fuente,OTHER
+799,"National Council of Science and Technology, Mexico",OTHER
+800,Adam Boxer,OTHER
+801,"Jiangsu Sheneryang High-tech Co., Ltd",UNKNOWN
+802,University of Chicago,OTHER
+803,Benjamin CALVET,OTHER
+804,"Hospital San Carlos, Madrid",OTHER
+805,Lili smart,UNKNOWN
+806,Regeneris Medical,OTHER
+807,Global Alliance for Regenerative Medicine,OTHER
+808,"Alexander, Robert W., M.D.",INDIV
+809,Regeneris Medical Inc,UNKNOWN
+810,LeonaBio,INDUSTRY
+811,Biotrial Inc.,UNKNOWN
+812,"Environment and Health Group, Inc.",INDUSTRY
+813,Allergan,INDUSTRY
+814,Helse Nord,INDUSTRY
+815,Vielight Inc.,INDUSTRY
+816,Valentina Garibotto,OTHER
+817,University of Florida,OTHER
+818,"Aster Labs, Inc",UNKNOWN
+819,IlDong Pharmaceutical Co Ltd,INDUSTRY
+820,"Samus Therapeutics, Inc.",INDUSTRY
+821,Memorial Sloan Kettering Cancer Center,OTHER
+822,Richard Ronan Murphy,OTHER
+823,Baylor University,OTHER
+824,Cytel Inc.,INDUSTRY
+825,Regulatory and Clinical Research Institute Inc,OTHER
+826,Nestec Ltd.,INDUSTRY
+827,Richard L. Roudebush VA Medical Center,FED
+828,Cleveland State University,OTHER
+829,IntelGenx Corp.,INDUSTRY
+830,Worldwide Clinical Trials,OTHER
+831,Defense Advanced Research Projects Agency,FED
+832,Immungenetics AG,INDUSTRY
+833,Cortexyme Inc.,INDUSTRY
+834,Optina Diagnostics Inc.,INDUSTRY
+835,Hoag Memorial Hospital Presbyterian,OTHER
+836,Institute for Systems Biology,OTHER
+837,Arivale,UNKNOWN
+838,Yuhan Corporation,INDUSTRY
+839,NORCE Norwegian Research Centre AS,OTHER
+840,Bergen Municipality,UNKNOWN
+841,Washington State University,OTHER
+842,"Missouri Breaks Industries Research, Inc.",OTHER
+843,Albert Einstein College of Medicine,OTHER
+844,AgeneBio,INDUSTRY
+845,Oxford University Hospitals NHS Trust,OTHER
+846,Oxford Health NHS Foundation Trust,OTHER_GOV
+847,"Northumberland, Tyne and Wear NHS Foundation Trust",OTHER
+848,UCB Pharma,INDUSTRY
+849,University of Alabama at Birmingham,OTHER
+850,Alzheimer's Research and Prevention Foundation,OTHER
+851,"Neurocentria, Inc.",INDUSTRY
+852,Ohio State University,OTHER
+853,Amylyx Pharmaceuticals Inc.,INDUSTRY
+854,Grand Valley State University,OTHER
+855,"Biomed Industries, Inc.",INDUSTRY
+856,Georgia Institute of Technology,OTHER
+857,Ethypharm,INDUSTRY
+858,"Cognito Therapeutics, Inc.",INDUSTRY
+859,"Alkermes, Inc.",INDUSTRY
+860,QPS Netherlands B.V.,INDUSTRY
+861,University Medical Center Groningen,OTHER
+862,Baycrest,OTHER
+863,The University of Texas at Arlington,OTHER
+864,"Biohaven Pharmaceuticals, Inc.",INDUSTRY
+865,Genescient Corporation,INDUSTRY
+866,Anhui Medical University,OTHER
+867,University of Lausanne Hospitals,OTHER
+868,Universitaire Ziekenhuizen KU Leuven,OTHER
+869,Zhejiang Hisun Pharmaceutical Co. Ltd.,INDUSTRY
+870,"AriBio Co., Ltd.",INDUSTRY
+871,"Perseverance Research Center, LLC",OTHER
+872,Cerulean Advanced Fitness and Wellness,UNKNOWN
+873,Lexeo Therapeutics,INDUSTRY
+874,Alector Inc.,INDUSTRY
+875,Tolmar Pharmaceuticals,UNKNOWN
+876,AdventHealth,OTHER
+877,Dr. Phillips Center for the Performing Arts,UNKNOWN
+878,University of Leicester,OTHER
+879,The Dunhill Medical Trust,OTHER
+880,"University Hospitals, Leicester",OTHER
+881,Leicestershire Partnership NHS Trust,OTHER
+882,University of Nottingham,OTHER
+883,Lumosity,INDUSTRY
+884,Dr Sébastien Grenier,OTHER
+885,Université de Montréal,OTHER
+886,Rotman Research Institute at Baycrest,OTHER
+887,University of Texas,OTHER
+888,SafelyYou,INDUSTRY
+889,Theranexus,INDUSTRY
+890,Jewish General Hospital,OTHER
+891,"Aaron Ritter, MD",OTHER
+892,Adam Brickman,OTHER
+893,Lyndra Inc.,INDUSTRY
+894,Nouvelle Clinique Bonnefon,OTHER
+895,"Renew Research, LLC",OTHER
+896,"Navitas Clinical Research, Inc",UNKNOWN
+897,ClinEdge,INDUSTRY
+898,Universidad Católica San Antonio de Murcia,OTHER
+899,Focused Ultrasound Foundation,OTHER
+900,Helse Stavanger HF,OTHER_GOV
+901,The Dam Foundation,OTHER
+902,"The National Association for Public Health, Norway",OTHER_GOV
+903,University of Arizona,OTHER
+904,Pain Therapeutics,INDUSTRY
+905,University of Rhode Island,OTHER
+906,"Ministry of Science and Technology, Taiwan",OTHER_GOV
+907,Denali Therapeutics Inc.,INDUSTRY
+908,José A. Luchsinger,OTHER
+909,George Washington University,OTHER
+910,National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK),NIH
+911,Storz Medical AG,INDUSTRY
+912,Rutgers University,OTHER
+913,Seoul Metropolitan Government,OTHER_GOV
+914,Anavex Australia Pty Ltd.,INDUSTRY
+915,Anavex Germany GmbH,INDUSTRY
+916,Anavex Canada Ltd.,UNKNOWN
+917,Natural Resources Institute Finland,OTHER_GOV
+918,University of Turku,OTHER
+919,Academy of Finland,OTHER
+920,Chong Kun Dang Pharmaceutical,INDUSTRY
+921,Aphios,INDUSTRY
+922,"Jian Pei,MD",OTHER
+923,Huashan Hospital,OTHER
+924,Auburn University,OTHER
+925,"University of California, Berkeley",OTHER
+926,People Power Company,INDUSTRY
+927,"Abrexa Pharmaceuticals, Inc.",INDUSTRY
+928,IQVIA Pty Ltd,INDUSTRY
+929,BrightFocus Foundation,OTHER
+930,Medical University of Graz,OTHER
+931,"Bausch Health Americas, Inc.",INDUSTRY
+932,Universidad Miguel Hernandez de Elche,OTHER
+933,BHT Lifescience Austrailia Pty Ltd.,UNKNOWN
+934,Oryzon Genomics S.A.,INDUSTRY
+935,"University of North Carolina, Greensboro",OTHER
+936,National Yang Ming Chiao Tung University,OTHER
+937,R3 Stem Cell,INDUSTRY
+938,Institut Jerome Lejeune,OTHER
+939,"Five Eleven Pharma, Inc.",INDUSTRY
+940,Anglia Ruskin University,OTHER
+941,University of Melbourne,OTHER
+942,Norwegian Academy of Music,OTHER
+943,University of Applied Sciences Würzburg-Schweinfurt,UNKNOWN
+944,"University School of Physical Education, Krakow, Poland",OTHER
+945,Methodist Homes for the Aged,OTHER
+946,Saffron Hall Trust,UNKNOWN
+947,Cambridgeshire and Peterborough NHS Foundation Trust,OTHER
+948,"Cerveau Technologies, Inc.",INDUSTRY
+949,Technical University of Munich,OTHER
+950,Centre de Recherches sur la Cognition Animale (CRCA - UMR5169 CNRS/UPS),UNKNOWN
+951,Centre de Recherche Cerveau & Cognition (CerCo - UMR5549 CNRS/UPS),UNKNOWN
+952,Toulouse NeuroImaging Center (ToNIC - UMR 1214 Inserm/UPS),UNKNOWN
+953,IHNPS/FHU HoPeS,UNKNOWN
+954,University of Cadiz,OTHER
+955,Centro de Excelencia en Metabolómica y Bioanálisis (CEMBIO),UNKNOWN
+956,Servicio Central de Neuroimagen de la Universidad Pablo de Olavide,UNKNOWN
+957,"Consejería de Salud y Bienestar Social, Andalucía",UNKNOWN
+958,Brent Forester,OTHER
+959,Pine Rest Christian Mental Health Services,OTHER
+960,The Zucker Hillside Hospital,OTHER
+961,Kırıkkale University,OTHER
+962,Texas A & M University Baylor College Of Dentistry,OTHER
+963,"University of Texas, Southwestern Medical Center at Dallas",OTHER
+964,RWTH Aachen University,OTHER
+965,"Inmune Bio, Inc.",INDUSTRY
+966,Prof. Dr. Dieter Willbold,OTHER
+967,"Helmholtz-Gemeinschaft Deutscher Forschungszentren, Germany",UNKNOWN
+968,"NeuroScios, Austria",UNKNOWN
+969,"Triskelion, The Netherlands",UNKNOWN
+970,"Fundación Teófilo Hernando, Spain",OTHER
+971,Neutec Ar-Ge San ve Tic A.Ş,INDUSTRY
+972,"Nuvisan, Germany",UNKNOWN
+973,Buddhist Tzu Chi General Hospital,OTHER
+974,Parc de Salut Mar,OTHER
+975,Hospital del Mar Research Institute (IMIM),OTHER
+976,Peking Union Medical College Hospital,OTHER
+977,"Zhitong Biopharma CO.,LTD",UNKNOWN
+978,University of Genova,OTHER
+979,XuanwuH 2,OTHER
+980,First Hospital of Tsinghua University,OTHER
+981,Beijing Normal University,OTHER
+982,Wisconsin Partnership Program,OTHER
+983,Walter Reed National Military Medical Center,FED
+984,Dokuz Eylul University,OTHER
+985,Sevgi Ozalevli,UNKNOWN
+986,Gorsev Yener,UNKNOWN
+987,Bernard (Barry) Baumel,OTHER
+988,Massachusetts Institute of Technology,OTHER
+989,Istanbul Medipol University Hospital,OTHER
+990,ScandiBio Therapeutics AB,INDUSTRY
+991,Alanya Alaaddin Keykubat University,OTHER
+992,Sahlgrenska University Hospital,OTHER
+993,KTH Royal Institute of Technology,OTHER
+994,Yu-Hsiang Wu,OTHER
+995,Vanderbilt University Medical Center,OTHER
+996,"Pharmazz, Inc.",INDUSTRY
+997,"N & S Neurology Center, A Medical Group, Inc",INDUSTRY
+998,"Marc L Gordon, MD",OTHER
+999,"Janssen Scientific Affairs, LLC",INDUSTRY
+1000,"Neuronascent, Inc.",INDUSTRY
+1001,Spier Family Foundation,UNKNOWN
+1002,"Cassava Sciences, Inc.",INDUSTRY
+1003,"Neil M Rofsky, MD, MHA",OTHER
+1004,Saint John's Cancer Institute,OTHER
+1005,St. Joseph's Healthcare Foundation,OTHER
+1006,GenMont Biotech Incorporation,INDUSTRY
+1007,Universidade do Porto,OTHER
+1008,Fundação para a Ciência e a Tecnologia,OTHER
+1009,Universidad de Almeria,OTHER
+1010,Zealand University Hospital,OTHER
+1011,Filadelfia Epilepsy Hospital,OTHER
+1012,Janssen Pharmaceutica,INDUSTRY
+1013,Council On Spiritual Practices,UNKNOWN
+1014,Heffter Research Institute,OTHER
+1015,Universitair Ziekenhuis Brussel,OTHER
+1016,Libella Gene Therapeutics,INDUSTRY
+1017,"APRINOIA Therapeutics, LLC",INDUSTRY
+1018,Alzheon Inc.,INDUSTRY
+1019,Drexel University,OTHER
+1020,National Center for Advancing Translational Sciences (NCATS),NIH
+1021,Kyung Hee University Hospital at Gangdong,OTHER
+1022,Neurological Associates of West Los Angeles,OTHER
+1023,"Second Affiliated Hospital, Zhejiang University, School of Medicine",OTHER
+1024,Hope Biosciences LLC,INDUSTRY
+1025,Hope Biosciences Research Foundation,INDUSTRY
+1026,"Hyundai Pharmaceutical Co., LTD.",INDUSTRY
+1027,"Clinilabs, Inc.",OTHER
+1028,"University of Geneva, Switzerland",OTHER
+1029,"Ministero della Salute, Italy",OTHER
+1030,Axiom Clinical Research of Florida,UNKNOWN
+1031,MegaNano Biotech,UNKNOWN
+1032,Left Coast Engineering,UNKNOWN
+1033,Consorci Hospitalari de Vic,OTHER
+1034,Beijing Institute of Technology,OTHER
+1035,Aksaray University,OTHER
+1036,"Bijan Najafi, PhD",OTHER
+1037,BioSensics,INDUSTRY
+1038,"University Hospital, Ghent",OTHER
+1039,Temple University,OTHER
+1040,Rhode Island Hospital,OTHER
+1041,Rheintalklinik,UNKNOWN
+1042,Advocate Hospital System,OTHER
+1043,Tianjin Anding Hospital,OTHER
+1044,Gérond'if,OTHER
+1045,Vaccinex Inc.,INDUSTRY
+1046,"DreamFace Technologies, LLC",INDUSTRY
+1047,"University Hospital, Antwerp",OTHER
+1048,Universiteit Antwerpen,OTHER
+1049,Ruijin Hospital,OTHER
+1050,Shanghai AbelZeta Ltd.,INDUSTRY
+1051,Fondation Ophtalmologique Adolphe de Rothschild,NETWORK
+1052,Nelly Pitteloud,OTHER
+1053,MJHS Institute for Innovation in Palliative Care,OTHER
+1054,Stony Brook University,OTHER
+1055,Kyoto University,OTHER
+1056,Mie University,OTHER
+1057,Tokushima University,UNKNOWN
+1058,Tokyo Metropolitan Institute for Geriatrics and Gerontology,UNKNOWN
+1059,Asakayama Hospital,UNKNOWN
+1060,Kawasaki Medical School Hospital,UNKNOWN
+1061,Nagoya City University Hospital,UNKNOWN
+1062,"Time Therapeutics, Inc.",UNKNOWN
+1063,"Towa Pharmaceutical Co.,Ltd.",UNKNOWN
+1064,Eastern Virginia Medical School,OTHER
+1065,Old Dominion University,OTHER
+1066,"Ananda Hemp, Inc.",UNKNOWN
+1067,University of Salamanca,OTHER
+1068,Ali Rezai,OTHER
+1069,AC Immune SA,INDUSTRY
+1070,"Mindful Diagnostics and Therapeutics, LLC",INDUSTRY
+1071,"Boryung Pharmaceutical Co., Ltd",INDUSTRY
+1072,Alzheimer's Clinical Trials Consortium,OTHER
+1073,BeyondBio Inc.,INDUSTRY
+1074,University of Virginia,OTHER
+1075,Congressionally Directed Medical Research Programs,FED
+1076,Cairo University,OTHER
+1077,Nordic Bioscience A/S,INDUSTRY
+1078,Butler Hospital,OTHER
+1079,The Miriam Hospital,OTHER
+1080,Cedars-Sinai Medical Center,OTHER
+1081,Minneapolis Veterans Affairs Medical Center,FED
+1082,Azienda Socio Sanitaria Territoriale degli Spedali Civili di Brescia,OTHER
+1083,"Green Valley (Shanghai) Pharmaceuticals Co., Ltd.",INDUSTRY
+1084,"University of Maryland, Baltimore",OTHER
+1085,Lady Davis Institute,OTHER
+1086,Yonsei University,OTHER
+1087,Maastricht University,OTHER
+1088,"University of Alabama, Tuscaloosa",OTHER
+1089,"The University of Texas Health Science Center, Houston",OTHER
+1090,"The University of Tennessee, Knoxville",OTHER
+1091,"University College, London",OTHER
+1092,Owens Medical Research Foundation,OTHER
+1093,Elizabeth K Rhodus,OTHER
+1094,The University of Hong Kong,OTHER
+1095,Taipei Medical University Shuang Ho Hospital,OTHER
+1096,"Neurotrack Technologies, Inc.",INDUSTRY
+1097,"National Research Council, Spain",OTHER_GOV
+1098,Hospitales Universitarios Virgen del Rocío,OTHER
+1099,Giancarlo Comi,OTHER
+1100,"Eyenuk, Inc.",INDUSTRY
+1101,Malavika Bhaskaranand PhD,UNKNOWN
+1102,Kaushal Solanki,UNKNOWN
+1103,Groupement Interrégional de Recherche Clinique et d'Innovation,OTHER
+1104,Laboratory of excellence DISTALZ,UNKNOWN
+1105,"Région Nord-Pas de Calais, France",OTHER
+1106,Meo coffee,UNKNOWN
+1107,Florida International University,OTHER
+1108,Technical University of Denmark,OTHER
+1109,University of Copenhagen,OTHER
+1110,OptoCeutics,INDUSTRY
+1111,Private Philanthropic Funds,OTHER
+1112,"Supernus Pharmaceuticals, Inc.",INDUSTRY
+1113,Istanbul University - Cerrahpasa,OTHER
+1114,Preventive Medicine Research Institute,OTHER
+1115,Harvard Medical School (HMS and HSDM),OTHER
+1116,Renown Health,OTHER
+1117,University of Paris 5 - Rene Descartes,OTHER
+1118,Joanneum Research Forschungsgesellschaft mbH,OTHER
+1119,AustriaN Red Cross (OeRK),UNKNOWN
+1120,health system intelligence (HS & I),UNKNOWN
+1121,Good Ventures,UNKNOWN
+1122,University of North Texas Health Science Center,OTHER
+1123,Mashhad University of Medical Sciences,OTHER
+1124,Association de Recherche Bibliographique pour les Neurosciences,OTHER
+1125,BioVie Inc.,INDUSTRY
+1126,reMYND,INDUSTRY
+1127,NeuroScios GmbH,UNKNOWN
+1128,"NKGen Biotech, Inc.",INDUSTRY
+1129,Advanced Medical Electronics,OTHER
+1130,Berlin Institute of Health,OTHER
+1131,Federal Agency for Disruptive Innovation - SPRIN-D,UNKNOWN
+1132,Life Molecular Imaging GmbH,INDUSTRY
+1133,Life Molecular Imaging SA.,INDUSTRY
+1134,Bright Cloud International Corp,INDUSTRY
+1135,"Rutgers, The State University of New Jersey",OTHER
+1136,The Methodist Hospital Research Institute,OTHER
+1137,"INRIA, Hybrid team",UNKNOWN
+1138,"Ecole Centrale Nantes, laboratoire Ambiances, Architectures, Urbanités - UMR 1563 CNRS-ECN-ENSAN-ENSAG",UNKNOWN
+1139,Atridia Pty Ltd.,INDUSTRY
+1140,University of Texas Rio Grande Valley,OTHER
+1141,Texas A&M University,OTHER
+1142,"IGC Pharma, LLC",INDUSTRY
+1143,Asceneuron Pty Ltd.,INDUSTRY
+1144,Asceneuron S.A.,INDUSTRY
+1145,Novo Nordisk A/S,INDUSTRY
+1146,"Dongzhimen Hospital, Beijing",OTHER
+1147,LiteCure LLC,INDUSTRY
+1148,Val Lowe,OTHER
+1149,Tisento Therapeutics,INDUSTRY
+1150,"Neurobehavioral Systems, Inc.",INDUSTRY
+1151,Biossil Inc.,INDUSTRY
+1152,Advarra,INDUSTRY
+1153,University of Delaware,OTHER
+1154,Medical University of Lodz,OTHER
+1155,ADM Diagnostics,UNKNOWN
+1156,Shahid Sadoughi University of Medical Sciences and Health Services,OTHER
+1157,National Institute for Medical Research and Development,OTHER
+1158,Yeditepe University,OTHER
+1159,Shipley Foundation,UNKNOWN
+1160,"Elemind Technologies, Inc.",INDUSTRY
+1161,Fitbit LLC,INDUSTRY
+1162,Università degli Studi di Trento,OTHER
+1163,UCB Biopharma SRL,INDUSTRY
+1164,Braingaze,INDUSTRY
+1165,"Partner Therapeutics, Inc.",INDUSTRY
+1166,RIVAGES,OTHER
+1167,"University Hospital, Geneva",OTHER
+1168,HES-SO Valais-Wallis,OTHER
+1169,Hilfiker Roger,UNKNOWN
+1170,University of Mogi das Cruzes,OTHER
+1171,"TrueBinding, Inc.",INDUSTRY
+1172,First Affiliated Hospital of Fujian Medical University,OTHER
+1173,Acumen Pharmaceuticals,INDUSTRY
+1174,Hôpital le Vinatier,OTHER
+1175,National Geriatric Hospital,OTHER_GOV
+1176,University of Medicine and Pharmacy at Ho Chi Minh City,OTHER
+1177,Memphis VA Medical Center,FED
+1178,University of Tennessee,OTHER
+1179,Taichung Veterans General Hospital,OTHER
+1180,"Shanghai Hengrui Pharmaceutical Co., Ltd.",INDUSTRY
+1181,University of Jaén,OTHER
+1182,Avance Clinical Pty Ltd.,INDUSTRY
+1183,Premier Research,OTHER
+1184,Mercy Health,OTHER
+1185,"Steven E Arnold, MD",OTHER
+1186,"National Medical Research Council (NMRC), Singapore",OTHER_GOV
+1187,iPACES LLC,INDUSTRY
+1188,Pacific Brain Health Center,UNKNOWN
+1189,Adirondack Neuropsychological Associates,UNKNOWN
+1190,Kaohsiung Medical University Chung-Ho Memorial Hospital,OTHER
+1191,"China Medical University, China",OTHER
+1192,Proactive Life Inc,INDUSTRY
+1193,Scion NeuroStim,INDUSTRY
+1194,Mark Tuszynski,OTHER
+1195,"Nanjing First Hospital, Nanjing Medical University",OTHER
+1196,Kessler Foundation,OTHER
+1197,Rehabilitation Hospital of Indiana,OTHER
+1198,Norwegian University of Science and Technology,OTHER
+1199,St. Olavs Hospital,OTHER
+1200,AlzeCure Pharma,INDUSTRY
+1201,The Mind Research Network,OTHER
+1202,"Shanghai Institute of Acupuncture, Moxibustion and Meridian",OTHER
+1203,Complejo Hospitalario Universitario de Albacete,OTHER
+1204,ECLEXYS SAGL,UNKNOWN
+1205,The Fraunhofer-Gesellschaft,OTHER
+1206,Klinikum Bielefeld,OTHER
+1207,University of Warwick,OTHER
+1208,University Hospitals Coventry and Warwickshire NHS Trust,OTHER
+1209,University of Castilla-La Mancha,OTHER
+1210,CENTRUL IT PENTRU STIINTA SI TEHNOLOGIE,UNKNOWN
+1211,SRDC YAZILIM ARASTIRMA VE GELISTIRME VE DANISMANLIK TICARET ANONIM SIRKETI,UNKNOWN
+1212,OCTILIUM SAGL,UNKNOWN
+1213,Evon Medics LLC,INDUSTRY
+1214,"Family and Medical Counseling Service, Inc",UNKNOWN
+1215,Medical Home Development Group,UNKNOWN
+1216,Eskisehir Osmangazi University,OTHER
+1217,"KeifeRx, LLC",INDUSTRY
+1218,Sun Pharmaceutical Industries Limited,INDUSTRY
+1219,Hsieh-Hsun Ho,INDUSTRY
+1220,Harvard Pilgrim Health Care,OTHER
+1221,Humana Co.Ltd.,INDUSTRY
+1222,Elevance Health,INDUSTRY
+1223,"HealthCore, Inc.",INDUSTRY
+1224,"University of California, Santa Barbara",OTHER
+1225,"Rendever, Inc.",INDUSTRY
+1226,"Edgewater Safety Systems, Inc.",INDUSTRY
+1227,NewAmsterdam Pharma,INDUSTRY
+1228,U.S. Highbush Blueberry Council,OTHER
+1229,"Union Hospital, Tongji Medical College, Huazhong University of Science and Technology",OTHER
+1230,Infectious Disease Society of America,UNKNOWN
+1231,Neurokine Therapeutics,INDUSTRY
+1232,Emory Goizueta Alzheimer's Disease Research Center (ADRC),UNKNOWN
+1233,"Saint Vincent's Hospital, Korea",OTHER
+1234,Georgia State University,OTHER
+1235,University of Tennessee Medical Center,OTHER
+1236,University of Aberdeen,OTHER
+1237,Alnylam Pharmaceuticals,INDUSTRY
+1238,Vanderbilt Kennedy Center,OTHER
+1239,Fondation Jérôme Lejeune,OTHER
+1240,University of West Attica,OTHER
+1241,"bioRASI, LLC",INDUSTRY
+1242,The Israeli Medical Center for Alzheimer's,OTHER
+1243,Chinese PLA General Hospital,OTHER
+1244,"Maccabi Healthcare Services, Israel",OTHER
+1245,Augmented eXperience E-health Laboratory,OTHER
+1246,Capital Medical University,OTHER
+1247,"Xinjiang Uygur Pharmaceutical Co., Ltd.",INDUSTRY
+1248,Tufts Health Plan,UNKNOWN
+1249,AARP Foundation,OTHER
+1250,Herrick Medical LLC,INDUSTRY
+1251,Hackensack Meridian Health,OTHER
+1252,"Samsung Pharmaceutical Co., Ltd.",INDUSTRY
+1253,"National Endowment for the Arts, United States",FED
+1254,American Association of Retired Persons,UNKNOWN
+1255,Activity Rhythm Solutions Corporation,UNKNOWN
+1256,Association de Musicothérapie Applications et Recherches Cliniques,OTHER
+1257,"Virogenics, Inc.",INDUSTRY
+1258,Celerion,INDUSTRY
+1259,Treeway B.V.,INDUSTRY
+1260,Alzinova AB,INDUSTRY
+1261,CRST Oy,INDUSTRY
+1262,"Seelos Therapeutics, Inc.",INDUSTRY
+1263,"Inventage Lab., Inc.",INDUSTRY
+1264,"MapHabit, Inc.",INDUSTRY
+1265,CaringKind,UNKNOWN
+1266,Tharick Pascoal,OTHER
+1267,"Alzamend Neuro, Inc.",INDUSTRY
+1268,Clemson University,OTHER
+1269,David Wilson,OTHER
+1270,Rio pharmaceuticals Inc.,UNKNOWN
+1271,Daewoong Bio Inc.,INDUSTRY
+1272,Hong Kong Young Women's Christian Association,OTHER
+1273,"Food and Health Bureau, Hong Kong",OTHER_GOV
+1274,"Ashvattha Therapeutics, Inc.",INDUSTRY
+1275,"Fondazione Cariverona, Italy",UNKNOWN
+1276,Hacettepe University,OTHER
+1277,Yuksek Ihtisas University,OTHER
+1278,Gulhane Training and Research Hospital,OTHER_GOV
+1279,Spark Neuro Inc.,INDUSTRY
+1280,Wen-Shiou Pan,OTHER
+1281,Excelsior,INDUSTRY
+1282,Formosa Biomedical Technology Corp.,UNKNOWN
+1283,mandy,INDUSTRY
+1284,Medesis Pharma SA,INDUSTRY
+1285,First Affiliated Hospital Xi'an Jiaotong University,OTHER
+1286,"Alzeca Biosciences, Inc.",INDUSTRY
+1287,pharmtrace klinische Entwicklung GmbH,UNKNOWN
+1288,Centre Hospitalier St Anne,OTHER
+1289,For Drug Consulting,OTHER
+1290,University Of Perugia,OTHER
+1291,Minnesota HealthSolutions,INDUSTRY
+1292,"NeuroPro Therapeutics, Inc.",INDUSTRY
+1293,Geisinger Clinic,OTHER
+1294,"Karuna Therapeutics, Inc., a Bristol Myers Squibb company",INDUSTRY
+1295,Tallaght University Hospital,OTHER
+1296,Hopeful Aging,INDUSTRY
+1297,First Affiliated Hospital of Zhejiang University,OTHER
+1298,Independence Blue Cross,OTHER
+1299,"G2GBio, Inc.",INDUSTRY
+1300,Sinotau Pharmaceutical Group,INDUSTRY
+1301,YMCA of San Francisco,UNKNOWN
+1302,Casa di Cura Privata del Policlinico SpA,OTHER
+1303,Asociación Parkinson Madrid,OTHER
+1304,Universität Münster,OTHER
+1305,Wohlfahrtswerk für Baden-Württemberg,UNKNOWN
+1306,Campus Neurológico Sénior,OTHER
+1307,Carol Davila University of Medicine and Pharmacy,OTHER
+1308,Spitalul Universitar de Urgență București,UNKNOWN
+1309,International Foundation for Integrated Care,UNKNOWN
+1310,Kineticos,UNKNOWN
+1311,Tongji University,OTHER
+1312,APRINOIA Therapeutics,INDUSTRY
+1313,Lutheran Social Service of Minnesota,UNKNOWN
+1314,Immunobrain Checkpoint,INDUSTRY
+1315,BrightOutcome,INDUSTRY
+1316,Tai Chi Foundation,UNKNOWN
+1317,Virginia Polytechnic Institute and State University,OTHER
+1318,Fujian Medical University Union Hospital,OTHER
+1319,Monash University,OTHER
+1320,"National Health and Medical Research Council, Australia",OTHER
+1321,National Taiwan Normal University,OTHER
+1322,Mantis Photonics AB,INDUSTRY
+1323,Blekinge Institute of Technology,OTHER
+1324,Blekinge County Council Hospital,OTHER
+1325,"Cyclo Therapeutics, Inc.",INDUSTRY
+1326,Oak Street Health,UNKNOWN
+1327,University of Illinois Chicago,OTHER
+1328,Haukeland University Hospital,OTHER
+1329,Haraldsplass Deaconess Hospital,OTHER
+1330,Korea Hydro&Nuclear Power Radiation Health Institute,UNKNOWN
+1331,Chungbuk National University Hospital,OTHER
+1332,SMG-SNU Boramae Medical Center,OTHER
+1333,Shaanxi Hospital of Traditional Chinese Medicine,OTHER
+1334,Nestlé Health Science,INDUSTRY
+1335,Institute for Molecular Medicine,OTHER
+1336,Clinartis,INDUSTRY
+1337,"Regeneration Biomedical, Inc.",INDUSTRY
+1338,Ochsner Health System,OTHER
+1339,Providence Health & Services,OTHER
+1340,Lundquist Institute for Biomedical Innovation at Harbor-UCLA Medical Center,OTHER
+1341,China-Japan Friendship Hospital,OTHER
+1342,Chung Shan Medical University,OTHER
+1343,"Oligomerix, Inc",INDUSTRY
+1344,Ospedale San Raffaele,OTHER
+1345,Lucie Bréchet,OTHER
+1346,Istanbul University,OTHER
+1347,Universidad de Murcia,OTHER
+1348,Che-Sheng Chu,OTHER
+1349,Brendan Lucey,OTHER
+1350,"Florida Department of Health, Ed and Ethel Moore Alzheimer's Disease Research Program",UNKNOWN
+1351,Stephanie Grasso,OTHER
+1352,Fundació Institut de Recerca de l'Hospital de la Santa Creu i Sant Pau,OTHER
+1353,Hospital Clinic of Barcelona,OTHER
+1354,Ohio University,OTHER
+1355,Palm Beach State College,UNKNOWN
+1356,University of Sao Paulo General Hospital,OTHER
+1357,Ege University,OTHER
+1358,Instituto Nacional de Ciencias Medicas y Nutricion Salvador Zubiran,OTHER
+1359,Fondazione Policlinico Universitario Agostino Gemelli IRCCS,OTHER
+1360,South China Center For Innovative Pharmaceuticals,OTHER
+1361,Xiangya Hospital of Central South University,OTHER
+1362,"Claritytek, Inc.",INDUSTRY
+1363,Noselab GmbH,INDUSTRY
+1364,SciNeuro,INDUSTRY
+1365,Allyx Therapeutics,INDUSTRY
+1366,Masaryk University,OTHER
+1367,"St. Anne's University Hospital Brno, Czech Republic",OTHER
+1368,Hasan Kalyoncu University,OTHER
+1369,"Mediforum Ltd., Co.",INDUSTRY
+1370,LSK Global Pharma Services Co. Ltd.,UNKNOWN
+1371,Beijing Joekai Biotechnology LLC,INDUSTRY
+1372,Michael J. Fox Foundation for Parkinson's Research,OTHER
+1373,Texas Tech University Health Sciences Center,OTHER
+1374,Texas Tech University,OTHER
+1375,"University of Massachusetts, Amherst",OTHER
+1376,European University Miguel de Cervantes,OTHER
+1377,Asociación de Familiares de Alzheimer de Valladolid,UNKNOWN
+1378,Changping Laboratory,OTHER
+1379,Paul E Schulz,OTHER
+1380,M.D. Anderson Cancer Center,OTHER
+1381,Balchem Corporation,INDUSTRY
+1382,Boston Scientific Corporation,INDUSTRY
+1383,Fraunhofer Institute,UNKNOWN
+1384,Zhejiang University,OTHER
+1385,Prepped Health LLC,INDUSTRY
+1386,Wonju Severance Christian Hospital,OTHER
+1387,Kinto,INDUSTRY
+1388,ReST Therapeutics,INDUSTRY
+1389,Idorsia Pharmaceuticals Ltd.,INDUSTRY
+1390,REGEnLIFE SAS,INDUSTRY
+1391,RCTs,INDUSTRY
+1392,MaineHealth,OTHER
+1393,West Penn Allegheny Health System,OTHER
+1394,UnityPoint Health - Meriter Hospital,UNKNOWN
+1395,MemorialCare Saddleback Medical Center,UNKNOWN
+1396,Brandeis University,OTHER
+1397,Augusta University,OTHER
+1398,"Artery Therapeutics, Inc.",INDUSTRY
+1399,Bezmialem Vakif University,OTHER
+1400,Saglik Bilimleri Universitesi,OTHER
+1401,"Sound Wave Innovation CO., LTD.",INDUSTRY
+1402,Northeastern University,OTHER
+1403,Retirement Research Foundation,OTHER
+1404,Akdeniz University,OTHER
+1405,"Danyang Huichuang Medical Equipment Co., Ltd.",INDUSTRY
+1406,Rehabilitation Hospital Affiliated to National Research Center for Rehabilitation Technical Aids,UNKNOWN
+1407,First Affiliated Hospital of Chongqing Medical University,OTHER
+1408,Deivis de Oliveira guimaraes,NETWORK
+1409,"Retain Health, Inc",OTHER
+1410,American Heart Association,OTHER
+1411,Schaeffer Center for Health Policy & Economics,UNKNOWN
+1412,National Science and Technology Council,FED
+1413,Ascentys Ltd,INDUSTRY
+1414,Tamir Ben-Hur,OTHER
+1415,Hebrew University of Jerusalem,OTHER
+1416,Benjamin Rose Institute on Aging,OTHER
+1417,Xiaofan Xu,OTHER
+1418,Advanced Technology & Communications,INDUSTRY
+1419,Dong-A University Hospital,OTHER
+1420,Chonnam National University Hospital,OTHER
+1421,Chonbuk National University Hospital,OTHER
+1422,Chung-Ang University Gwangmyeong Hospital,OTHER
+1423,Yeungnam University Hospital,OTHER
+1424,Inje University Ilsan Paik Hospital,OTHER
+1425,National Health Insurance Service Ilsan Hospital,OTHER
+1426,Boston University Charles River Campus,OTHER
+1427,Chongqing Medical University,OTHER
+1428,Fingers Brain Health Institute,OTHER
+1429,af Jochnick Foundation,UNKNOWN
+1430,prof. dr. Koen Van Laere,OTHER
+1431,"Fund for Scientific Research, Flanders, Belgium",OTHER
+1432,KU Leuven,OTHER
+1433,First Institute of All Medicines,OTHER
+1434,Kyung Won Chang,OTHER
+1435,PRInnovation GmbH,INDUSTRY
+1436,Priavoid,UNKNOWN
+1437,NeuroSense Therapeutics Ltd.,INDUSTRY
+1438,ki:elements,UNKNOWN
+1439,Johanniter-Unfall-Hilfe e.V.,UNKNOWN
+1440,"NeuroTherapia, Inc.",INDUSTRY
+1441,CRU Early Phase Unit Kistarcsa,UNKNOWN
+1442,Universidad Complutense de Madrid,OTHER
+1443,Hospital Universitario Virgen de la Arrixaca,OTHER
+1444,Universidad Europea de Madrid,OTHER
+1445,Puerta de Hierro University Hospital,OTHER
+1446,Perha Pharmaceuticals,INDUSTRY
+1447,France 2030 program,UNKNOWN
+1448,European Innovation Council,OTHER
+1449,Mostafa Shaban,OTHER
+1450,M. H MediCane Ltd.,INDUSTRY
+1451,Zeng Changhao,OTHER
+1452,DanceStream Projects,OTHER
+1453,Impetus Grants (EIN: 87-1540960),UNKNOWN
+1454,Vestre Viken Hospital Trust,OTHER
+1455,"Clarity Health Technologies, Inc",INDUSTRY
+1456,Indiana University Health,OTHER
+1457,Spanish National Research Council,OTHER_GOV
+1458,"Alzheimer's Disease Expert Lab (ADEL), Inc.",INDUSTRY
+1459,Oscotec Inc.,INDUSTRY
+1460,"Alzheimer's Disease and Related Disorders Association, Inc",OTHER
+1461,"CereMark Pharma, LLC",INDUSTRY
+1462,Robert Wood Johnson Foundation,OTHER
+1463,Universidad de León,OTHER
+1464,Consejo General de Colegios Oficiales de Enfermería España,UNKNOWN
+1465,IRCCS Centro Neurolesi Bonino Pulejo,OTHER
+1466,University of South Australia,OTHER
+1467,Flinders University,OTHER
+1468,Bigespas LTD,INDUSTRY
+1469,Muhammad,OTHER
+1470,Thérèse Jonveaux,UNKNOWN
+1471,Laure Joly,UNKNOWN
+1472,Lucie Hopes,UNKNOWN
+1473,Maia Simon,UNKNOWN
+1474,Franck Schreiner,UNKNOWN
+1475,Copka Sonpashan,OTHER_GOV
+1476,"Vigil Neuroscience, Inc.",INDUSTRY
+1477,The Third Affiliated hospital of Zhejiang Chinese Medical University,OTHER
+1478,University of Exeter,OTHER
+1479,Helse Fonna,OTHER
+1480,"University Hospital, Akershus",OTHER
+1481,University of Alberta,OTHER
+1482,Alberta Health services,OTHER
+1483,CapitalCare,UNKNOWN
+1484,Pharmacobio,INDUSTRY
+1485,"Humana Healthcare Research, Inc.",UNKNOWN
+1486,Carelon Research,OTHER
+1487,Babujinaya Cela,OTHER_GOV
+1488,Sigrid Rausing Trust,OTHER
+1489,"Shanghai Synergy Pharmaceutical Sciences Co., Ltd.",INDUSTRY
+1490,David Franco Castellanos,OTHER
+1491,Jesús Ángel Seco Calvo,UNKNOWN
+1492,Javier Tejada Garcia,UNKNOWN
+1493,Xijing Hospital,OTHER
+1494,Anhui Provincial Hospital,OTHER_GOV
+1495,Luye Pharma Group Ltd.,INDUSTRY
+1496,Erasme University Hospital,OTHER
+1497,Keymed Biosciences Co.Ltd,INDUSTRY
+1498,ZhanYJ,OTHER
+1499,Shanghai Minimally Invasive Surgery Center,OTHER
+1500,Spinogenix,INDUSTRY
+1501,MTI Biotech Inc,INDUSTRY
+1502,National Cheng-Kung University Hospital,OTHER
+1503,Baylor Scott and White Health,OTHER
+1504,Affiliated Hospital of Jiangnan University,OTHER
+1505,NKS Olaviken Gerontopsychiatric Hospital,OTHER
+1506,Zaparackas and Knepper LTD,OTHER
+1507,Nanjing Medical University,OTHER
+1508,"Shenzhen Protgen Co., Ltd.",INDUSTRY
+1509,Tiziana Life Sciences LTD,INDUSTRY
+1510,Fundación para la Lucha contra las Enfermedades Neurológicas de la Infancia,OTHER
+1511,Guang'anmen Hospital of China Academy of Chinese Medical Sciences,OTHER
+1512,Universidad Rey Juan Carlos,OTHER
+1513,The Association for Frontotemporal Degeneration,UNKNOWN
+1514,Amydis Inc.,INDUSTRY
+1515,"Sichuan Jishengtang Pharmaceutical Co., Ltd.",INDUSTRY
+1516,BnH Research,INDUSTRY
+1517,"Neumora Therapeutics, Inc.",INDUSTRY
+1518,Federal University of Latin American Integration,OTHER
+1519,The Scientific and Technological Research Council of Turkey,OTHER
+1520,Guven Health Group,OTHER
+1521,"Noah Pharmaceuticals, Inc.",INDUSTRY
+1522,Laval University,OTHER
+1523,CISSS de Chaudière-Appalaches,OTHER_GOV
+1524,Institut national d'excellence en santé et service sociaux,UNKNOWN
+1525,"Universidad de Ciencias Empresariales y Sociales, Buenos Aires, Argentina",UNKNOWN
+1526,University of Vienna,OTHER
+1527,Universidad Nacional de Entre Rios,OTHER
+1528,"Kinn Municipality, Norway",UNKNOWN
+1529,Oslo Municipality,OTHER_GOV
+1530,Norwegian Association for Music Therapy,UNKNOWN
+1531,Oslo Dementia Association,UNKNOWN
+1532,Centre Hospitalier Universitaire Vaudois,OTHER
+1533,Neuromedical Sp. z o.o.,INDUSTRY
+1534,Insight Research Institute,OTHER
+1535,"Ceresti Health, Inc.",INDUSTRY
+1536,Eastern Switzerland University of Applied Sciences,OTHER
+1537,Laboratory Corporation of America,INDUSTRY
+1538,Nyree Penn,INDUSTRY
+1539,Masimo Corporation,INDUSTRY
+1540,PROSOMNIA Sleep Health & Wellness,INDUSTRY
+1541,GHR Foundation,UNKNOWN
+1542,Private Donors,UNKNOWN
+1543,University of Campania Luigi Vanvitelli,OTHER
+1544,Tang-Du Hospital,OTHER
+1545,Xi'an No.3 Hospital,OTHER_GOV
+1546,"Amsterdam University Medical Centers (UMC), Location Academic Medical Center (AMC)",OTHER
+1547,"National Defense Medical Center, Taiwan",OTHER
+1548,The National Brain Mapping Laboratory (NBML),OTHER
+1549,Leibniz Research Centre for Working Environment and Human Factors,OTHER
+1550,West China Hospital,OTHER
+1551,The First Affiliated Hospital of Zhengzhou University,OTHER
+1552,Tianjin Huanhu Hospital,OTHER
+1553,Shandong Provincial Hospital,OTHER_GOV
+1554,Sun Yat-Sen Memorial Hospital of Sun Yat-Sen University,OTHER
+1555,The Affiliated Nanjing Drum Tower Hospital of Nanjing University Medical School,OTHER
+1556,Sichuan Provincial People's Hospital,OTHER
+1557,Guangzhou Mental Hospital,OTHER
+1558,Sir Run Run Shaw Hospital,OTHER
+1559,Laboratoire EPSYLON,UNKNOWN
+1560,HiDO Technologies,INDUSTRY
+1561,"Insel Gruppe AG, University Hospital Bern",OTHER
+1562,Luo Xinxin,OTHER
+1563,Shenzhen Baoan District People's Hospital,OTHER
+1564,Shenzhen Kangning Hospital,OTHER
+1565,Prevail Infoworks,INDUSTRY
+1566,ProPharma Group,INDUSTRY
+1567,Medotrax UG,UNKNOWN
+1568,"Aleddra, Inc.",INDUSTRY
+1569,Aoyu Li,OTHER
+1570,Shanxi Provincial People's Hospital,OTHER_GOV
+1571,Jasmohan Bajaj,FED
+1572,University of Puerto Rico,OTHER
+1573,Francesca Pistoia,OTHER
+1574,"St. Mary's Research Center, Canada",OTHER
+1575,Technical University of Dortmund,OTHER
+1576,Institute for Research in Fundamental Sciences (IPM),OTHER
+1577,Elixiron Immunotherapeutics Inc.,INDUSTRY
+1578,"ProMis Neurosciences, Inc",INDUSTRY
+1579,Aydan Akkurt Yalçıntürk,OTHER
+1580,NVP Healthcare,INDUSTRY
+1581,Okan University,OTHER
+1582,"University of Western Ontario, Canada",OTHER
+1583,Yanbu Ke,OTHER
+1584,Yuanjiao Yan,OTHER
+1585,VA Boston Healthcare System,FED
+1586,Celgene,INDUSTRY
+1587,"Rsocialform - Geriatria, Lda",OTHER
+1588,"Therini Bio, Inc.",INDUSTRY
+1589,Tel Aviv Medical Center,OTHER
+1590,IRCCS San Raffaele,OTHER
+1591,"Nuravax, Inc.",INDUSTRY
+1592,Arvax,UNKNOWN
+1593,Tabriz University of Medical Sciences,OTHER
+1594,"Lighthouse Pharmaceuticals, Inc.",INDUSTRY
+1595,"Onward Health, Inc",INDUSTRY
+1596,Zybio Inc.,UNKNOWN
+1597,C2N Diagnostics,INDUSTRY
+1598,Visiting Nurse Service of New York,OTHER
+1599,ChenXiaoChun,OTHER
+1600,The First People's Hospital of Jingzhou,OTHER
+1601,"Jiangsu Nhwa Pharmaceutical Co., Ltd.",INDUSTRY
+1602,Voyager Therapeutics,INDUSTRY
+1603,Cornell University,OTHER
+1604,MapLight Therapeutics,INDUSTRY
+1605,University of Strathclyde,OTHER
+1606,NHS Greater Glasgow and Clyde,OTHER
+1607,Peking University First Hospital,OTHER
+1608,"Prof. Lutfu Hanoglu, MD",OTHER
+1609,Zhejiang Provincial Tongde Hospital,OTHER
+1610,"Hangzhou Institute of Medicine (HIM), Chinese Academy of Sciences",OTHER
+1611,"Michael Rafii, MD, PhD",OTHER
+1612,Beijing Municipal Administration of Hospitals,OTHER_GOV
+1613,Hong Kong University of Science and Technology,OTHER
+1614,Brain Canada,OTHER
+1615,Oriental Neurosurgery Evidence-Based-Study Team,OTHER
+1616,"Academia Sinica, Taiwan",OTHER
+1617,Renée Fleming Foundation,UNKNOWN
+1618,NeuroArts Blueprint Initiative,UNKNOWN
+1619,Paul S. Aisen,OTHER
+1620,Vincent Tay Khwee Soon,OTHER
+1621,Changi General Hospital,OTHER
+1622,Pamukkale University,OTHER
+1623,RenJi Hospital,OTHER
+1624,"CIATRIX, INC.",INDUSTRY
+1625,University of Oulu,OTHER
+1626,Canary Speech Inc.,UNKNOWN
+1627,NSC-Therapeutics,INDUSTRY
+1628,Universidad de Antioquia,OTHER
+1629,National Institute for Biomedical Imaging and Bioengineering (NIBIB),NIH
+1630,Gazi University,OTHER
+1631,Akiva Mintz,OTHER
+1632,University of Seville,OTHER
+1633,"NeuroBiogen Co., Ltd",INDUSTRY
+1634,Fundació ACE Institut Català de Neurociències Aplicades,OTHER
+1635,Willem de Haan,OTHER
+1636,University of Amsterdam,OTHER
+1637,Richard Holden,OTHER
+1638,Cruint Global Consulting Pte Ltd,UNKNOWN
+1639,Firalis SA,INDUSTRY
+1640,Pharma-Regist Kft.,UNKNOWN
+1641,Zhejiang Hospital,OTHER
+1642,Shanghai Jiao Tong University School of Medicine,OTHER
+1643,"Università Carlo Cattaneo , Castellanza",UNKNOWN
+1644,Astir s.r.l.,INDUSTRY
+1645,"Wanbangde Pharmaceutical Group Co., LTD",INDUSTRY
+1646,Florida SouthWestern State College,OTHER
+1647,National Taipei University of Nursing and Health Sciences,OTHER
+1648,"Qure Healthcare, LLC",INDUSTRY
+1649,"Beckman Coulter, Inc.",INDUSTRY
+1650,ADvantage Therapeutics,OTHER
+1651,Plans4Care Inc,INDUSTRY
+1652,VA Pittsburgh Healthcare System,FED
+1653,University of Missouri-Columbia,OTHER
+1654,Rune Skovgaard Rasmussen,OTHER
+1655,Herlev Hospital,OTHER
+1656,Klotho Sciences Australia Pty Ltd.,INDUSTRY
+1657,Asia Pacific Institute of Healthy ageing,UNKNOWN
+1658,Associated medical supplies company limited,UNKNOWN
+1659,Dongguan University of Technology,UNKNOWN
+1660,SuZhou Engin Bio-medical Electronics.Co.Ltd.,UNKNOWN
+1661,HudsonAlpha Institute for Biotechnology,OTHER
+1662,Fenerbahce University,OTHER
+1663,"MMI (Medical Microinstruments, Inc.)",INDUSTRY
+1664,University of Saskatchewan,OTHER
+1665,"Center of Molecular Immunology, Cuba",OTHER
+1666,New York University,OTHER
+1667,I-Mab Biopharma US Limited,INDUSTRY
+1668,Moleac Pte Ltd.,INDUSTRY
+1669,Yuan Shen,OTHER
+1670,"Shandong Qilu Stem Cells Engineering Co., Ltd.",INDUSTRY
+1671,Neurology Office of South Florida,NETWORK
+1672,Weston Family Foundation,OTHER
+1673,Regeneron Pharmaceuticals,INDUSTRY
+1674,"Noah Tech, Corp.",INDUSTRY
+1675,Arrowhead Pharmaceuticals,INDUSTRY
+1676,"Covenant Health, US",OTHER
+1677,China Medical University Hospital,OTHER
+1678,eQ8Health Corporation d/b/a CareONE Concierge,INDUSTRY
+1679,Beijing Geriatric Hospital,OTHER
+1680,The Fifth People's Hospital of Datong,UNKNOWN
+1681,Centre Hospitalier Universitaire de Liege,OTHER
+1682,Eklund foundation Malmö,UNKNOWN
+1683,Fundación de Investigación Biomédica - Hospital Universitario de La Princesa,OTHER
+1684,Hospital Universitario Marqués de Valdecilla,OTHER
+1685,Fundación CITA Alzheimer,UNKNOWN
+1686,University Hospital Virgen de las Nieves,OTHER
+1687,Umeå University,OTHER
+1688,"University Hospital, Umeå",OTHER
+1689,Czech Academy of Sciences,OTHER
+1690,Deepsonbio,INDUSTRY
+1691,Burdur Mehmet Akif Ersoy University,OTHER
+1692,Centre Hospitalier Universitaire de la Réunion,OTHER
+1693,"Shanghai Auzone Biological Technology Co., Ltd.",INDUSTRY
+1694,University of the West of Scotland,OTHER
+1695,NHS Lanarkshire,OTHER_GOV
+1696,Maya Henry,OTHER
+1697,Sunnybrook Research Institute,OTHER
+1698,Exciva GmbH,INDUSTRY
+1699,Alzheimer Hellas,UNKNOWN
+1700,General Hospital of Shenyang Military Region,OTHER
+1701,Akeso,INDUSTRY
+1702,Hong Joonpio,OTHER
+1703,UiT The Arctic University of Norway,OTHER
+1704,Second Affiliated Hospital of Nanchang University,OTHER
+1705,Taizhou Second People's Hospital,OTHER
+1706,Taizhou Municipal Bureau of Science and Technology,UNKNOWN
+1707,The Fourth Affiliated Hospital of Zhejiang University School of Medicine,OTHER
+1708,"Department of Experimental Neuroimmunology, University Medicine",UNKNOWN
+1709,"Institute for Clinical Chemistry and Laboratory Medicine, University Medicine Greifswald",UNKNOWN
+1710,"Institute of Biology, Department of Biology, Chemistry, Pharmacy, Freie Universität Berlin",UNKNOWN
+1711,"Michal Schnaider Beeri, Ph.D.",OTHER
+1712,"Halia Therapeutics, Inc.",INDUSTRY
+1713,Bitbrain,INDUSTRY
+1714,Hospital Clínico Universitario Lozano Blesa,OTHER
+1715,Virginia Wesleyan University,OTHER
+1716,Texas Christian University,OTHER
+1717,International Flavors & Fragrances Inc.,UNKNOWN
+1718,NEUROPHET,INDUSTRY
+1719,Ajou University School of Medicine,OTHER
+1720,Carnot Laboratories,INDUSTRY
+1721,JYAMS PET Research & Development Limited,INDUSTRY
+1722,Applied Cognition,INDUSTRY
+1723,"Carrier Biomed (Suzhou) Co., Ltd",UNKNOWN
+1724,Chinese Academy of Sciences,OTHER_GOV
+1725,Lyon Neuroscience Research Center (CRNL),UNKNOWN
+1726,Robert Perneczky,OTHER
+1727,Davos Alzheimer's Collaborative,OTHER
+1728,Villa Beretta Rehabilitation Center,OTHER
+1729,Fondazione I.R.C.C.S. Istituto Neurologico Carlo Besta,OTHER
+1730,"Qilu Pharmaceutical Co., Ltd.",INDUSTRY
+1731,CKD Bio Corporation,INDUSTRY
+1732,Institut de Recerca Biomèdica de Lleida-Fundació Dr. Pifarré (IRBLleida),OTHER
+1733,Center for Eye Research Australia,OTHER
+1734,George Mason University,OTHER
+1735,William H. Donner Foundation,UNKNOWN
+1736,"Shanghai Angecon Biotechnology Co., Ltd.",UNKNOWN
+1737,Faculty Hospital Kralovske Vinohrady,OTHER_GOV
+1738,"Heinrich-Heine University, Duesseldorf",OTHER
+1739,Cenna Biosciences Inc.,INDUSTRY
+1740,Hanyang University,OTHER
+1741,SK Chemicals,UNKNOWN
+1742,Eli Radiopharma,INDUSTRY
+1743,Beijing University of Chemical Technology,UNKNOWN
+1744,Jilin University,OTHER
+1745,First Affiliated Hospital of Wenzhou Medical University,OTHER
+1746,"CellSight Technologies, Inc.",INDUSTRY
+1747,"Merry Life Biomedical Co., Ltd.",INDUSTRY
+1748,University of Vigo,OTHER
+1749,The Association of Relatives of Alzheimer's Patients and Other Dementias of Galicia (Afaga Alzheimer),UNKNOWN
+1750,"Alpha Cognition, Inc",INDUSTRY
+1751,"The Faculty of Nursing and Podiatry, University of Valencia.",UNKNOWN
+1752,Tianjin University,OTHER
+1753,Universidad de Burgos,OTHER
+1754,Scripps Translational Science Institute,OTHER
+1755,Sapient Bioanalytics,UNKNOWN
+1756,TEAL Rise,UNKNOWN
+1757,"23andMe, Inc.",INDUSTRY
+1758,Alamar Biosciences,UNKNOWN
+1759,"Oura Ring, Inc",UNKNOWN
+1760,"Southwest Hospital, China",OTHER
+1761,ChainGen Biopharma Ltd,INDUSTRY
+1762,ChainGen Biopharma (Australia) Pty Ltd,UNKNOWN
+1763,Chi-Ying (Roy) Lin,OTHER
+1764,Juin-Hong Cherng,OTHER
+1765,Tri-Service General Hospital (TSGH),OTHER
+1766,Aragon Institute for Health Research,OTHER
+1767,Hospital Miguel Servet de Zaragoza,UNKNOWN
+1768,Hospital Clínico Zaragoza,UNKNOWN
+1769,Ziauddin University,OTHER
+1770,Alzheimercentrum Amsterdam,OTHER
+1771,Quanterix Corporation (in kind),UNKNOWN
+1772,Shanghai Ninth People's Hospital Affiliated to Shanghai Jiao Tong University,OTHER
+1773,Acta Pharmaceuticals,INDUSTRY
+1774,Evan Thomas,OTHER
+1775,"National Institute for Health Research, United Kingdom",OTHER_GOV
+1776,UK Dementia Research Institute Ltd,UNKNOWN
+1777,Alzheimers Research UK,UNKNOWN
+1778,Arctic Therapeutics,INDUSTRY
+1779,Blueskin AS,INDUSTRY
+1780,Nottinghamshire Healthcare NHS Trust,OTHER_GOV
+1781,"HTA Co., Ltd.",INDUSTRY
+1782,University of Notre Dame,OTHER
+1783,University of Cambridge,OTHER
+1784,Parkinson's UK,OTHER
+1785,The Functional Gut Clinic,OTHER
+1786,Galimedix Therapeutics Inc,INDUSTRY
+1787,Qiang Zhang,OTHER
+1788,Dana-Farber Cancer Institute,OTHER
+1789,Trustees of Dartmouth College,OTHER
+1790,Dartmouth-Hitchcock Medical Center,OTHER
+1791,Northern California Institute of Research and Education,OTHER
+1792,Mayo Clinic Arizona ADRC,UNKNOWN
+1793,Feinstein Institute for Medical Research,OTHER
+1794,Neurocrine Biosciences,INDUSTRY
+1795,Jun Xu,OTHER
+1796,Shanghai Jinze Biotechnology Co. Ltd.,UNKNOWN
+1797,Callahan-Young LLC DBA Jigsawdio,INDUSTRY
+1798,"Charles University, Czech Republic",OTHER
+1799,Valme University Hospital,OTHER
+1800,Universidad de Granada,OTHER
+1801,Maimónides Biomedical Research Institute of Córdoba,OTHER
+1802,Hospital Universitario Reina Sofia de Cordoba,OTHER_GOV
+1803,Universidad Pablo de Olavide,OTHER
+1804,University of Siena,OTHER
+1805,Daniel Maliszewski,OTHER
+1806,Janusz Korczak Provincial Specialist Hospital in Słupsk,UNKNOWN
+1807,"University Clinical Centre, Gdansk",OTHER
+1808,ReadyCure Inc.,INDUSTRY
+1809,Attune Neurosciences Inc,INDUSTRY
+1810,Gates Ventures,UNKNOWN
+1811,Neumous Inc.,INDUSTRY
+1812,Azienda Usl di Bologna,OTHER_GOV
+1813,IRCCS San Raffaele Roma,OTHER
+1814,"Beijing Suncadia Pharmaceuticals Co., Ltd",INDUSTRY
+1815,Vigonvita Life Sciences,INDUSTRY
+1816,Istituti Clinici Scientifici Maugeri SpA,OTHER
+1817,Università degli studi di Trieste,UNKNOWN
+1818,IRCCS Policlinico S. Donato,OTHER
+1819,Hospital Rio Hortega,UNKNOWN
+1820,The First Affiliated Hospital of Xiamen University,OTHER
+1821,Centre de Recherche de l'Institut Universitaire de Geriatrie de Montreal,OTHER
+1822,Centre Interdisciplinaire de Recherche en Réadaptation et Intégration Sociale,OTHER
+1823,Rotman Research Institute,UNKNOWN
+1824,"Centre d'excellence de Québec, CIUSSS-CN",UNKNOWN
+1825,CCNA at the Lady Davis Institute/Jewish General Hospital,UNKNOWN
+1826,Alzheimer's Disease Cooperative Study,UNKNOWN
+1827,Dartmouth College,OTHER
+1828,City University Malaysia,OTHER
+1829,Chongqing Shapingba District Changfu Elderly Apartment,UNKNOWN
+1830,Hopitaux de Saint-Maurice,OTHER
+1831,GIRCI Ile de France,UNKNOWN
