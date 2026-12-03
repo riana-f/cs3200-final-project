@@ -155,7 +155,36 @@ ORDER BY trials DESC
 LIMIT 10;
 
 
--- Q7: (Sara) Sponsors and sites -- add when ready.
+
+-- Q7: Which organizations lead the most Alzheimer's clinical trials?
+-- Tables: sponsor, trial_sponsor (Sara)
+-- Shows: Lead sponsors ranked by number of distinct trials.
+
+SELECT s.sponsor_name,
+       s.agency_class,
+       COUNT(DISTINCT ts.nct_id) AS total_trials
+FROM sponsor s
+JOIN trial_sponsor ts
+    ON s.sponsor_id = ts.sponsor_id
+WHERE UPPER(ts.lead_or_collaborator) = 'LEAD'
+GROUP BY s.sponsor_id, s.sponsor_name, s.agency_class
+ORDER BY total_trials DESC;
+
+
+-- Q8: Which countries host the most Alzheimer's clinical trials?
+-- Tables: site, trial_site (Sara)
+-- Shows: Countries ranked by distinct trials and research sites.
+
+SELECT s.country,
+       COUNT(DISTINCT ts.nct_id) AS total_trials,
+       COUNT(DISTINCT s.site_id) AS total_sites
+FROM site s
+JOIN trial_site ts
+    ON s.site_id = ts.site_id
+WHERE s.country IS NOT NULL
+GROUP BY s.country
+ORDER BY total_trials DESC;
+
 
 
 -- Stored procedure demo: one drug, many names, same history.
