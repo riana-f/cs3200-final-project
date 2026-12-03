@@ -18,7 +18,7 @@ CHEMBL1201496,Insulin receptor agonist,AGONIST,CHEMBL1981,Insulin receptor,Metab
 CHEMBL1112,Serotonin 2a (5-HT2a) receptor antagonist,ANTAGONIST,CHEMBL224,5-hydroxytryptamine receptor 2A,Serotonergic,Serotonergic
 CHEMBL1201567,Granulocyte colony stimulating factor receptor agonist,AGONIST,CHEMBL1996,Granulocyte colony-stimulating factor receptor,Anti-inflammatory / immune,Anti-inflammatory / immune
 CHEMBL1200904,Monoamine oxidase B inhibitor,INHIBITOR,CHEMBL2039,Amine oxidase [flavin-containing] B,Other neurotransmitter / synaptic,Other neurotransmitter / synaptic
-CHEMBL1201066,Norepinephrine transporter inhibitor,INHIBITOR,CHEMBL222,Sodium-dependent noradrenaline transporter,Other neurotransmitter / synaptic,Other neurotransmitter / synaptic
+CHEMBL1201066,Norepinephrine transporter inhibitor,INHIBITOR,CHEMBL222,Sodium-dependent noradrenaline transporter,Other neurotransmitter / synaptic,Serotonergic
 CHEMBL1200699,Matrix metalloproteinase 7 inhibitor,INHIBITOR,CHEMBL4073,Matrilysin,Anti-inflammatory / immune,Anti-inflammatory / immune
 CHEMBL1200699,Matrix metalloproteinase 8 inhibitor,INHIBITOR,CHEMBL4588,Neutrophil collagenase,Anti-inflammatory / immune,Anti-inflammatory / immune
 CHEMBL1200699,Matrix metalloproteinase 13 inhibitor,INHIBITOR,CHEMBL280,Collagenase 3,Anti-inflammatory / immune,Anti-inflammatory / immune
@@ -68,9 +68,9 @@ CHEMBL1503,Potassium-transporting ATPase inhibitor,INHIBITOR,CHEMBL2095173,Potas
 CHEMBL154,Cyclooxygenase inhibitor,INHIBITOR,CHEMBL2094253,Cyclooxygenase,Anti-inflammatory / immune,Anti-inflammatory / immune
 CHEMBL1201834,Interleukin-1 beta inhibitor,INHIBITOR,CHEMBL1909490,Interleukin-1 beta,Anti-inflammatory / immune,Anti-inflammatory / immune
 CHEMBL122,Cyclooxygenase-2 inhibitor,INHIBITOR,CHEMBL230,Prostaglandin G/H synthase 2,Anti-inflammatory / immune,Anti-inflammatory / immune
-CHEMBL141,DNA inhibitor,INHIBITOR,CHEMBL2363048,DNA,Other,Other
-CHEMBL141,DNA inhibitor,INHIBITOR,CHEMBL2363046,DNA,Other,Other
-CHEMBL141,DNA inhibitor,INHIBITOR,CHEMBL2363047,DNA,Other,Other
+CHEMBL141,DNA inhibitor,INHIBITOR,CHEMBL2363048,DNA,Other,Anti-infective
+CHEMBL141,DNA inhibitor,INHIBITOR,CHEMBL2363046,DNA,Other,Anti-infective
+CHEMBL141,DNA inhibitor,INHIBITOR,CHEMBL2363047,DNA,Other,Anti-infective
 CHEMBL1421,SRC inhibitor,INHIBITOR,CHEMBL2363074,SRC,Kinase / growth factor,Kinase / growth factor
 CHEMBL1440,Bacterial 70S ribosome inhibitor,INHIBITOR,CHEMBL2363135,Bacterial 70S ribosome,Anti-infective,Anti-infective
 CHEMBL1201670,Granulocyte-macrophage colony-stimulating factor receptor agonist,AGONIST,CHEMBL2364169,Granulocyte-macrophage colony-stimulating factor receptor,Anti-inflammatory / immune,Anti-inflammatory / immune
@@ -159,7 +159,7 @@ CHEMBL2219415,Diagnostic agent,,,,Diagnostic / imaging,Diagnostic / imaging
 CHEMBL2111051,Muscarinic acetylcholine receptor M1 agonist,AGONIST,CHEMBL216,Muscarinic acetylcholine receptor M1,Cholinergic receptor,Cholinergic receptor
 CHEMBL2109219,Biological vaccine - induces immune response,,,,Other,Anti-infective
 CHEMBL2108328,Amyloid-beta A4 protein vaccine antigen,VACCINE ANTIGEN,CHEMBL2487,Amyloid-beta precursor protein,Anti-amyloid,Anti-amyloid
-CHEMBL2108875,Tetanus toxoid vaccine antigen,VACCINE ANTIGEN,CHEMBL5500295,Tetanus toxoid,Other,Other
+CHEMBL2108875,Tetanus toxoid vaccine antigen,VACCINE ANTIGEN,CHEMBL5500295,Tetanus toxoid,Other,Anti-infective
 CHEMBL271220,Glucocorticoid receptor antagonist,ANTAGONIST,CHEMBL2034,Glucocorticoid receptor,Hormone / nuclear receptor,Hormone / nuclear receptor
 CHEMBL3545176,Peroxisome proliferator-activated receptor delta agonist,AGONIST,CHEMBL3979,Peroxisome proliferator-activated receptor delta,Metabolic,Metabolic
 CHEMBL3545176,Peroxisome proliferator-activated receptor gamma agonist,AGONIST,CHEMBL235,Peroxisome proliferator-activated receptor gamma,Metabolic,Metabolic
@@ -220,8 +220,8 @@ CHEMBL4117187,Serotonin 6 (5-HT6) receptor antagonist,ANTAGONIST,CHEMBL3371,5-hy
 CHEMBL395280,Acetylcholinesterase inhibitor,INHIBITOR,CHEMBL220,Acetylcholinesterase,Cholinesterase inhibitor,Cholinesterase inhibitor
 CHEMBL4206492,Phosphodiesterase 9A inhibitor,INHIBITOR,CHEMBL3535,"High affinity cGMP-specific 3',5'-cyclic phosphodiesterase 9A",Other neurotransmitter / synaptic,Other neurotransmitter / synaptic
 CHEMBL4297312,Alpha-2c adrenergic receptor antagonist,ANTAGONIST,CHEMBL1916,Alpha-2C adrenergic receptor,Other neurotransmitter / synaptic,Other neurotransmitter / synaptic
-CHEMBL3833369,Supplement,,,,Other,Other
-CHEMBL405110,Soluble guanylate cyclase inhibitor,INHIBITOR,CHEMBL2111348,Soluble guanylate cyclase,Vascular,Vascular
+CHEMBL3833369,Supplement,,,,Other,Metabolic
+CHEMBL405110,Soluble guanylate cyclase inhibitor,INHIBITOR,CHEMBL2111348,Soluble guanylate cyclase,Vascular,Anti-tau
 CHEMBL3707247,Sphingosine 1-phosphate receptor 5 modulator,MODULATOR,CHEMBL2274,Sphingosine 1-phosphate receptor 5,Anti-inflammatory / immune,Anti-inflammatory / immune
 CHEMBL457,Peroxisome proliferator-activated receptor alpha agonist,AGONIST,CHEMBL239,Peroxisome proliferator-activated receptor alpha,Metabolic,Metabolic
 CHEMBL465,Cannabinoid CB1 receptor agonist,AGONIST,CHEMBL218,Cannabinoid receptor 1,Other neurotransmitter / synaptic,Other neurotransmitter / synaptic
@@ -242,7 +242,7 @@ CHEMBL4297884,Semaphorin-4D inhibitor,INHIBITOR,CHEMBL4630887,Semaphorin-4D,Anti
 CHEMBL4594351,Muscarinic acetylcholine receptor M1 positive allosteric modulator,POSITIVE ALLOSTERIC MODULATOR,CHEMBL216,Muscarinic acetylcholine receptor M1,Cholinergic receptor,Cholinergic receptor
 CHEMBL4650397,Unknown,,,,Other,Anti-inflammatory / immune
 CHEMBL4650402,Microtubule-associated protein tau inhibitor,INHIBITOR,CHEMBL1293224,Microtubule-associated protein tau,Anti-tau,Anti-tau
-CHEMBL4650230,Filamin-A positive modulator,POSITIVE MODULATOR,CHEMBL4804243,Filamin-A,Other,Other
+CHEMBL4650230,Filamin-A positive modulator,POSITIVE MODULATOR,CHEMBL4804243,Filamin-A,Other,Anti-amyloid
 CHEMBL4650301,Amyloid-beta A4 protein stabiliser,STABILISER,CHEMBL2487,Amyloid-beta precursor protein,Anti-amyloid,Anti-amyloid
 CHEMBL4594612,Microtubule-associated protein tau inhibitor,INHIBITOR,CHEMBL1293224,Microtubule-associated protein tau,Anti-tau,Anti-tau
 CHEMBL4650352,Diagnostic,,,,Diagnostic / imaging,Diagnostic / imaging
@@ -301,3 +301,227 @@ CHEMBL600,Glutathione precursor,,,,Other,Other
 CHEMBL600,Mycolytic,,,,Other,Other
 CHEMBL6068431,Acetylcholinesterase inhibitor,INHIBITOR,CHEMBL220,Acetylcholinesterase,Cholinesterase inhibitor,Cholinesterase inhibitor
 CHEMBL81,Estrogen receptor modulator,MODULATOR,CHEMBL206,Estrogen receptor,Hormone / nuclear receptor,Hormone / nuclear receptor
+CHEMBL1200511,Gonadotropin-releasing hormone receptor agonist,AGONIST,CHEMBL1855,Gonadotropin-releasing hormone receptor,Hormone / nuclear receptor,Hormone / nuclear receptor
+CHEMBL1200516,Gonadotropin-releasing hormone receptor agonist,AGONIST,CHEMBL1855,Gonadotropin-releasing hormone receptor,Hormone / nuclear receptor,Hormone / nuclear receptor
+CHEMBL433,Succinate semialdehyde dehydrogenase inhibitor,INHIBITOR,CHEMBL1911,"Succinate-semialdehyde dehydrogenase, mitochondrial",Other neurotransmitter / synaptic,Other neurotransmitter / synaptic
+CHEMBL6067972,Neuronal acetylcholine receptor; alpha4/beta2 agonist,AGONIST,CHEMBL1907589,Neuronal acetylcholine receptor; alpha4/beta2,Cholinergic receptor,Cholinergic receptor
+CHEMBL690,HMG-CoA reductase inhibitor,INHIBITOR,CHEMBL402,3-hydroxy-3-methylglutaryl-coenzyme A reductase,Metabolic,Metabolic
+CHEMBL1200569,Adenosine receptor antagonist,ANTAGONIST,CHEMBL2111329,Adenosine receptor,Other neurotransmitter / synaptic,Other neurotransmitter / synaptic
+CHEMBL4802223,Gonadotropin-releasing hormone receptor agonist,AGONIST,CHEMBL1855,Gonadotropin-releasing hormone receptor,Hormone / nuclear receptor,Hormone / nuclear receptor
+CHEMBL2359670,Dopamine D2 receptor antagonist,ANTAGONIST,CHEMBL217,D(2) dopamine receptor,Other neurotransmitter / synaptic,Other neurotransmitter / synaptic
+CHEMBL3989478,Dopamine D2 receptor antagonist,ANTAGONIST,CHEMBL217,D(2) dopamine receptor,Other neurotransmitter / synaptic,Other neurotransmitter / synaptic
+CHEMBL1200322,Serotonin transporter inhibitor,INHIBITOR,CHEMBL228,Sodium-dependent serotonin transporter,Serotonergic,Serotonergic
+CHEMBL843,Peroxisome proliferator-activated receptor gamma agonist,AGONIST,CHEMBL235,Peroxisome proliferator-activated receptor gamma,Metabolic,Metabolic
+CHEMBL1200772,Vitamin k epoxide reductase complex subunit 1 isoform 1 inhibitor,INHIBITOR,CHEMBL1930,Vitamin K epoxide reductase complex subunit 1,Other,Vascular
+CHEMBL1200879,Vitamin k epoxide reductase complex subunit 1 isoform 1 inhibitor,INHIBITOR,CHEMBL1930,Vitamin K epoxide reductase complex subunit 1,Other,Vascular
+CHEMBL1201775,Phenylalanine-4-hydroxylase activator,ACTIVATOR,CHEMBL3076,Phenylalanine-4-hydroxylase,Other,Other
+CHEMBL2364574,Matrix metalloproteinase 7 inhibitor,INHIBITOR,CHEMBL4073,Matrilysin,Anti-inflammatory / immune,Anti-inflammatory / immune
+CHEMBL3989740,Matrix metalloproteinase 7 inhibitor,INHIBITOR,CHEMBL4073,Matrilysin,Anti-inflammatory / immune,Anti-inflammatory / immune
+CHEMBL2364574,Matrix metalloproteinase 8 inhibitor,INHIBITOR,CHEMBL4588,Neutrophil collagenase,Anti-inflammatory / immune,Anti-inflammatory / immune
+CHEMBL3989740,Matrix metalloproteinase 8 inhibitor,INHIBITOR,CHEMBL4588,Neutrophil collagenase,Anti-inflammatory / immune,Anti-inflammatory / immune
+CHEMBL2364574,Matrix metalloproteinase 13 inhibitor,INHIBITOR,CHEMBL280,Collagenase 3,Anti-inflammatory / immune,Anti-inflammatory / immune
+CHEMBL3989740,Matrix metalloproteinase 13 inhibitor,INHIBITOR,CHEMBL280,Collagenase 3,Anti-inflammatory / immune,Anti-inflammatory / immune
+CHEMBL3989740,Matrix metalloproteinase-1 inhibitor,INHIBITOR,CHEMBL332,Interstitial collagenase,Anti-inflammatory / immune,Anti-inflammatory / immune
+CHEMBL2364574,Matrix metalloproteinase-1 inhibitor,INHIBITOR,CHEMBL332,Interstitial collagenase,Anti-inflammatory / immune,Anti-inflammatory / immune
+CHEMBL1237061,HMG-CoA reductase inhibitor,INHIBITOR,CHEMBL402,3-hydroxy-3-methylglutaryl-coenzyme A reductase,Metabolic,Metabolic
+CHEMBL1567328,Potassium-transporting ATPase inhibitor,INHIBITOR,CHEMBL2095173,Potassium-transporting ATPase,Other,Other
+CHEMBL1201470,Opioid receptors; mu/kappa/delta agonist,AGONIST,CHEMBL2095181,Opioid receptors; mu/kappa/delta,Other neurotransmitter / synaptic,Other neurotransmitter / synaptic
+CHEMBL3989677,Opioid receptors; mu/kappa/delta agonist,AGONIST,CHEMBL2095181,Opioid receptors; mu/kappa/delta,Other neurotransmitter / synaptic,Other neurotransmitter / synaptic
+CHEMBL1200682,GABA-B receptor agonist,AGONIST,CHEMBL2111463,GABA-B receptor,Other neurotransmitter / synaptic,Other neurotransmitter / synaptic
+CHEMBL3989798,Beta-2 adrenergic receptor agonist,AGONIST,CHEMBL210,Beta-2 adrenergic receptor,Other neurotransmitter / synaptic,Other neurotransmitter / synaptic
+CHEMBL1201110,Human herpesvirus 1 DNA polymerase inhibitor,INHIBITOR,CHEMBL1872,DNA polymerase catalytic subunit,Other,Anti-infective
+CHEMBL1703,Mitochondrial complex I (NADH dehydrogenase) inhibitor,INHIBITOR,CHEMBL2363065,Mitochondrial complex I (NADH dehydrogenase),Other,Metabolic
+CHEMBL454950,Bacterial 70S ribosome inhibitor,INHIBITOR,CHEMBL2363135,Bacterial 70S ribosome,Anti-infective,Anti-infective
+CHEMBL1201071,Bacterial 70S ribosome inhibitor,INHIBITOR,CHEMBL2363135,Bacterial 70S ribosome,Anti-infective,Anti-infective
+CHEMBL1200881,Bacterial 70S ribosome inhibitor,INHIBITOR,CHEMBL2363135,Bacterial 70S ribosome,Anti-infective,Anti-infective
+CHEMBL1201022,Sodium channel alpha subunit blocker,BLOCKER,CHEMBL2331043,Sodium channel alpha subunit,Other neurotransmitter / synaptic,Other neurotransmitter / synaptic
+CHEMBL1200437,Sodium channel alpha subunit blocker,BLOCKER,CHEMBL2331043,Sodium channel alpha subunit,Other neurotransmitter / synaptic,Other neurotransmitter / synaptic
+CHEMBL3707183,Sodium channel alpha subunit blocker,BLOCKER,CHEMBL2331043,Sodium channel alpha subunit,Other neurotransmitter / synaptic,Other neurotransmitter / synaptic
+CHEMBL1703,Mitochondrial glycerol-3-phosphate dehydrogenase inhibitor,INHIBITOR,CHEMBL3391681,"Glycerol-3-phosphate dehydrogenase, mitochondrial",Other,Metabolic
+CHEMBL2105872,Ghrelin receptor agonist,AGONIST,CHEMBL4616,Growth hormone secretagogue receptor type 1,Other,Hormone / nuclear receptor
+CHEMBL3989923,HMG-CoA reductase inhibitor,INHIBITOR,CHEMBL402,3-hydroxy-3-methylglutaryl-coenzyme A reductase,Metabolic,Metabolic
+CHEMBL3989920,HMG-CoA reductase inhibitor,INHIBITOR,CHEMBL402,3-hydroxy-3-methylglutaryl-coenzyme A reductase,Metabolic,Metabolic
+CHEMBL3989740,Bacterial 70S ribosome inhibitor,INHIBITOR,CHEMBL2363135,Bacterial 70S ribosome,Anti-infective,Anti-infective
+CHEMBL4594393,GABA-B receptor agonist,AGONIST,CHEMBL2111463,GABA-B receptor,Other neurotransmitter / synaptic,Other neurotransmitter / synaptic
+CHEMBL4594394,GABA-B receptor agonist,AGONIST,CHEMBL2111463,GABA-B receptor,Other neurotransmitter / synaptic,Other neurotransmitter / synaptic
+CHEMBL4594395,GABA-B receptor agonist,AGONIST,CHEMBL2111463,GABA-B receptor,Other neurotransmitter / synaptic,Other neurotransmitter / synaptic
+CHEMBL1200756,Supplement,,,,Other,Other
+CHEMBL5416410,Bcr/Abl fusion protein inhibitor,INHIBITOR,CHEMBL2096618,Bcr/Abl fusion protein,Kinase / growth factor,Kinase / growth factor
+CHEMBL1200803,Muscarinic acetylcholine receptor M3 antagonist,ANTAGONIST,CHEMBL245,Muscarinic acetylcholine receptor M3,Cholinergic receptor,Cholinergic receptor
+CHEMBL3084748,Muscarinic acetylcholine receptor M3 antagonist,ANTAGONIST,CHEMBL245,Muscarinic acetylcholine receptor M3,Cholinergic receptor,Cholinergic receptor
+CHEMBL1200343,Angiotensin-converting enzyme inhibitor,INHIBITOR,CHEMBL1808,Angiotensin-converting enzyme,Vascular,Vascular
+CHEMBL3833353,"Amylin receptor AMY1, CALCR/RAMP1 agonist",AGONIST,CHEMBL2111189,"Amylin receptor AMY1, CALCR/RAMP1",Other,Metabolic
+CHEMBL3833353,Amylin receptor AMY3; CALCR/RAMP3 agonist,AGONIST,CHEMBL2111190,Amylin receptor AMY3; CALCR/RAMP3,Other,Metabolic
+CHEMBL1558,Adrenergic receptor alpha-1 antagonist,ANTAGONIST,CHEMBL2094251,Adrenergic receptor alpha-1,Other neurotransmitter / synaptic,Other neurotransmitter / synaptic
+CHEMBL1200803,Muscarinic acetylcholine receptor M2 antagonist,ANTAGONIST,CHEMBL211,Muscarinic acetylcholine receptor M2,Cholinergic receptor,Cholinergic receptor
+CHEMBL3084748,Muscarinic acetylcholine receptor M2 antagonist,ANTAGONIST,CHEMBL211,Muscarinic acetylcholine receptor M2,Cholinergic receptor,Cholinergic receptor
+CHEMBL3833353,Amylin receptor AMY2; CALCR/RAMP2 agonist,AGONIST,CHEMBL2364173,Amylin receptor AMY2; CALCR/RAMP2,Other,Metabolic
+CHEMBL3544986,Angiotensin-converting enzyme inhibitor,INHIBITOR,CHEMBL1808,Angiotensin-converting enzyme,Vascular,Vascular
+CHEMBL550495,Reducing agent,,,,Other,Anti-tau
+CHEMBL2106798,Neuronal acetylcholine receptor; alpha9/alpha10 antagonist,ANTAGONIST,CHEMBL2109238,Neuronal acetylcholine receptor; alpha9/alpha10,Cholinergic receptor,Cholinergic receptor
+CHEMBL2106798,Glutamate [NMDA] receptor antagonist,ANTAGONIST,CHEMBL2094124,Glutamate [NMDA] receptor,NMDA antagonist,NMDA antagonist
+CHEMBL4298150,Sphingosine 1-phosphate receptor Edg-1 agonist,AGONIST,CHEMBL4333,Sphingosine 1-phosphate receptor 1,Anti-inflammatory / immune,Anti-inflammatory / immune
+CHEMBL2096655,Diagnostic agent,,,,Diagnostic / imaging,Diagnostic / imaging
+CHEMBL2336050,Muscarinic acetylcholine receptor M4 agonist,AGONIST,CHEMBL1821,Muscarinic acetylcholine receptor M4,Cholinergic receptor,Cholinergic receptor
+CHEMBL2336050,Muscarinic acetylcholine receptor M1 agonist,AGONIST,CHEMBL216,Muscarinic acetylcholine receptor M1,Cholinergic receptor,Cholinergic receptor
+CHEMBL1201740,Tyrosine-protein kinase ABL inhibitor,INHIBITOR,CHEMBL1862,Tyrosine-protein kinase ABL1,Kinase / growth factor,Kinase / growth factor
+CHEMBL3989887,FK506-binding protein 1A inhibitor,INHIBITOR,CHEMBL1902,Peptidyl-prolyl cis-trans isomerase FKBP1A,Anti-inflammatory / immune,Anti-inflammatory / immune
+CHEMBL1200735,Topoisomerase IV inhibitor,INHIBITOR,CHEMBL2363076,Topoisomerase IV,Other,Anti-infective
+CHEMBL1200735,Bacterial DNA gyrase inhibitor,INHIBITOR,CHEMBL2311224,Bacterial DNA gyrase,Anti-infective,Anti-infective
+CHEMBL3182733,D2-like dopamine receptor agonist,AGONIST,CHEMBL2331075,D2-like dopamine receptor,Other neurotransmitter / synaptic,Other neurotransmitter / synaptic
+CHEMBL1201740,Bcr/Abl fusion protein inhibitor,INHIBITOR,CHEMBL2096618,Bcr/Abl fusion protein,Kinase / growth factor,Kinase / growth factor
+CHEMBL535650,Ferriprotoporphyrin IX inhibitor,INHIBITOR,CHEMBL613897,Ferriprotoporphyrin IX,Other,Anti-infective
+CHEMBL74,Unknown,,,,Other,Anti-inflammatory / immune
+CHEMBL3707246,Sphingosine 1-phosphate receptor Edg-1 modulator,MODULATOR,CHEMBL4333,Sphingosine 1-phosphate receptor 1,Anti-inflammatory / immune,Anti-inflammatory / immune
+CHEMBL4650216,Orexin receptor 1 antagonist,ANTAGONIST,CHEMBL5113,Orexin/Hypocretin receptor type 1,Other neurotransmitter / synaptic,Other neurotransmitter / synaptic
+CHEMBL4650216,Orexin receptor 2 antagonist,ANTAGONIST,CHEMBL4792,Orexin receptor type 2,Other neurotransmitter / synaptic,Other neurotransmitter / synaptic
+CHEMBL1200503,D2-like dopamine receptor agonist,AGONIST,CHEMBL2331075,D2-like dopamine receptor,Other neurotransmitter / synaptic,Other neurotransmitter / synaptic
+CHEMBL2103802,Sodium/glucose cotransporter 2 inhibitor,INHIBITOR,CHEMBL3884,Sodium/glucose cotransporter 2,Metabolic,Metabolic
+CHEMBL1615369,Thrombin inhibitor,INHIBITOR,CHEMBL204,Prothrombin,Vascular,Vascular
+CHEMBL1201461,Sigma opioid receptor agonist,AGONIST,CHEMBL287,Sigma non-opioid intracellular receptor 1,Other neurotransmitter / synaptic,Other neurotransmitter / synaptic
+CHEMBL1256818,Sigma opioid receptor agonist,AGONIST,CHEMBL287,Sigma non-opioid intracellular receptor 1,Other neurotransmitter / synaptic,Other neurotransmitter / synaptic
+CHEMBL1200781,Serotonin transporter inhibitor,INHIBITOR,CHEMBL228,Sodium-dependent serotonin transporter,Serotonergic,Serotonergic
+CHEMBL1715,Peroxisome proliferator-activated receptor gamma agonist,AGONIST,CHEMBL235,Peroxisome proliferator-activated receptor gamma,Metabolic,Metabolic
+CHEMBL1201461,Glutamate [NMDA] receptor subunit epsilon 1 antagonist,ANTAGONIST,CHEMBL1972,"Glutamate receptor ionotropic, NMDA 2A",NMDA antagonist,NMDA antagonist
+CHEMBL1256818,Glutamate [NMDA] receptor subunit epsilon 1 antagonist,ANTAGONIST,CHEMBL1972,"Glutamate receptor ionotropic, NMDA 2A",NMDA antagonist,NMDA antagonist
+CHEMBL4297147,Serotonin 2a (5-HT2a) receptor antagonist,ANTAGONIST,CHEMBL224,5-hydroxytryptamine receptor 2A,Serotonergic,Serotonergic
+CHEMBL3989408,Cyclooxygenase inhibitor,INHIBITOR,CHEMBL2094253,Cyclooxygenase,Anti-inflammatory / immune,Anti-inflammatory / immune
+CHEMBL1201141,Cyclooxygenase inhibitor,INHIBITOR,CHEMBL2094253,Cyclooxygenase,Anti-inflammatory / immune,Anti-inflammatory / immune
+CHEMBL4297147,D2-like dopamine receptor inverse agonist,INVERSE AGONIST,CHEMBL2331075,D2-like dopamine receptor,Other neurotransmitter / synaptic,Other neurotransmitter / synaptic
+CHEMBL1200681,Cysteinyl leukotriene receptor 1 antagonist,ANTAGONIST,CHEMBL1798,Cysteinyl leukotriene receptor 1,Other,Anti-inflammatory / immune
+CHEMBL1709,Serotonin transporter inhibitor,INHIBITOR,CHEMBL228,Sodium-dependent serotonin transporter,Serotonergic,Serotonergic
+CHEMBL1200798,Serotonin transporter inhibitor,INHIBITOR,CHEMBL228,Sodium-dependent serotonin transporter,Serotonergic,Serotonergic
+CHEMBL1200798,Serotonin 2a (5-HT2a) receptor antagonist,ANTAGONIST,CHEMBL224,5-hydroxytryptamine receptor 2A,Serotonergic,Serotonergic
+CHEMBL3989694,Serotonin 2a (5-HT2a) receptor antagonist,ANTAGONIST,CHEMBL224,5-hydroxytryptamine receptor 2A,Serotonergic,Serotonergic
+CHEMBL3188993,Serotonin 2a (5-HT2a) receptor antagonist,ANTAGONIST,CHEMBL224,5-hydroxytryptamine receptor 2A,Serotonergic,Serotonergic
+CHEMBL3989694,Serotonin 2c (5-HT2c) receptor antagonist,ANTAGONIST,CHEMBL225,5-hydroxytryptamine receptor 2C,Serotonergic,Serotonergic
+CHEMBL3188993,Serotonin 2c (5-HT2c) receptor antagonist,ANTAGONIST,CHEMBL225,5-hydroxytryptamine receptor 2C,Serotonergic,Serotonergic
+CHEMBL1200798,Serotonin 2c (5-HT2c) receptor antagonist,ANTAGONIST,CHEMBL225,5-hydroxytryptamine receptor 2C,Serotonergic,Serotonergic
+CHEMBL1116,Estrogen receptor beta modulator,MODULATOR,CHEMBL242,Estrogen receptor beta,Hormone / nuclear receptor,Hormone / nuclear receptor
+CHEMBL1201735,Dopamine transporter inhibitor,INHIBITOR,CHEMBL238,Sodium-dependent dopamine transporter,Other neurotransmitter / synaptic,Other neurotransmitter / synaptic
+CHEMBL1698,Dopamine transporter inhibitor,INHIBITOR,CHEMBL238,Sodium-dependent dopamine transporter,Other neurotransmitter / synaptic,Other neurotransmitter / synaptic
+CHEMBL1200782,Dopamine transporter releasing agent,RELEASING AGENT,CHEMBL238,Sodium-dependent dopamine transporter,Other neurotransmitter / synaptic,Other neurotransmitter / synaptic
+CHEMBL3544971,Dopamine transporter releasing agent,RELEASING AGENT,CHEMBL238,Sodium-dependent dopamine transporter,Other neurotransmitter / synaptic,Other neurotransmitter / synaptic
+CHEMBL3989844,Dopamine transporter releasing agent,RELEASING AGENT,CHEMBL238,Sodium-dependent dopamine transporter,Other neurotransmitter / synaptic,Other neurotransmitter / synaptic
+CHEMBL1722,Dopamine transporter inhibitor,INHIBITOR,CHEMBL238,Sodium-dependent dopamine transporter,Other neurotransmitter / synaptic,Other neurotransmitter / synaptic
+CHEMBL1201142,Monoamine oxidase B inhibitor,INHIBITOR,CHEMBL2039,Amine oxidase [flavin-containing] B,Other neurotransmitter / synaptic,Other neurotransmitter / synaptic
+CHEMBL1201735,Norepinephrine transporter inhibitor,INHIBITOR,CHEMBL222,Sodium-dependent noradrenaline transporter,Other neurotransmitter / synaptic,Other neurotransmitter / synaptic
+CHEMBL1200782,Norepinephrine transporter releasing agent,RELEASING AGENT,CHEMBL222,Sodium-dependent noradrenaline transporter,Other neurotransmitter / synaptic,Other neurotransmitter / synaptic
+CHEMBL3544971,Norepinephrine transporter releasing agent,RELEASING AGENT,CHEMBL222,Sodium-dependent noradrenaline transporter,Other neurotransmitter / synaptic,Other neurotransmitter / synaptic
+CHEMBL3989844,Norepinephrine transporter releasing agent,RELEASING AGENT,CHEMBL222,Sodium-dependent noradrenaline transporter,Other neurotransmitter / synaptic,Other neurotransmitter / synaptic
+CHEMBL1698,Norepinephrine transporter inhibitor,INHIBITOR,CHEMBL222,Sodium-dependent noradrenaline transporter,Other neurotransmitter / synaptic,Other neurotransmitter / synaptic
+CHEMBL1722,Norepinephrine transporter inhibitor,INHIBITOR,CHEMBL222,Sodium-dependent noradrenaline transporter,Other neurotransmitter / synaptic,Other neurotransmitter / synaptic
+CHEMBL1201167,Adrenergic receptor beta antagonist,ANTAGONIST,CHEMBL2094118,Adrenergic receptor beta,Other neurotransmitter / synaptic,Other neurotransmitter / synaptic
+CHEMBL1714,Glutamate [NMDA] receptor negative allosteric modulator,NEGATIVE ALLOSTERIC MODULATOR,CHEMBL2094124,Glutamate [NMDA] receptor,NMDA antagonist,NMDA antagonist
+CHEMBL2106195,Adrenergic receptor alpha-2 agonist,AGONIST,CHEMBL2095158,Adrenergic receptor alpha-2,Other neurotransmitter / synaptic,Other neurotransmitter / synaptic
+CHEMBL1200494,Adrenergic receptor alpha-2 agonist,AGONIST,CHEMBL2095158,Adrenergic receptor alpha-2,Other neurotransmitter / synaptic,Other neurotransmitter / synaptic
+CHEMBL1201167,Adrenergic receptor alpha-1 antagonist,ANTAGONIST,CHEMBL2094251,Adrenergic receptor alpha-1,Other neurotransmitter / synaptic,Other neurotransmitter / synaptic
+CHEMBL3989562,Adrenergic receptor alpha-1 antagonist,ANTAGONIST,CHEMBL2094251,Adrenergic receptor alpha-1,Other neurotransmitter / synaptic,Other neurotransmitter / synaptic
+CHEMBL3989410,Cyclooxygenase inhibitor,INHIBITOR,CHEMBL2094253,Cyclooxygenase,Anti-inflammatory / immune,Anti-inflammatory / immune
+CHEMBL3989844,Synaptic vesicular amine transporter inhibitor,INHIBITOR,CHEMBL1893,Synaptic vesicular amine transporter,Other neurotransmitter / synaptic,Other neurotransmitter / synaptic
+CHEMBL3544971,Synaptic vesicular amine transporter inhibitor,INHIBITOR,CHEMBL1893,Synaptic vesicular amine transporter,Other neurotransmitter / synaptic,Other neurotransmitter / synaptic
+CHEMBL1200782,Synaptic vesicular amine transporter inhibitor,INHIBITOR,CHEMBL1893,Synaptic vesicular amine transporter,Other neurotransmitter / synaptic,Other neurotransmitter / synaptic
+CHEMBL1200420,GABA-A receptor; anion channel positive allosteric modulator,POSITIVE ALLOSTERIC MODULATOR,CHEMBL2093872,GABA-A receptor; anion channel,Other neurotransmitter / synaptic,Other neurotransmitter / synaptic
+CHEMBL3989820,GABA A receptor alpha-1/beta-1/gamma-2 positive allosteric modulator,POSITIVE ALLOSTERIC MODULATOR,CHEMBL2111392,GABA A receptor alpha-1/beta-1/gamma-2,Other neurotransmitter / synaptic,Other neurotransmitter / synaptic
+CHEMBL3989694,D2-like dopamine receptor antagonist,ANTAGONIST,CHEMBL2331075,D2-like dopamine receptor,Other neurotransmitter / synaptic,Other neurotransmitter / synaptic
+CHEMBL3188993,Dopamine D2 receptor antagonist,ANTAGONIST,CHEMBL217,D(2) dopamine receptor,Other neurotransmitter / synaptic,Other neurotransmitter / synaptic
+CHEMBL2095207,Diagnostic agent,,,,Diagnostic / imaging,Diagnostic / imaging
+CHEMBL5095051,Unknown,,,,Other,Serotonergic
+CHEMBL6067988,Monoamine oxidase B inhibitor,INHIBITOR,CHEMBL2039,Amine oxidase [flavin-containing] B,Other neurotransmitter / synaptic,Other neurotransmitter / synaptic
+CHEMBL6068327,Glutathione precursor,,,,Other,Other
+CHEMBL1201199,Gonadotropin-releasing hormone receptor agonist,AGONIST,CHEMBL1855,Gonadotropin-releasing hormone receptor,Hormone / nuclear receptor,Hormone / nuclear receptor
+CHEMBL637,Serotonin transporter inhibitor,INHIBITOR,CHEMBL228,Sodium-dependent serotonin transporter,Serotonergic,Serotonergic
+CHEMBL972,Monoamine oxidase B inhibitor,INHIBITOR,CHEMBL2039,Amine oxidase [flavin-containing] B,Other neurotransmitter / synaptic,Other neurotransmitter / synaptic
+CHEMBL637,Norepinephrine transporter inhibitor,INHIBITOR,CHEMBL222,Sodium-dependent noradrenaline transporter,Other neurotransmitter / synaptic,Serotonergic
+CHEMBL1433,Matrix metalloproteinase 7 inhibitor,INHIBITOR,CHEMBL4073,Matrilysin,Anti-inflammatory / immune,Anti-inflammatory / immune
+CHEMBL1433,Matrix metalloproteinase 8 inhibitor,INHIBITOR,CHEMBL4588,Neutrophil collagenase,Anti-inflammatory / immune,Anti-inflammatory / immune
+CHEMBL1433,Matrix metalloproteinase 13 inhibitor,INHIBITOR,CHEMBL280,Collagenase 3,Anti-inflammatory / immune,Anti-inflammatory / immune
+CHEMBL1433,Matrix metalloproteinase-1 inhibitor,INHIBITOR,CHEMBL332,Interstitial collagenase,Anti-inflammatory / immune,Anti-inflammatory / immune
+CHEMBL1433,Bacterial 70S ribosome inhibitor,INHIBITOR,CHEMBL2363135,Bacterial 70S ribosome,Anti-infective,Anti-infective
+CHEMBL502,Acetylcholinesterase inhibitor,INHIBITOR,CHEMBL220,Acetylcholinesterase,Cholinesterase inhibitor,Cholinesterase inhibitor
+CHEMBL659,Acetylcholinesterase inhibitor,INHIBITOR,CHEMBL220,Acetylcholinesterase,Cholinesterase inhibitor,Cholinesterase inhibitor
+CHEMBL641,Norepinephrine transporter inhibitor,INHIBITOR,CHEMBL222,Sodium-dependent noradrenaline transporter,Other neurotransmitter / synaptic,Other neurotransmitter / synaptic
+CHEMBL807,Glutamate [NMDA] receptor negative allosteric modulator,NEGATIVE ALLOSTERIC MODULATOR,CHEMBL2094124,Glutamate [NMDA] receptor,NMDA antagonist,NMDA antagonist
+CHEMBL1908919,Diagnostic agent,,,,Diagnostic / imaging,Diagnostic / imaging
+CHEMBL579205,Diagnostic agent,,,,Diagnostic / imaging,Diagnostic / imaging
+CHEMBL2068864,Diagnostic agent,,,,Diagnostic / imaging,Diagnostic / imaging
+CHEMBL372205,Serotonin 1a (5-HT1a) receptor antagonist,ANTAGONIST,CHEMBL214,5-hydroxytryptamine receptor 1A,Serotonergic,Serotonergic
+CHEMBL2111101,Serotonin 2a (5-HT2a) receptor inverse agonist,INVERSE AGONIST,CHEMBL224,5-hydroxytryptamine receptor 2A,Serotonergic,Serotonergic
+CHEMBL3546271,Diagnostic agent,,,,Diagnostic / imaging,Diagnostic / imaging
+CHEMBL1487,HMG-CoA reductase inhibitor,INHIBITOR,CHEMBL402,3-hydroxy-3-methylglutaryl-coenzyme A reductase,Metabolic,Metabolic
+CHEMBL1945778,Diagnostic agent,,,,Diagnostic / imaging,Diagnostic / imaging
+CHEMBL191083,Soluble guanylate cyclase inhibitor,INHIBITOR,CHEMBL2111348,Soluble guanylate cyclase,Vascular,Anti-tau
+CHEMBL2151439,Neuronal acetylcholine receptor protein alpha-7 subunit partial agonist,PARTIAL AGONIST,CHEMBL2492,Neuronal acetylcholine receptor subunit alpha-7,Cholinergic receptor,Cholinergic receptor
+CHEMBL2151439,Serotonin 3 (5-HT3) receptor antagonist,ANTAGONIST,CHEMBL2094132,Serotonin 3 (5-HT3) receptor,Serotonergic,Serotonergic
+CHEMBL1236802,MRI contrast agent,,,,Diagnostic / imaging,Diagnostic / imaging
+CHEMBL276832,Unknown,,,,Other,Vascular
+CHEMBL1908906,Diagnostic agent,,,,Diagnostic / imaging,Diagnostic / imaging
+CHEMBL5095056,Acetylcholinesterase inhibitor,INHIBITOR,CHEMBL220,Acetylcholinesterase,Cholinesterase inhibitor,Cholinesterase inhibitor
+CHEMBL1007,Gonadotropin-releasing hormone receptor agonist,AGONIST,CHEMBL1855,Gonadotropin-releasing hormone receptor,Hormone / nuclear receptor,Hormone / nuclear receptor
+CHEMBL1076903,Neuronal acetylcholine receptor; alpha4/beta2 agonist,AGONIST,CHEMBL1907589,Neuronal acetylcholine receptor; alpha4/beta2,Cholinergic receptor,Cholinergic receptor
+CHEMBL1144,HMG-CoA reductase inhibitor,INHIBITOR,CHEMBL402,3-hydroxy-3-methylglutaryl-coenzyme A reductase,Metabolic,Metabolic
+CHEMBL1378,Dopamine D2 receptor antagonist,ANTAGONIST,CHEMBL217,D(2) dopamine receptor,Other neurotransmitter / synaptic,Other neurotransmitter / synaptic
+CHEMBL1508,Serotonin transporter inhibitor,INHIBITOR,CHEMBL228,Sodium-dependent serotonin transporter,Serotonergic,Serotonergic
+CHEMBL1464,Vitamin k epoxide reductase complex subunit 1 isoform 1 inhibitor,INHIBITOR,CHEMBL1930,Vitamin K epoxide reductase complex subunit 1,Other,Vascular
+CHEMBL1201774,Phenylalanine-4-hydroxylase activator,ACTIVATOR,CHEMBL3076,Phenylalanine-4-hydroxylase,Other,Other
+CHEMBL1201753,HMG-CoA reductase inhibitor,INHIBITOR,CHEMBL402,3-hydroxy-3-methylglutaryl-coenzyme A reductase,Metabolic,Metabolic
+CHEMBL1457,Opioid receptors; mu/kappa/delta agonist,AGONIST,CHEMBL2095181,Opioid receptors; mu/kappa/delta,Other neurotransmitter / synaptic,Other neurotransmitter / synaptic
+CHEMBL1342,GABA-B receptor agonist,AGONIST,CHEMBL2111463,GABA-B receptor,Other neurotransmitter / synaptic,Other neurotransmitter / synaptic
+CHEMBL1256786,Beta-2 adrenergic receptor agonist,AGONIST,CHEMBL210,Beta-2 adrenergic receptor,Other neurotransmitter / synaptic,Other neurotransmitter / synaptic
+CHEMBL1349,Human herpesvirus 1 DNA polymerase inhibitor,INHIBITOR,CHEMBL1872,DNA polymerase catalytic subunit,Other,Anti-infective
+CHEMBL1431,Mitochondrial complex I (NADH dehydrogenase) inhibitor,INHIBITOR,CHEMBL2363065,Mitochondrial complex I (NADH dehydrogenase),Other,Metabolic
+CHEMBL1434,Bacterial 70S ribosome inhibitor,INHIBITOR,CHEMBL2363135,Bacterial 70S ribosome,Anti-infective,Anti-infective
+CHEMBL1242,Sodium channel alpha subunit blocker,BLOCKER,CHEMBL2331043,Sodium channel alpha subunit,Other neurotransmitter / synaptic,Other neurotransmitter / synaptic
+CHEMBL1294,Sodium channel alpha subunit blocker,BLOCKER,CHEMBL2331043,Sodium channel alpha subunit,Other neurotransmitter / synaptic,Other neurotransmitter / synaptic
+CHEMBL1431,Mitochondrial glycerol-3-phosphate dehydrogenase inhibitor,INHIBITOR,CHEMBL3391681,"Glycerol-3-phosphate dehydrogenase, mitochondrial",Other,Metabolic
+CHEMBL13817,Ghrelin receptor agonist,AGONIST,CHEMBL4616,Growth hormone secretagogue receptor type 1,Other,Hormone / nuclear receptor
+CHEMBL1364,Supplement,,,,Other,Other
+CHEMBL1734,Muscarinic acetylcholine receptor M3 antagonist,ANTAGONIST,CHEMBL245,Muscarinic acetylcholine receptor M3,Cholinergic receptor,Cholinergic receptor
+CHEMBL1888176,Muscarinic acetylcholine receptor M3 antagonist,ANTAGONIST,CHEMBL245,Muscarinic acetylcholine receptor M3,Cholinergic receptor,Cholinergic receptor
+CHEMBL1581,Angiotensin-converting enzyme inhibitor,INHIBITOR,CHEMBL1808,Angiotensin-converting enzyme,Vascular,Vascular
+CHEMBL2103758,"Amylin receptor AMY1, CALCR/RAMP1 agonist",AGONIST,CHEMBL2111189,"Amylin receptor AMY1, CALCR/RAMP1",Other,Metabolic
+CHEMBL2103758,Amylin receptor AMY3; CALCR/RAMP3 agonist,AGONIST,CHEMBL2111190,Amylin receptor AMY3; CALCR/RAMP3,Other,Metabolic
+CHEMBL2,Adrenergic receptor alpha-1 antagonist,ANTAGONIST,CHEMBL2094251,Adrenergic receptor alpha-1,Other neurotransmitter / synaptic,Other neurotransmitter / synaptic
+CHEMBL1734,Muscarinic acetylcholine receptor M2 antagonist,ANTAGONIST,CHEMBL211,Muscarinic acetylcholine receptor M2,Cholinergic receptor,Cholinergic receptor
+CHEMBL1888176,Muscarinic acetylcholine receptor M2 antagonist,ANTAGONIST,CHEMBL211,Muscarinic acetylcholine receptor M2,Cholinergic receptor,Cholinergic receptor
+CHEMBL2103758,Amylin receptor AMY2; CALCR/RAMP2 agonist,AGONIST,CHEMBL2364173,Amylin receptor AMY2; CALCR/RAMP2,Other,Metabolic
+CHEMBL191083,Reducing agent,,,,Other,Anti-tau
+CHEMBL2110954,Neuronal acetylcholine receptor; alpha9/alpha10 antagonist,ANTAGONIST,CHEMBL2109238,Neuronal acetylcholine receptor; alpha9/alpha10,Cholinergic receptor,Cholinergic receptor
+CHEMBL2110954,Glutamate [NMDA] receptor antagonist,ANTAGONIST,CHEMBL2094124,Glutamate [NMDA] receptor,NMDA antagonist,NMDA antagonist
+CHEMBL2110563,Diagnostic agent,,,,Diagnostic / imaging,Diagnostic / imaging
+CHEMBL255863,Tyrosine-protein kinase ABL inhibitor,INHIBITOR,CHEMBL1862,Tyrosine-protein kinase ABL1,Kinase / growth factor,Kinase / growth factor
+CHEMBL269732,FK506-binding protein 1A inhibitor,INHIBITOR,CHEMBL1902,Peptidyl-prolyl cis-trans isomerase FKBP1A,Anti-inflammatory / immune,Anti-inflammatory / immune
+CHEMBL32,Topoisomerase IV inhibitor,INHIBITOR,CHEMBL2363076,Topoisomerase IV,Other,Anti-infective
+CHEMBL32,Bacterial DNA gyrase inhibitor,INHIBITOR,CHEMBL2311224,Bacterial DNA gyrase,Anti-infective,Anti-infective
+CHEMBL301265,D2-like dopamine receptor agonist,AGONIST,CHEMBL2331075,D2-like dopamine receptor,Other neurotransmitter / synaptic,Other neurotransmitter / synaptic
+CHEMBL255863,Bcr/Abl fusion protein inhibitor,INHIBITOR,CHEMBL2096618,Bcr/Abl fusion protein,Kinase / growth factor,Kinase / growth factor
+CHEMBL416956,Ferriprotoporphyrin IX inhibitor,INHIBITOR,CHEMBL613897,Ferriprotoporphyrin IX,Other,Anti-infective
+CHEMBL428880,Unknown,,,,Other,Anti-inflammatory / immune
+CHEMBL3707247,Sphingosine 1-phosphate receptor Edg-1 modulator,MODULATOR,CHEMBL4333,Sphingosine 1-phosphate receptor 1,Anti-inflammatory / immune,Anti-inflammatory / immune
+CHEMBL4297590,Orexin receptor 1 antagonist,ANTAGONIST,CHEMBL5113,Orexin/Hypocretin receptor type 1,Other neurotransmitter / synaptic,Other neurotransmitter / synaptic
+CHEMBL4297590,Orexin receptor 2 antagonist,ANTAGONIST,CHEMBL4792,Orexin receptor type 2,Other neurotransmitter / synaptic,Other neurotransmitter / synaptic
+CHEMBL493,D2-like dopamine receptor agonist,AGONIST,CHEMBL2331075,D2-like dopamine receptor,Other neurotransmitter / synaptic,Other neurotransmitter / synaptic
+CHEMBL539697,Thrombin inhibitor,INHIBITOR,CHEMBL204,Prothrombin,Vascular,Vascular
+CHEMBL52440,Sigma opioid receptor agonist,AGONIST,CHEMBL287,Sigma non-opioid intracellular receptor 1,Other neurotransmitter / synaptic,Other neurotransmitter / synaptic
+CHEMBL549,Serotonin transporter inhibitor,INHIBITOR,CHEMBL228,Sodium-dependent serotonin transporter,Serotonergic,Serotonergic
+CHEMBL595,Peroxisome proliferator-activated receptor gamma agonist,AGONIST,CHEMBL235,Peroxisome proliferator-activated receptor gamma,Metabolic,Metabolic
+CHEMBL52440,Glutamate [NMDA] receptor subunit epsilon 1 antagonist,ANTAGONIST,CHEMBL1972,"Glutamate receptor ionotropic, NMDA 2A",NMDA antagonist,NMDA antagonist
+CHEMBL787,Cysteinyl leukotriene receptor 1 antagonist,ANTAGONIST,CHEMBL1798,Cysteinyl leukotriene receptor 1,Other,Anti-inflammatory / immune
+CHEMBL809,Serotonin transporter inhibitor,INHIBITOR,CHEMBL228,Sodium-dependent serotonin transporter,Serotonergic,Serotonergic
+CHEMBL621,Serotonin transporter inhibitor,INHIBITOR,CHEMBL228,Sodium-dependent serotonin transporter,Serotonergic,Serotonergic
+CHEMBL621,Serotonin 2a (5-HT2a) receptor antagonist,ANTAGONIST,CHEMBL224,5-hydroxytryptamine receptor 2A,Serotonergic,Serotonergic
+CHEMBL716,Serotonin 2a (5-HT2a) receptor antagonist,ANTAGONIST,CHEMBL224,5-hydroxytryptamine receptor 2A,Serotonergic,Serotonergic
+CHEMBL716,Serotonin 2c (5-HT2c) receptor antagonist,ANTAGONIST,CHEMBL225,5-hydroxytryptamine receptor 2C,Serotonergic,Serotonergic
+CHEMBL621,Serotonin 2c (5-HT2c) receptor antagonist,ANTAGONIST,CHEMBL225,5-hydroxytryptamine receptor 2C,Serotonergic,Serotonergic
+CHEMBL81,Estrogen receptor beta modulator,MODULATOR,CHEMBL242,Estrogen receptor beta,Hormone / nuclear receptor,Hormone / nuclear receptor
+CHEMBL894,Dopamine transporter inhibitor,INHIBITOR,CHEMBL238,Sodium-dependent dopamine transporter,Other neurotransmitter / synaptic,Other neurotransmitter / synaptic
+CHEMBL887,Monoamine oxidase B inhibitor,INHIBITOR,CHEMBL2039,Amine oxidase [flavin-containing] B,Other neurotransmitter / synaptic,Other neurotransmitter / synaptic
+CHEMBL894,Norepinephrine transporter inhibitor,INHIBITOR,CHEMBL222,Sodium-dependent noradrenaline transporter,Other neurotransmitter / synaptic,Other neurotransmitter / synaptic
+CHEMBL742,Glutamate [NMDA] receptor negative allosteric modulator,NEGATIVE ALLOSTERIC MODULATOR,CHEMBL2094124,Glutamate [NMDA] receptor,NMDA antagonist,NMDA antagonist
+CHEMBL778,Adrenergic receptor alpha-2 agonist,AGONIST,CHEMBL2095158,Adrenergic receptor alpha-2,Other neurotransmitter / synaptic,Other neurotransmitter / synaptic
+CHEMBL862,Adrenergic receptor alpha-2 agonist,AGONIST,CHEMBL2095158,Adrenergic receptor alpha-2,Other neurotransmitter / synaptic,Other neurotransmitter / synaptic
+CHEMBL611,Adrenergic receptor alpha-1 antagonist,ANTAGONIST,CHEMBL2094251,Adrenergic receptor alpha-1,Other neurotransmitter / synaptic,Other neurotransmitter / synaptic
+CHEMBL911,GABA A receptor alpha-1/beta-1/gamma-2 positive allosteric modulator,POSITIVE ALLOSTERIC MODULATOR,CHEMBL2111392,GABA A receptor alpha-1/beta-1/gamma-2,Other neurotransmitter / synaptic,Other neurotransmitter / synaptic
+CHEMBL716,Dopamine D2 receptor antagonist,ANTAGONIST,CHEMBL217,D(2) dopamine receptor,Other neurotransmitter / synaptic,Other neurotransmitter / synaptic
+CHEMBL920,Diagnostic agent,,,,Diagnostic / imaging,Diagnostic / imaging
+CHEMBL637,Unknown,,,,Other,Serotonergic

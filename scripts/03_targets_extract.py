@@ -81,6 +81,18 @@ MANUAL_CLASS = {
     "CHEMBL542541":  "Vascular",                          # hydralazine
     "CHEMBL1200711": "Metabolic",                         # omega-3 acid ethyl esters
     "CHEMBL2095209": "Metabolic",                         # icosapent ethyl
+    "CHEMBL191083":  "Anti-tau",                          # methylene blue (tau aggregation)
+    "CHEMBL637":     "Serotonergic",                      # venlafaxine (ChEMBL: "Unknown")
+    "CHEMBL1349":    "Anti-infective",                    # valacyclovir
+    "CHEMBL416956":  "Anti-infective",                    # mefloquine
+    "CHEMBL32":      "Anti-infective",                    # moxifloxacin (often a heart-safety control)
+    "CHEMBL1431":    "Metabolic",                         # metformin
+    "CHEMBL2103758": "Metabolic",                         # pramlintide
+    "CHEMBL3833369": "Metabolic",                         # fish oil
+    "CHEMBL787":     "Anti-inflammatory / immune",        # montelukast
+    "CHEMBL428880":  "Anti-inflammatory / immune",        # cromolyn
+    "CHEMBL1464":    "Vascular",                          # warfarin
+    "CHEMBL13817":   "Hormone / nuclear receptor",        # ibutamoren (ghrelin agonist)
 }
 DEFAULT_CLASS = "Other"
 

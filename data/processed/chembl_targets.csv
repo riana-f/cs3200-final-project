@@ -4,6 +4,7 @@ CHEMBL1862,Tyrosine-protein kinase ABL1,SINGLE PROTEIN,Homo sapiens
 CHEMBL204,Prothrombin,SINGLE PROTEIN,Homo sapiens
 CHEMBL206,Estrogen receptor,SINGLE PROTEIN,Homo sapiens
 CHEMBL2034,Glucocorticoid receptor,SINGLE PROTEIN,Homo sapiens
+CHEMBL1872,DNA polymerase catalytic subunit,SINGLE PROTEIN,Herpes simplex virus (type 1 / strain 17)
 CHEMBL1981,Insulin receptor,SINGLE PROTEIN,Homo sapiens
 CHEMBL208,Progesterone receptor,SINGLE PROTEIN,Homo sapiens
 CHEMBL1994,Mineralocorticoid receptor,SINGLE PROTEIN,Homo sapiens
@@ -18,13 +19,16 @@ CHEMBL2039,Amine oxidase [flavin-containing] B,SINGLE PROTEIN,Homo sapiens
 CHEMBL1786,Inositol monophosphatase 1,SINGLE PROTEIN,Homo sapiens
 CHEMBL1855,Gonadotropin-releasing hormone receptor,SINGLE PROTEIN,Homo sapiens
 CHEMBL1893,Synaptic vesicular amine transporter,SINGLE PROTEIN,Homo sapiens
+CHEMBL1972,"Glutamate receptor ionotropic, NMDA 2A",SINGLE PROTEIN,Homo sapiens
 CHEMBL1874,Solute carrier family 12 member 1,SINGLE PROTEIN,Homo sapiens
 CHEMBL1875,5-hydroxytryptamine receptor 4,SINGLE PROTEIN,Homo sapiens
+CHEMBL1798,Cysteinyl leukotriene receptor 1,SINGLE PROTEIN,Homo sapiens
 CHEMBL1825,Tumor necrosis factor,SINGLE PROTEIN,Homo sapiens
 CHEMBL1913,Platelet-derived growth factor receptor beta,SINGLE PROTEIN,Homo sapiens
 CHEMBL1996,Granulocyte colony-stimulating factor receptor,SINGLE PROTEIN,Homo sapiens
 CHEMBL1821,Muscarinic acetylcholine receptor M4,SINGLE PROTEIN,Homo sapiens
 CHEMBL1916,Alpha-2C adrenergic receptor,SINGLE PROTEIN,Homo sapiens
+CHEMBL1930,Vitamin K epoxide reductase complex subunit 1,SINGLE PROTEIN,Homo sapiens
 CHEMBL1936,Mast/stem cell growth factor receptor Kit,SINGLE PROTEIN,Homo sapiens
 CHEMBL2008,Retinoic acid receptor beta,SINGLE PROTEIN,Homo sapiens
 CHEMBL1911,"Succinate-semialdehyde dehydrogenase, mitochondrial",SINGLE PROTEIN,Homo sapiens
@@ -45,10 +49,7 @@ CHEMBL2093866,Estrogen receptor,PROTEIN FAMILY,Homo sapiens
 CHEMBL2093872,GABA-A receptor; anion channel,PROTEIN COMPLEX GROUP,Homo sapiens
 CHEMBL2094118,Adrenergic receptor beta,PROTEIN FAMILY,Homo sapiens
 CHEMBL2094124,Glutamate [NMDA] receptor,PROTEIN COMPLEX GROUP,Homo sapiens
-CHEMBL2094132,Serotonin 3 (5-HT3) receptor,PROTEIN COMPLEX GROUP,Homo sapiens
-CHEMBL2094135,Gamma-secretase,PROTEIN COMPLEX,Homo sapiens
-CHEMBL2094251,Adrenergic receptor alpha-1,PROTEIN FAMILY,Homo sapiens
-CHEMBL2094253,Cyclooxygenase,PROTEIN FAMILY,Homo sapiens
+CHEMBL210,Beta-2 adrenergic receptor,SINGLE PROTEIN,Homo sapiens
 CHEMBL211,Muscarinic acetylcholine receptor M2,SINGLE PROTEIN,Homo sapiens
 CHEMBL214,5-hydroxytryptamine receptor 1A,SINGLE PROTEIN,Homo sapiens
 CHEMBL216,Muscarinic acetylcholine receptor M1,SINGLE PROTEIN,Homo sapiens
@@ -65,10 +66,15 @@ CHEMBL234,D(3) dopamine receptor,SINGLE PROTEIN,Homo sapiens
 CHEMBL235,Peroxisome proliferator-activated receptor gamma,SINGLE PROTEIN,Homo sapiens
 CHEMBL2243,Fatty-acid amide hydrolase 1,SINGLE PROTEIN,Homo sapiens
 CHEMBL2274,Sphingosine 1-phosphate receptor 5,SINGLE PROTEIN,Homo sapiens
+CHEMBL2094132,Serotonin 3 (5-HT3) receptor,PROTEIN COMPLEX GROUP,Homo sapiens
+CHEMBL2094135,Gamma-secretase,PROTEIN COMPLEX,Homo sapiens
+CHEMBL2094251,Adrenergic receptor alpha-1,PROTEIN FAMILY,Homo sapiens
+CHEMBL2094253,Cyclooxygenase,PROTEIN FAMILY,Homo sapiens
 CHEMBL2094268,Melatonin receptor,PROTEIN FAMILY,Homo sapiens
 CHEMBL2095158,Adrenergic receptor alpha-2,PROTEIN FAMILY,Homo sapiens
 CHEMBL2095169,Dopamine receptors; D2 & D3,SELECTIVITY GROUP,Homo sapiens
 CHEMBL2095173,Potassium-transporting ATPase,PROTEIN COMPLEX,Homo sapiens
+CHEMBL2095181,Opioid receptors; mu/kappa/delta,PROTEIN FAMILY,Homo sapiens
 CHEMBL2095182,Tubulin,PROTEIN COMPLEX GROUP,Homo sapiens
 CHEMBL2095186,Sodium/potassium-transporting ATPase,PROTEIN COMPLEX GROUP,Homo sapiens
 CHEMBL2095188,Glycogen synthase kinase-3,PROTEIN FAMILY,Homo sapiens
@@ -80,26 +86,19 @@ CHEMBL2096618,Bcr/Abl fusion protein,CHIMERIC PROTEIN,Homo sapiens
 CHEMBL2096670,Glutamate receptor ionotropic AMPA,PROTEIN COMPLEX GROUP,Homo sapiens
 CHEMBL2096904,Serotonin (5-HT) receptor,PROTEIN FAMILY,Homo sapiens
 CHEMBL2109237,Neuronal acetylcholine receptor; alpha6/beta2,PROTEIN COMPLEX,Homo sapiens
+CHEMBL2109238,Neuronal acetylcholine receptor; alpha9/alpha10,PROTEIN COMPLEX,Homo sapiens
+CHEMBL2111189,"Amylin receptor AMY1, CALCR/RAMP1",PROTEIN COMPLEX,Homo sapiens
+CHEMBL2111190,Amylin receptor AMY3; CALCR/RAMP3,PROTEIN COMPLEX,Homo sapiens
 CHEMBL2111459,Rho-associated protein kinase,PROTEIN FAMILY,Homo sapiens
 CHEMBL2111463,GABA-B receptor,PROTEIN COMPLEX,Homo sapiens
 CHEMBL2111329,Adenosine receptor,PROTEIN FAMILY,Homo sapiens
 CHEMBL2111348,Soluble guanylate cyclase,PROTEIN COMPLEX GROUP,Homo sapiens
+CHEMBL2111392,GABA A receptor alpha-1/beta-1/gamma-2,PROTEIN COMPLEX,Homo sapiens
 CHEMBL2176846,Advanced glycosylation end product-specific receptor,SINGLE PROTEIN,Homo sapiens
+CHEMBL2311224,Bacterial DNA gyrase,PROTEIN COMPLEX,Bacteria
 CHEMBL2331043,Sodium channel alpha subunit,PROTEIN FAMILY,Homo sapiens
 CHEMBL2331075,D2-like dopamine receptor,PROTEIN FAMILY,Homo sapiens
 CHEMBL2362986,Phospholipid-transporting ATPase ABCA1,SINGLE PROTEIN,Homo sapiens
-CHEMBL2362994,DNA polymerase/reverse transcriptase,SINGLE PROTEIN,Hepatitis B virus
-CHEMBL2363032,Voltage-gated calcium channel,PROTEIN COMPLEX GROUP,Homo sapiens
-CHEMBL2363046,DNA,NUCLEIC-ACID,Human immunodeficiency virus 1
-CHEMBL2363047,DNA,NUCLEIC-ACID,Human immunodeficiency virus 2
-CHEMBL2363048,DNA,NUCLEIC-ACID,Hepatitis B virus
-CHEMBL2363064,Monoamine transporter,PROTEIN FAMILY,Homo sapiens
-CHEMBL2363069,Retinoic acid receptor,PROTEIN FAMILY,Homo sapiens
-CHEMBL2363070,Retinoid X receptor,PROTEIN FAMILY,Homo sapiens
-CHEMBL2363071,Retinoid receptor,PROTEIN FAMILY,Homo sapiens
-CHEMBL2363074,SRC,PROTEIN FAMILY,Homo sapiens
-CHEMBL2363135,Bacterial 70S ribosome,PROTEIN NUCLEIC-ACID COMPLEX,Bacteria
-CHEMBL402,3-hydroxy-3-methylglutaryl-coenzyme A reductase,SINGLE PROTEIN,Homo sapiens
 CHEMBL238,Sodium-dependent dopamine transporter,SINGLE PROTEIN,Homo sapiens
 CHEMBL239,Peroxisome proliferator-activated receptor alpha,SINGLE PROTEIN,Homo sapiens
 CHEMBL241,"cGMP-inhibited 3',5'-cyclic phosphodiesterase 3A",SINGLE PROTEIN,Homo sapiens
@@ -109,48 +108,68 @@ CHEMBL247,Human immunodeficiency virus type 1 reverse transcriptase,SINGLE PROTE
 CHEMBL3514,Platelet-activating factor acetylhydrolase,SINGLE PROTEIN,Homo sapiens
 CHEMBL260,Mitogen-activated protein kinase 14,SINGLE PROTEIN,Homo sapiens
 CHEMBL262,Glycogen synthase kinase-3 beta,SINGLE PROTEIN,Homo sapiens
-CHEMBL4794,Transient receptor potential cation channel subfamily V member 1,SINGLE PROTEIN,Homo sapiens
 CHEMBL264,Histamine H3 receptor,SINGLE PROTEIN,Homo sapiens
 CHEMBL267,Proto-oncogene tyrosine-protein kinase Src,SINGLE PROTEIN,Homo sapiens
-CHEMBL4478,Voltage-dependent N-type calcium channel subunit alpha-1B,SINGLE PROTEIN,Homo sapiens
 CHEMBL3572,Cholesteryl ester transfer protein,SINGLE PROTEIN,Homo sapiens
 CHEMBL274,C-C chemokine receptor type 5,SINGLE PROTEIN,Homo sapiens
 CHEMBL3475,Plasminogen activator inhibitor 1,SINGLE PROTEIN,Homo sapiens
 CHEMBL3371,5-hydroxytryptamine receptor 6,SINGLE PROTEIN,Homo sapiens
 CHEMBL2492,Neuronal acetylcholine receptor subunit alpha-7,SINGLE PROTEIN,Homo sapiens
 CHEMBL2487,Amyloid-beta precursor protein,SINGLE PROTEIN,Homo sapiens
+CHEMBL3076,Phenylalanine-4-hydroxylase,SINGLE PROTEIN,Homo sapiens
 CHEMBL2835,Tyrosine-protein kinase JAK1,SINGLE PROTEIN,Homo sapiens
 CHEMBL2971,Tyrosine-protein kinase JAK2,SINGLE PROTEIN,Homo sapiens
-CHEMBL4305,Intermediate conductance calcium-activated potassium channel protein 4,SINGLE PROTEIN,Homo sapiens
 CHEMBL280,Collagenase 3,SINGLE PROTEIN,Homo sapiens
-CHEMBL4588,Neutrophil collagenase,SINGLE PROTEIN,Homo sapiens
+CHEMBL287,Sigma non-opioid intracellular receptor 1,SINGLE PROTEIN,Homo sapiens
 CHEMBL288,"3',5'-cyclic-AMP phosphodiesterase 4D",SINGLE PROTEIN,Homo sapiens
-CHEMBL4235,11-beta-hydroxysteroid dehydrogenase 1,SINGLE PROTEIN,Homo sapiens
-CHEMBL4333,Sphingosine 1-phosphate receptor 1,SINGLE PROTEIN,Homo sapiens
 CHEMBL2742,Fibroblast growth factor receptor 3,SINGLE PROTEIN,Homo sapiens
-CHEMBL3979,Peroxisome proliferator-activated receptor delta,SINGLE PROTEIN,Homo sapiens
-CHEMBL4822,Beta-secretase 1,SINGLE PROTEIN,Homo sapiens
 CHEMBL325,Histone deacetylase 1,SINGLE PROTEIN,Homo sapiens
-CHEMBL4073,Matrilysin,SINGLE PROTEIN,Homo sapiens
-CHEMBL4792,Orexin receptor type 2,SINGLE PROTEIN,Homo sapiens
 CHEMBL332,Interstitial collagenase,SINGLE PROTEIN,Homo sapiens
 CHEMBL3535,"High affinity cGMP-specific 3',5'-cyclic phosphodiesterase 9A",SINGLE PROTEIN,Homo sapiens
-CHEMBL3884,Sodium/glucose cotransporter 2,SINGLE PROTEIN,Homo sapiens
-CHEMBL4660,ADP-ribosyl cyclase/cyclic ADP-ribose hydrolase 1,SINGLE PROTEIN,Homo sapiens
+CHEMBL2362994,DNA polymerase/reverse transcriptase,SINGLE PROTEIN,Hepatitis B virus
+CHEMBL2363032,Voltage-gated calcium channel,PROTEIN COMPLEX GROUP,Homo sapiens
+CHEMBL2363046,DNA,NUCLEIC-ACID,Human immunodeficiency virus 1
+CHEMBL2363047,DNA,NUCLEIC-ACID,Human immunodeficiency virus 2
+CHEMBL2363048,DNA,NUCLEIC-ACID,Hepatitis B virus
+CHEMBL2363064,Monoamine transporter,PROTEIN FAMILY,Homo sapiens
+CHEMBL2363065,Mitochondrial complex I (NADH dehydrogenase),PROTEIN COMPLEX,Homo sapiens
+CHEMBL2363069,Retinoic acid receptor,PROTEIN FAMILY,Homo sapiens
+CHEMBL2363070,Retinoid X receptor,PROTEIN FAMILY,Homo sapiens
+CHEMBL2363071,Retinoid receptor,PROTEIN FAMILY,Homo sapiens
+CHEMBL2363074,SRC,PROTEIN FAMILY,Homo sapiens
+CHEMBL2363076,Topoisomerase IV,PROTEIN COMPLEX,Bacteria
+CHEMBL2363135,Bacterial 70S ribosome,PROTEIN NUCLEIC-ACID COMPLEX,Bacteria
 CHEMBL2364167,Interleukin-2 receptor,PROTEIN COMPLEX,Homo sapiens
 CHEMBL2364169,Granulocyte-macrophage colony-stimulating factor receptor,PROTEIN COMPLEX,Homo sapiens
 CHEMBL2364170,Interferon alpha/beta receptor,PROTEIN COMPLEX,Homo sapiens
+CHEMBL2364173,Amylin receptor AMY2; CALCR/RAMP2,PROTEIN COMPLEX,Homo sapiens
 CHEMBL2364174,Bilirubin,SMALL MOLECULE,Homo sapiens
 CHEMBL2364672,Bacterial DNA-directed RNA polymerase,PROTEIN COMPLEX,Bacteria
 CHEMBL3038461,Nicotinic acetylcholine receptor alpha4/beta2/alpha5,PROTEIN COMPLEX,Homo sapiens
 CHEMBL3307226,Orexin receptor,PROTEIN FAMILY,Homo sapiens
+CHEMBL3391681,"Glycerol-3-phosphate dehydrogenase, mitochondrial",SINGLE PROTEIN,Homo sapiens
 CHEMBL3832947,Calcitonin gene-related peptide,PROTEIN FAMILY,Homo sapiens
+CHEMBL402,3-hydroxy-3-methylglutaryl-coenzyme A reductase,SINGLE PROTEIN,Homo sapiens
+CHEMBL5113,Orexin/Hypocretin receptor type 1,SINGLE PROTEIN,Homo sapiens
+CHEMBL4794,Transient receptor potential cation channel subfamily V member 1,SINGLE PROTEIN,Homo sapiens
+CHEMBL4478,Voltage-dependent N-type calcium channel subunit alpha-1B,SINGLE PROTEIN,Homo sapiens
+CHEMBL4305,Intermediate conductance calcium-activated potassium channel protein 4,SINGLE PROTEIN,Homo sapiens
+CHEMBL4588,Neutrophil collagenase,SINGLE PROTEIN,Homo sapiens
+CHEMBL4235,11-beta-hydroxysteroid dehydrogenase 1,SINGLE PROTEIN,Homo sapiens
+CHEMBL4616,Growth hormone secretagogue receptor type 1,SINGLE PROTEIN,Homo sapiens
+CHEMBL4333,Sphingosine 1-phosphate receptor 1,SINGLE PROTEIN,Homo sapiens
+CHEMBL3979,Peroxisome proliferator-activated receptor delta,SINGLE PROTEIN,Homo sapiens
+CHEMBL4822,Beta-secretase 1,SINGLE PROTEIN,Homo sapiens
+CHEMBL4073,Matrilysin,SINGLE PROTEIN,Homo sapiens
+CHEMBL5137,Metabotropic glutamate receptor 2,SINGLE PROTEIN,Homo sapiens
+CHEMBL4792,Orexin receptor type 2,SINGLE PROTEIN,Homo sapiens
+CHEMBL3884,Sodium/glucose cotransporter 2,SINGLE PROTEIN,Homo sapiens
+CHEMBL613897,Ferriprotoporphyrin IX,SMALL MOLECULE,Plasmodium falciparum
+CHEMBL4660,ADP-ribosyl cyclase/cyclic ADP-ribose hydrolase 1,SINGLE PROTEIN,Homo sapiens
+CHEMBL5742,Translocator protein,SINGLE PROTEIN,Homo sapiens
+CHEMBL5804,Toll-like receptor 9,SINGLE PROTEIN,Homo sapiens
 CHEMBL3833061,CRL4(CRBN) E3 ubiquitin ligase,PROTEIN COMPLEX,Homo sapiens
 CHEMBL4630887,Semaphorin-4D,SINGLE PROTEIN,Homo sapiens
 CHEMBL4651303,Cholesterol,LIPID,Homo sapiens
 CHEMBL4804243,Filamin-A,SINGLE PROTEIN,Homo sapiens
-CHEMBL5113,Orexin/Hypocretin receptor type 1,SINGLE PROTEIN,Homo sapiens
-CHEMBL5137,Metabotropic glutamate receptor 2,SINGLE PROTEIN,Homo sapiens
-CHEMBL5742,Translocator protein,SINGLE PROTEIN,Homo sapiens
-CHEMBL5804,Toll-like receptor 9,SINGLE PROTEIN,Homo sapiens
 CHEMBL5500295,Tetanus toxoid,SINGLE PROTEIN,Clostridium tetani
